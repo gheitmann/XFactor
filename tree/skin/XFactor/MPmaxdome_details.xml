@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>23372</id>
   <defaultcontrol>2</defaultcontrol>
@@ -76,7 +76,7 @@
       </control>
       <control>
         <description>Plot</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>3</id>
         <label>207</label>
         <onup>1101</onup>
@@ -86,7 +86,7 @@
       </control>
       <control>
         <description>Cast</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>4</id>
         <label>206</label>
         <onup>1101</onup>
@@ -106,7 +106,7 @@
       </control>
       <control>
         <description>Watched</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>6</id>
         <label>1010</label>
         <onup>1101</onup>

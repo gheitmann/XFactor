@@ -1531,7 +1531,7 @@ BACKGROUND OVERLAY END-->
             <id>955</id>
             <!--<visible>!Control.IsVisible(50)</visible>-->
             <description>LRC pick</description>
-            <type>togglebutton</type>
+            <type>button</type>
 			<onleft>20</onleft>
 			<onright>20</onright>
             <onup>954</onup>

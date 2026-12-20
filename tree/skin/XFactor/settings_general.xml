@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>705</id>
   <defaultcontrol>10</defaultcontrol>
@@ -68,7 +68,7 @@
       
       <control Style="settingsmaintogglebutton">
         <description>Start in fullscreen mode</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>12</id>
         <textXOff>35</textXOff>
         <label>Start in fullscreen</label>
@@ -78,7 +78,7 @@
       
       <control Style="settingsmaintogglebutton">
         <description>Screensaver</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>13</id>
         <textXOff>35</textXOff>
         <label>360</label>

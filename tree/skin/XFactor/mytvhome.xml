@@ -92,7 +92,7 @@
       </control>
       <control>
         <description>TV On/Off button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>8</id>
         <width>253</width>
         <font>xfactorTC12</font>
@@ -106,7 +106,7 @@
       </control>
       <control>
         <description>Timeshifting On/Off button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>9</id>
         <width>253</width>
         <font>xfactorTC12</font>

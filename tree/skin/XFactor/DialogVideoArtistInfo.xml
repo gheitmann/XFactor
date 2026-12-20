@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>614</id>
   <defaultcontrol>3</defaultcontrol>
@@ -63,7 +63,7 @@
     </control>
     <control>
       <description>Biography</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>3</id>
       <posX>177</posX>
       <posY>350</posY>
@@ -79,7 +79,7 @@
     </control>
     <control>
       <description>Movies</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>4</id>
       <posX>177</posX>
       <posY>395</posY>

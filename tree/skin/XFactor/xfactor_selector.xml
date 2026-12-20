@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <!--version="1.0" encoding="utf-8" standalone="yes"-->
 <window>
   <id>730711</id>
@@ -572,7 +572,7 @@
 	
       <control>
         <description>Set Horizontal Menu with RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307112</id>
         <posX>680</posX>
         <posY>220</posY>
@@ -596,7 +596,7 @@
 	  
       <control>
         <description>Set Horizontal Menu without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307113</id>
         <posX>680</posX>
         <posY>255</posY>
@@ -620,7 +620,7 @@
 
       <control>
         <description>Set Vertical Menu with RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307114</id>
         <posX>680</posX>
         <posY>290</posY>
@@ -644,7 +644,7 @@
 
       <control>
         <description>Set Vertical Menu without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307115</id>
         <posX>680</posX>
         <posY>325</posY>
@@ -668,7 +668,7 @@
 	  
       <control>
         <description>Set Aeon Menu with RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307116</id>
         <posX>680</posX>
         <posY>360</posY>
@@ -692,7 +692,7 @@
 
       <control>
         <description>Set Aeono Menu without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307117</id>
         <posX>680</posX>
         <posY>395</posY>
@@ -716,7 +716,7 @@
 
       <control>
         <description>XFactor Menu With RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071122</id>
         <posX>680</posX>
         <posY>430</posY>
@@ -742,7 +742,7 @@
 
 	  <control>
         <description>XFactor Menu Without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071123</id>
         <posX>680</posX>
         <posY>465</posY>
@@ -768,7 +768,7 @@
 
 	  <control>
         <description>Images Menu Without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071132</id>
         <posX>680</posX>
         <posY>500</posY>
@@ -792,7 +792,7 @@
 	  
 	  <control>
         <description>Images Menu Without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071133</id>
         <posX>680</posX>
         <posY>535</posY>
@@ -816,7 +816,7 @@
 	  
 	  <control>
         <description>StreamedMP Menu With RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071134</id>
         <posX>680</posX>
         <posY>570</posY>
@@ -840,7 +840,7 @@
 
 	  <control>
         <description>StreamedMP Menu Without RSS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071135</id>
         <posX>680</posX>
         <posY>605</posY>
@@ -917,7 +917,7 @@
 	
       <control>
         <description>List View - Poster</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307118</id>
         <posX>320</posX>
         <posY>395</posY>
@@ -941,7 +941,7 @@
 	  
       <control>
         <description>List View - FanartS</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>7307119</id>
         <posX>320</posX>
         <posY>430</posY>
@@ -1031,7 +1031,7 @@
 	
       <control>
         <description>Music Playlist - Player</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071125</id>
         <posX>320</posX>
         <posY>395</posY>
@@ -1055,7 +1055,7 @@
 	  
       <control>
         <description>Music Playlist - Fanart</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071126</id>
         <posX>320</posX>
         <posY>430</posY>
@@ -1079,7 +1079,7 @@
 	  
       <control>
         <description>Music Playlist - Fanart</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071129</id>
         <posX>320</posX>
         <posY>465</posY>
@@ -1156,7 +1156,7 @@
 	
       <control>
         <description>List View - Poster</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071110</id>
         <posX>320</posX>
         <posY>395</posY>
@@ -1180,7 +1180,7 @@
 	  
       <control>
         <description>List View - Fanart</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071111</id>
         <posX>320</posX>
         <posY>430</posY>
@@ -1271,7 +1271,7 @@
 	
       <control>
         <description>Music Now Playing - Black</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071127</id>
         <posX>710</posX>
         <posY>395</posY>
@@ -1295,7 +1295,7 @@
 	  
       <control>
         <description>Music Now Playing - Transparent</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071128</id>
         <posX>710</posX>
         <posY>430</posY>
@@ -1319,7 +1319,7 @@
 
       <control>
         <description>Music Now Playing - Transparent</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071136</id>
         <posX>710</posX>
         <posY>465</posY>
@@ -1358,7 +1358,7 @@
 	
       <control>
         <description>TV Guide 6</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071112</id>
         <posX>320</posX>
         <posY>215</posY>
@@ -1382,7 +1382,7 @@
 	  
       <control>
         <description>TV Guide 8</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071113</id>
         <posX>320</posX>
         <posY>250</posY>
@@ -1406,7 +1406,7 @@
 
       <control>
         <description>TV Guide 10</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071114</id>
         <posX>320</posX>
         <posY>285</posY>
@@ -1445,7 +1445,7 @@
 
       <control>
         <description>TV Miniguide - 4 Rows</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071115</id>
         <posX>320</posX>
         <posY>365</posY>
@@ -1469,7 +1469,7 @@
 	  
       <control>
         <description>TV Miniguide - 7 Rows</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071116</id>
         <posX>320</posX>
         <posY>400</posY>
@@ -1546,7 +1546,7 @@
 	  
 	  <control>
         <description>Skin Overlay Button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071130</id>
         <posX>320</posX>
         <posY>215</posY>
@@ -1570,7 +1570,7 @@
 
 	  <control>
         <description>Skin Overlay Button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071131</id>
         <posX>320</posX>
         <posY>250</posY>
@@ -1609,7 +1609,7 @@
 	  
       <control>
         <description>Show Weather Forecast On Down Key</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071117</id>
         <posX>320</posX>
         <posY>325</posY>
@@ -1633,7 +1633,7 @@
 	  
       <control>
         <description>Show Weather Forecast On Down Key</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071118</id>
         <posX>320</posX>
         <posY>360</posY>
@@ -1673,7 +1673,7 @@
 	  
       <control>
         <description>Advanced Animations (with zoom)</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071119</id>
         <posX>320</posX>
         <posY>435</posY>
@@ -1697,7 +1697,7 @@
 	  
       <control>
         <description>Simple Animations (no zoom)</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071120</id>
         <posX>320</posX>
         <posY>470</posY>
@@ -1721,7 +1721,7 @@
 	  
       <control>
         <description>Animations For MP1.1 Beta</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071121</id>
         <posX>320</posX>
         <posY>505</posY>
@@ -1760,7 +1760,7 @@
 	
       <control>
         <description>Basichome</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071137</id>
         <posX>320</posX>
         <posY>180</posY>
@@ -1784,7 +1784,7 @@
 	  
       <control>
         <description>Global Search</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071138</id>
         <posX>320</posX>
         <posY>215</posY>
@@ -1808,7 +1808,7 @@
 
       <control>
         <description>Last.FM</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071139</id>
         <posX>320</posX>
         <posY>250</posY>
@@ -1832,7 +1832,7 @@
 
       <control>
         <description>Lyrics</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071140</id>
         <posX>320</posX>
         <posY>285</posY>
@@ -1856,7 +1856,7 @@
 
       <control>
         <description>Music Library (myMusic)</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071141</id>
         <posX>320</posX>
         <posY>320</posY>
@@ -1880,7 +1880,7 @@
 
       <control>
         <description>Music Now Playing</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071142</id>
         <posX>320</posX>
         <posY>355</posY>
@@ -1904,7 +1904,7 @@
 
       <control>
         <description>Music Playlist</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071143</id>
         <posX>320</posX>
         <posY>390</posY>
@@ -1928,7 +1928,7 @@
 
       <control>
         <description>Music Vids</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071144</id>
         <posX>320</posX>
         <posY>425</posY>
@@ -1952,7 +1952,7 @@
 
       <control>
         <description>mVids</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071145</id>
         <posX>320</posX>
         <posY>460</posY>
@@ -1978,7 +1978,7 @@
 
       <control>
         <description>Video (myVideo)</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071146</id>
         <posX>750</posX>
         <posY>180</posY>
@@ -2002,7 +2002,7 @@
 	  
       <control>
         <description>Online Videos</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071147</id>
         <posX>750</posX>
         <posY>215</posY>
@@ -2026,7 +2026,7 @@
 
       <control>
         <description>Radio</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071148</id>
         <posX>750</posX>
         <posY>250</posY>
@@ -2050,7 +2050,7 @@
 
       <control>
         <description>RadioTime</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071149</id>
         <posX>750</posX>
         <posY>285</posY>
@@ -2074,7 +2074,7 @@
 
       <control>
         <description>Spotify</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071150</id>
         <posX>750</posX>
         <posY>320</posY>
@@ -2098,7 +2098,7 @@
 
       <control>
         <description>SpotifyMP</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071151</id>
         <posX>750</posX>
         <posY>355</posY>
@@ -2122,7 +2122,7 @@
 
       <control>
         <description>TV Section</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071152</id>
         <posX>750</posX>
         <posY>390</posY>
@@ -2146,7 +2146,7 @@
 
       <control>
         <description>Youtube</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071153</id>
         <posX>750</posX>
         <posY>425</posY>
@@ -2170,7 +2170,7 @@
 
       <control>
         <description>ScoreCenter</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>73071154</id>
         <posX>750</posX>
         <posY>460</posY>

@@ -200,7 +200,7 @@
                     <control>
                         <id>32</id>
                         <description>Shuffle on/off button</description>
-                        <type>togglebutton</type>
+                        <type>button</type>
                         <!--<onright>200</onright>
 						<onleft>200</onleft>-->
                         <onup>4</onup>
@@ -217,7 +217,7 @@
                     <control>
                         <id>30</id>
                         <description>Repeat on/off button</description>
-                        <type>togglebutton</type>
+                        <type>button</type>
 <!--                        <onright>200</onright>
 						<onleft>200</onleft>
 						<ondown>200</ondown>-->

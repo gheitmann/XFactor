@@ -107,7 +107,7 @@
 		</control>
 		<control>
 			<description>hold 01</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>901</id>
 			<label>Hold</label>
 			<posX>565</posX>
@@ -126,7 +126,7 @@
 		</control>
 		<control>
 			<description>hold 02</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>902</id>
 			<label>Hold</label>
 			<posX>715</posX>
@@ -145,7 +145,7 @@
 		</control>
 		<control>
 			<description>hold 03</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>903</id>
 			<label>Hold</label>
 			<posX>865</posX>
@@ -164,7 +164,7 @@
 		</control>
 		<control>
 			<description>hold 04</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>904</id>
 			<label>Hold</label>
 			<posX>1015</posX>
@@ -183,7 +183,7 @@
 		</control>
 		<control>
 			<description>hold 05</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>905</id>
 			<label>Hold</label>
 			<posX>1165</posX>
@@ -1337,7 +1337,7 @@
 				</control>
 				<control>
 					<description>Sounds</description>
-					<type>togglebutton</type>
+					<type>button</type>
 					<id>5</id>
 					<label>Sounds</label>
 					<onup>4</onup>

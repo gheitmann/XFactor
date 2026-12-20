@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>6006</id>
 	<defaultcontrol>50</defaultcontrol>
@@ -199,7 +199,7 @@
 					<visible>!Control.HasFocus(50)</visible>
 					<control>
 						<description>Random Wide Banners</description>
-						<type>togglebutton</type>
+						<type>button</type>
 						<id>13</id>
 						<label>Random Wide Banners</label>
 						<onleft>50</onleft>

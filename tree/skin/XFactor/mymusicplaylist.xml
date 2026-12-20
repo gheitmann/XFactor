@@ -685,7 +685,7 @@ BACKGROUND OVERLAY END-->
 	</control>
 	<control>
 	  <description>Repeat on/off button</description>
-	  <type>togglebutton</type>
+	  <type>button</type>
 	  <id>30</id>
 	  <label>486</label>
 		  <textYOff>0</textYOff>
@@ -860,7 +860,7 @@ BACKGROUND OVERLAY END-->
 	
 	<control>
 	  <description>scrobble on/off button</description>
-	  <type>togglebutton</type>
+	  <type>button</type>
 	  <id>27</id>
 	  <label>33000</label>
 		  <textYOff>0</textYOff>

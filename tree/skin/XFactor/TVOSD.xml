@@ -327,7 +327,7 @@
 	  	  <animation effect="fade" time="300" reversible="true">VisibleChange</animation>	  	  
                 <control>
                         <description>Subtitles</description>
-                        <type>togglebutton</type>
+                        <type>button</type>
                         <id>218</id>
 				        <width>40</width>
 				        <height>42</height>
@@ -344,7 +344,7 @@
                 </control>
                 <control>
                         <description>Video Menu</description>
-                        <type>togglebutton</type>
+                        <type>button</type>
                         <id>220</id>
 				        <width>40</width>
 				        <height>42</height>
@@ -361,7 +361,7 @@
                 </control>
                 <control>
                         <description>Audio Menu</description>
-                        <type>togglebutton</type>
+                        <type>button</type>
                         <id>221</id>
 				        <width>40</width>
 				        <height>42</height>

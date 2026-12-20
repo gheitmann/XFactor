@@ -8,9 +8,9 @@ clock bar, fanart home backgrounds and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `XFactor-1.0.0.999-MP139.mpe1`, 43,519,145 bytes, 1,778 files |
+| Package | `XFactor-1.0.1.0-MP139.mpe1`, 43,519,722 bytes, 1,778 files |
 | Extension GUID | `040bdfd2-651b-4f29-946f-04d73ac46d8e` |
-| SHA-256 | `8d81d8e6a110363925562a8c67ae49b2f9f5a996a3ab329085baa8f75ffd33fc` |
+| SHA-256 | `899bbfcf2cdd7aedd4cf351f88cdcdbecd335da3053281e149fd4f279bad16f0` |
 | Version | 1.0.0.999 |
 | Source | Original X-Factor package (link_id=22, R683) |
 | Static audit | 384 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts |
@@ -32,9 +32,12 @@ clock bar, fanart home backgrounds and plugin window skins.
   defined by the X-Factor skin itself and works without them; fanart,
   weather and menu-selector integration require a 1.39-compatible plugin.
 
+- Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
+  (unknown control in 1.39).
+
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`XFactor-1.0.0.999-MP139.mpe1`, then select **XFactor** in the skin settings.
+`XFactor-1.0.1.0-MP139.mpe1`, then select **XFactor** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

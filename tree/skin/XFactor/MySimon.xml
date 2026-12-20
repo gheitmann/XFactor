@@ -50,7 +50,7 @@
       </control>
       <control>
         <description>Sounds</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>4</id>
         <onleft>4</onleft>
         <onright>4</onright>

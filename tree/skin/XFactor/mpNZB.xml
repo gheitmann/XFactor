@@ -124,7 +124,7 @@
 
     <control>
       <description>Pause Queue</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>6</id>
       <label>Pause Queue</label>
 		  <font>font12</font>

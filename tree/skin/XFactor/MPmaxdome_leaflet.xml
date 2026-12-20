@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>23374</id>
   <defaultcontrol>51</defaultcontrol>
@@ -76,7 +76,7 @@
       
       <control>
         <description>Online</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>520</id>
         <label>Online</label>
 	    <font>font12</font> 
@@ -87,7 +87,7 @@
       </control>
       <control>
         <description>Offline1</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>521</id>
         <label>Offline1</label>
 	    <font>font12</font> 
@@ -98,7 +98,7 @@
       </control>
       <control>
         <description>Offline2</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>522</id>
         <label>Offline2</label>
 	    <font>font12</font> 
@@ -109,7 +109,7 @@
       </control>
       <control>
         <description>Offline3</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>523</id>
 	    <font>font12</font> 
         <label>Offline3</label>
@@ -120,7 +120,7 @@
       </control>
       <control>
         <description>Offline4</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>524</id>
         <label>Offline4</label>
 	    <font>font12</font> 
@@ -131,7 +131,7 @@
       </control> 
       <control>
         <description>Offline5</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>525</id>
         <label>Offline5</label>
 	    <font>font12</font> 

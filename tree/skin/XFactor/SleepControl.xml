@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>7969</id>
   <defaultcontrol>2</defaultcontrol>
@@ -113,7 +113,7 @@
       </control>
       <control>
         <description>Wait until TV Recording finished</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>6</id>
         <label>Wait until rec. finished</label>
         <onup>5</onup>

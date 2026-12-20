@@ -88,7 +88,7 @@
         <control>
             <id>8</id>
             <description>Verbose Logging</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <onright>9</onright>
             <onup>7</onup>
             <ondown>18</ondown>

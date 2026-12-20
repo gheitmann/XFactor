@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
         <id>7700</id>
         <defaultcontrol>502</defaultcontrol>
@@ -131,7 +131,7 @@
       </control>
       <control>
         <description>hidden mode</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>505</id>
         <label>593</label>
         <font>xfactorTC12</font>

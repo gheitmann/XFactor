@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <!--version="1.0" encoding="utf-8" standalone="yes"-->
 <window>
   <id>604</id>
@@ -114,7 +114,7 @@
       </control>
       <control>
         <description>Search by Genres</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>4</id>
 	    <font>font12</font>
 		<textYOff>0</textYOff>
@@ -132,7 +132,7 @@
       </control>
       <control>
         <description>Search by Title</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>5</id>
 	    <font>font12</font>
 		<textYOff>0</textYOff>
@@ -150,7 +150,7 @@
       </control>
       <control>
         <description>Search by Description</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>6</id>
         <label>922</label>
 	    <font>font12</font>

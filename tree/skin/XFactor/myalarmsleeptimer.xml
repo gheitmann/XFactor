@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>5002</id>
   <defaultcontrol>3</defaultcontrol>
@@ -55,7 +55,7 @@
       
       <control Style="settingsmaintogglebutton">
         <description>SleepTimer On/Off button</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>3</id>
         <label>856</label>
         <onup>17</onup>

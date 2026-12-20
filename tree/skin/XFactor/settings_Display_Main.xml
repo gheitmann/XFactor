@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
 	<id>9000</id>
 	<defaultcontrol>6</defaultcontrol>
@@ -129,7 +129,7 @@
 			    <onright>#defaultcontrol.onright</onright>
 				<description>Keypad Options</description>
 				<description>Monitor Power States</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>11</id>
 				<width>300</width>
 				<label>9109</label>
