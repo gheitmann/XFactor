@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+    <controls>
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <visible>Control.IsVisible(51)</visible>
+            <animation effect="fade" time="500">visiblechange</animation>
+            <!-- *** Icons *** -->
+            <control>
+                <description>VideoCard Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>230</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_videocard.png</texture>
+            </control>
+            <control>
+                <description>TVCard Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>290</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_tvcard.png</texture>
+            </control>
+            <control>
+                <description>Keyboard Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>380</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_keyboard.png</texture>
+            </control>
+            <control>
+                <description>Pointer Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>450</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_pointer.png</texture>
+            </control>
+            <control>
+                <description>Soundcard Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>510</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_soundcard.png</texture>
+            </control>
+            <control>
+                <description>Network Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>570</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_networkcard.png</texture>
+            </control>
+            <control>
+                <description>Devices Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>550</posX>
+                <posY>230</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_device.png</texture>
+            </control>
+            <control>
+                <description>Clients Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>550</posX>
+                <posY>310</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_client.png</texture>
+            </control>
+            <control>
+                <description>Codecs Image</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>550</posX>
+                <posY>370</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_codec.png</texture>
+            </control>
+            <!-- *** Header labels *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>70</posX>
+                <posY>220</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Graphic Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+					<font>font16</font>
+                    <label>Graphic (#HTPCInfo.DisplayDeviceCount):</label>
+                </control>
+                <control>
+                    <description>TV Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>100</height>
+					<font>font16</font>
+                    <label>TV (#HTPCInfo.TVDeviceCount):</label>
+                </control>
+                <control>
+                    <description>Keyboard Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+					<font>font16</font>
+                    <label>Keyboard (#HTPCInfo.KeyboardDeviceCount):</label>
+                </control>
+                <control>
+                    <description>Pointing Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+					<font>font16</font>
+                    <label>Pointing (#HTPCInfo.PointingDeviceCount):</label>
+                </control>
+                <control>
+                    <description>Sound Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+					<font>font16</font>
+                    <label>Sound (#HTPCInfo.SoundDeviceCount):</label>
+                </control>
+                <control>
+                    <description>Network Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+					<font>font16</font>
+                    <height>140</height>
+                    <label>Network (#HTPCInfo.NetworkDeviceCount):</label>
+                </control>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>600</posX>
+                <posY>220</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Drive Device Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>80</height>
+					<font>font16</font>
+                    <label>Drives (#HTPCInfo.DriveCount):</label>
+                </control>
+                <control>
+                    <description>Client Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+					<font>font16</font>
+                    <label>Clients (#HTPCInfo.TVClientCount):</label>
+                </control>
+                <control>
+                    <description>Codecs</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <posX>700</posX>
+                    <posY>250</posY>
+					<font>font16</font>
+                    <label>Codecs (#HTPCInfo.CodecCount):</label>
+                </control>
+            </control>
+            <!-- *** Row 1 Values *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>70</posX>
+                <posY>250</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Graphic Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.DisplayDevice1Description (Driver version #HTPCInfo.DisplayDevice1DriverVersion)</label>
+                </control>
+                <!-- *** TV Devices *** -->
+                <control>
+                    <description>TV device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice3Type), #HTPCInfo.TVDevice3Enabled</label>
+                </control>
+                <control>
+                    <description>TV device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>80</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.TVDevice4Name (#HTPCInfo.TVDevice4Type), #HTPCInfo.TVDevice4Enabled</label>
+                </control>
+
+                <!-- *** Keyboard Devices *** -->
+                <control>
+                    <description>Keyboard Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.KeyboardDevice1Name</label>
+                </control>
+                <!-- *** Pointing Devices *** -->
+                <control>
+                    <description>Pointing Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.PointingDevice1Name (#HTPCInfo.PointingDevice1Manufacturer)</label>
+                </control>
+                <!--
+                <control>
+                    <description>Pointing Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>font12</font>
+                    <label>#HTPCInfo.PointingDevice2Name (#HTPCInfo.PointingDevice2Manufacturer)</label>
+                </control>
+                <control>
+                    <description>Pointing Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>font12</font>
+                    <label>#HTPCInfo.PointingDevice3Name (#HTPCInfo.PointingDevice3Manufacturer)</label>
+                </control>
+                <control>
+                    <description>Pointing Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>40</height>
+                    <font>font12</font>
+                    <label>#HTPCInfo.PointingDevice4Name (#HTPCInfo.PointingDevice4Manufacturer)</label>
+                </control>
+                -->
+                <!-- *** Sound Devices *** -->
+                <control>
+                    <description>Sound Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.SoundDevice1Name (#HTPCInfo.SoundDevice1Manufacturer)</label>
+                </control>
+                <!--
+                <control>
+                    <description>Sound Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>font12</font>
+                    <label>#HTPCInfo.SoundDevice2Name (#HTPCInfo.SoundDevice2Manufacturer)</label>
+                </control>
+                <control>
+                    <description>Sound Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>40</height>
+                    <font>font12</font>
+                    <label>#HTPCInfo.SoundDevice3Name (#HTPCInfo.SoundDevice3Manufacturer)</label>
+                </control>
+                -->
+                <!-- *** Network Devices *** -->
+                <control>
+                    <description>Network Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkDevice5Description (#HTPCInfo.NetworkDevice5Manufacturer) #HTPCInfo.NetworkDevice5Type</label>
+                </control>
+                <control>
+                    <description>Network Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkDevice2Description (#HTPCInfo.NetworkDevice2Manufacturer) #HTPCInfo.NetworkDevice2Type</label>
+                </control>
+                <control>
+                    <description>Network Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkDevice3Description (#HTPCInfo.NetworkDevice3Manufacturer) #HTPCInfo.NetworkDevice3Type</label>
+                </control>
+                <control>
+                    <description>Network Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkDevice4Description (#HTPCInfo.NetworkDevice4Manufacturer) #HTPCInfo.NetworkDevice4Type</label>
+                </control>
+                <control>
+                    <description>Network Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkDevice1Description (#HTPCInfo.NetworkDevice1Manufacturer) #HTPCInfo.NetworkDevice1Type</label>
+                </control>
+            </control>
+            <!-- *** Row 2 valus *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>600</posX>
+                <posY>250</posY>
+                <layout>StackLayout</layout>
+                <!-- *** Drive Devices *** -->
+                <control>
+                    <description>Drive Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Drive1Model, Interface #HTPCInfo.Drive1InterfaceType, Format #HTPCInfo.Drive1Type, #HTPCInfo.Drive1PartitionCount partition(s)</label>
+                </control>
+                <control>
+                    <description>Drive Device Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Drive2Model, Interface #HTPCInfo.Drive2InterfaceType, Format #HTPCInfo.Drive2Type, #HTPCInfo.Drive2PartitionCount partition(s)</label>
+                </control>
+                <!-- *** Clients *** -->
+                <control>
+                    <description>Client Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>60</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (active #HTPCInfo.TVClient1Active)</label>
+                </control>
+                <control>
+                    <description>Codec Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>Codecs (#HTPCInfo.CodecCount):</label>
+                </control>
+                <control>
+                    <description>Codec Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Codec1Description (#HTPCInfo.Codec1Manufacturer) Version #HTPCInfo.Codec1Version</label>
+                </control>
+                <control>
+                    <description>Codec Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Codec3Description (#HTPCInfo.Codec3Manufacturer) Version #HTPCInfo.Codec3Version</label>
+                </control>
+                <control>
+                    <description>Codec Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Codec13Description (#HTPCInfo.Codec13Manufacturer) Version #HTPCInfo.Codec13Version</label>
+                </control>
+                <control>
+                    <description>Codec Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Codec14Description (#HTPCInfo.Codec14Manufacturer) Version #HTPCInfo.Codec14Version</label>
+                </control>
+                <control>
+                    <description>Codec Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>40</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Codec2Description (#HTPCInfo.Codec2Manufacturer) Version #HTPCInfo.Codec2Version</label>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>

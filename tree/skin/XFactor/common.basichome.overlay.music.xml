@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>  
+  <controls>
+   
+    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>2000</posX>
+      <label>#Play.Current.Artist</label>
+      <visible>player.hasmedia+control.hastext(3337)</visible>
+    </control> 
+   
+	<control>
+		<description>Overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>music_now_playing_overlay.png</texture>		
+		<visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+	</control>  	
+		
+    <control>
+	  <description>Music Thumb Default</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>18</posX>
+      <posY>480</posY>
+      <width>206</width>
+      <height>208</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>      
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)+!Control.hasthumb(987896)</visible>
+    </control>
+	
+    <control>
+	  <description>Music Thumb</description>
+      <id>987896</id>
+      <type>image</type>
+      <posX>18</posX>
+      <posY>480</posY>
+      <width>206</width>
+      <height>208</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#Play.Current.Thumb</texture>     
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>	  
+    </control>	
+    
+	<control>
+      <description>Frame Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>2</posX>
+      <posY>470</posY>
+      <width>235</width>
+      <height>229</height>
+      <texture>poster_frame_rounder_corners_flip.png</texture>	    
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>		
+	  
+	 <control>
+      <type>label</type>
+      <description>artist label shadow</description>
+      <id>0</id>
+      <posX>246</posX>
+      <posY>591</posY>
+      <width>565</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>font32</font>	  
+	  <textcolor>ff000000</textcolor>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>
+	
+    <control>
+      <type>label</type>
+      <description>artist label</description>
+      <id>0</id>
+      <posX>245</posX>
+      <posY>590</posY>
+      <width>565</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>font32</font>	  
+	  <textcolor>ffffffff</textcolor> 
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>
+	
+	<control>
+      <type>label</type>
+      <description>album label shadow</description>
+      <id>0</id>
+      <posX>436</posX>
+      <posY>648</posY>
+      <width>565</width>
+      <height>26</height>
+      <label>#Play.Current.Album | #Play.Current.Year</label>
+      <font>fontLowerCase20</font>
+	  <textcolor>ff000000</textcolor>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>	
+	
+    <control>
+      <type>label</type>
+      <description>album label</description>
+      <id>0</id>
+      <posX>435</posX>
+      <posY>647</posY>
+      <width>565</width>
+      <height>26</height>
+      <label>#Play.Current.Album | #Play.Current.Year</label>
+      <font>fontLowerCase20</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>
+  
+	<control>
+      <type>label</type>
+      <description>track label shadow</description>
+      <id>0</id>
+      <posX>436</posX>
+      <posY>681</posY>
+      <width>565</width>
+      <height>26</height>
+      <label>#Play.Current.Title [#duration]</label>
+      <font>fontLowerCase18</font>
+	  <textcolor>ff000000</textcolor>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control> 		
+	
+	<control>
+      <type>label</type>
+      <description>track label</description>
+      <id>0</id>
+      <posX>435</posX>
+      <posY>681</posY>
+      <width>565</width>
+      <height>26</height>
+      <label>#Play.Current.Title [#duration]</label>
+      <font>fontLowerCase18</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control> 	
+		  
+	<control>
+      <description>play time shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <width>150</width>
+      <height>40</height>
+      <posX>246</posX>
+      <posY>636</posY>
+      <align>left</align>
+      <label>#currentplaytime</label>
+      <textcolor>25000000</textcolor>
+      <font>xfactorTC30</font>		  
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>	
+	
+	<control>
+      <description>play time</description>
+      <type>label</type>
+      <id>0</id>
+      <width>150</width>
+      <height>40</height>
+      <posX>245</posX>
+      <posY>635</posY>
+      <align>left</align>
+      <label>#currentplaytime</label>
+      <textcolor>30FFFFFF</textcolor>
+      <font>xfactorTC30</font>		
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>	
+
+    <control>
+      <type>fadelabel</type>
+      <description>up next label shadow</description>
+      <id>0</id>
+      <posX>1181</posX>
+      <posY>621</posY>
+      <label>4541</label>
+	  <width>160</width>
+	  <align>right</align>
+      <font>fontLowerCase14</font>   
+	<textcolor>ff000000</textcolor>
+	<scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>	
+	
+    <control>
+      <type>fadelabel</type>
+      <description>up next label</description>
+      <id>20</id>
+      <posX>1180</posX>
+      <posY>620</posY>
+      <label>4541</label>
+	  <width>160</width>
+	  <align>right</align>
+      <font>fontLowerCase14</font>   
+	<textcolor>ff99CCCC</textcolor> 
+	<scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>	
+    
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label shadow</description>
+      <id>0</id>
+      <posX>1181</posX>
+      <posY>651</posY>
+      <width>160</width>
+	  <align>right</align>
+      <label>#Play.Next.Artist</label>
+      <font>fontLowerCase14</font>     
+		<textcolor>ff000000</textcolor>  
+		<scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>		
+	
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>123</id>
+      <posX>1180</posX>
+      <posY>650</posY>
+      <width>160</width>
+	  <align>right</align>
+      <label>#Play.Next.Artist</label>
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+      <font>fontLowerCase14</font>     	  
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>	
+    
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label shadow</description>
+      <id>0</id>
+      <posX>1181</posX>
+      <posY>681</posY>
+      <width>160</width>
+	  <align>right</align>
+      <label>#Play.Next.Title</label>
+      <font>fontLowerCase14</font>      
+	  <textcolor>ff000000</textcolor>
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>
+    </control>		
+	
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>121</id>
+      <posX>1180</posX>
+      <posY>680</posY>
+      <width>160</width>
+	  <align>right</align>
+      <label>#Play.Next.Title</label>
+      <font>fontLowerCase14</font>     
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>	  
+    </control>				  
+    
+	<control>
+      <type>label</type>
+      <description>dummy label</description>
+      <id>9867891</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <label></label>
+	  <visible>Control.HasText(123)+Control.isvisible(98761234)+control.isvisible(3337)</visible>	
+    </control>
+	
+	<control>
+	  <description>Music Next Thumb Default</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>1193</posX>
+      <posY>631</posY>
+      <width>77</width>
+      <height>77</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>     
+	  <visible>Control.isvisible(98761234)+Control.IsVisible(9867891)+control.isvisible(3337)+!Control.hasthumb(987893)</visible>
+    </control>	
+	
+    <control>
+	  <description>Music Next Thumb</description>
+      <id>987893</id>
+      <type>image</type>
+      <posX>1193</posX>
+      <posY>631</posY>
+      <width>77</width>
+      <height>77</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#Play.Next.Thumb</texture>
+      <visible>Control.isvisible(98761234)+control.isvisible(3337)</visible>		  
+    </control>	
+    	    
+	<control>
+      <description>Frame Next Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1187</posX>
+      <posY>627</posY>
+      <width>88</width>
+      <height>85</height>
+      <texture>poster_frame_rounder_corners_small.png</texture>
+	  <visible>Control.IsVisible(9867891)+Control.isvisible(98761234)+control.isvisible(3337)</visible>	
+    </control>		
+	    
+  </controls>
+  <animation effect="fade" start="0" end="100" time="350">VisibleChange</animation>
+</window>

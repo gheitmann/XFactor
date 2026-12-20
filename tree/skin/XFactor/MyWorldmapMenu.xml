@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>10235</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<controls>
+
+                        <control>
+                                <type>group</type>
+                                <description>group element</description>                                
+        <posX>70</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+        <layout>StackLayout(2,Horizontal)</layout>
+                                <control>
+                                        <description>Search address or Location</description>
+                                        <type>button</type>
+                                        <id>2</id>
+                                        <label>ADDRESS OR LOCATION</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>200</width>
+		  <textYOff>0</textYOff>
+          <onleft>12</onleft>
+		  <onright>3</onright>
+          <onup>2</onup>
+		  <ondown>2</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                                </control>
+                                <control>
+                                        <description>Search placename</description>
+                                        <type>button</type>
+                                        <id>3</id>
+                                        <label>PLACENAME</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>2</onleft>
+		  <onright>5</onright>
+          <onup>3</onup>
+		  <ondown>3</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                                </control>
+                                <control>
+                                        <description>Last Search Result</description>
+                                        <type>button</type>
+                                        <id>5</id>
+                                        <label>LAST SEARCH RESULT</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>3</onleft>
+		  <onright>6</onright>
+          <onup>5</onup>
+		  <ondown>5</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                                </control>
+                                <control>
+                                        <description>Placemarks</description>
+                                        <type>button</type>
+                                        <id>6</id>
+                                        <label>PLACEMARKS</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>5</onleft>
+		  <onright>8</onright>
+          <onup>6</onup>
+		  <ondown>6</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                                </control>
+                                <control>
+                                        <description>Toggle ZoomMode</description>
+                                        <type>button</type>
+                                        <id>8</id>
+                                        <label>ZOOM MODE</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>6</onleft>
+		  <onright>10</onright>
+          <onup>8</onup>
+		  <ondown>8</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                                </control>      
+                                <control>
+                                        <description>Choose a maptype</description>
+                                        <type>button</type>
+                                        <id>10</id>
+                                        <label>CHOOSE MAPTYPE</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>8</onleft>
+		  <onright>12</onright>
+          <onup>10</onup>
+		  <ondown>10</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                                </control>
+                                <control>
+                                        <description>Options</description>
+                                        <type>button</type>
+                                        <id>12</id>
+                                        <label>496</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>10</onleft>
+		  <onright>2</onright>
+          <onup>12</onup>
+		  <ondown>12</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>n>
+                                </control>                      
+                        </control>
+	    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>-2</posY>
+	  <width>1244</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>	
+</controls>
+</window>

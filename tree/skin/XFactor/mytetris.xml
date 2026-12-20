@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>7776</id>
+  <defaultcontrol>2</defaultcontrol>
+  	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:7776</define>  
+
+  <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+    </control>
+	
+	<control>
+      <description>Tetris background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>mytetris_bg.png</texture>  
+	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+    </control>
+	
+	<control>
+      <description>Header</description>
+      <type>label</type>
+      <id>1</id>
+        <posX>40</posX>
+        <posY>30</posY>
+      <width>730</width>
+      <label>Tetris</label>
+      <font>xfactorTC50</font>
+      <align>left</align>
+	  <textcolor>25ffffff</textcolor>
+    </control>	
+
+
+    <control>
+      <id>204</id>
+      <type>image</type>
+      <posX>190</posX>
+      <posY>285</posY>
+      <width>199</width>
+      <height>199</height>
+      <texture>#selectedthumb</texture>
+      <visible>facadeview.list</visible>
+	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>	  
+    </control>	
+	
+	  <control>
+        <description>Menu label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>40</posX>
+        <posY>155</posY>
+        <label>924</label>
+		<font>font32</font>
+		<width>300</width>
+	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control>	
+
+      <control>
+        <description>New Game</description>
+        <type>button</type>
+        <id>2</id>
+        <posX>40</posX>
+        <posY>215</posY>
+        <label>19002</label>
+        <onright>10</onright>
+        <onup>17</onup>
+		<font>font12</font>
+		<height>35</height>
+		<width>250</width>
+		<textureFocus>listbg_fo.png</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control>
+      <control>
+        <description>Sounds</description>
+        <type>togglebutton</type>
+        <id>4</id>
+        <posX>40</posX>
+        <posY>255</posY>
+        <label>19004</label>
+        <onright>10</onright>
+		<font>font12</font>
+		<width>250</width>
+		<textureFocus>listbg_togglebutton_on_fo.png</textureFocus>
+		<textureNoFocus>listbg_togglebutton_on_nf.png</textureNoFocus>
+		<AltTextureFocus>listbg_togglebutton_off_fo.png</AltTextureFocus>
+		<AltTextureNoFocus>listbg_togglebutton_off_nf.png</AltTextureNoFocus>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control> 
+	  
+	  	  <control>
+        <description>Highscore Menu label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>40</posX>
+        <posY>470</posY>
+        <label>Results</label>
+		<font>font22</font>
+		<textcolor>ffffffff</textcolor>	 
+      </control>
+	  
+    <control>
+      <description>info group</description>
+      <type>group</type>     
+      <control>
+        <description>Score: label</description>
+        <type>label</type>
+        <id>201</id>
+        <posX>40</posX>
+        <posY>512</posY>
+        <label>19005</label>
+		<font>font12</font>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>
+      </control>
+      <control>
+        <description>Score</description>
+        <type>label</type>
+        <id>202</id>
+        <posX>320</posX>
+        <posY>512</posY>
+        <width>288</width>
+        <align>right</align>
+		<font>font12</font>
+        <label>#tetris_score</label>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control>
+      <control>
+        <description>Level: label</description>
+        <type>label</type>
+        <id>203</id>
+        <posX>40</posX>
+        <posY>555</posY>
+        <label>19006</label>
+		<font>font12</font>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control>
+      <control>
+        <description>Level</description>
+        <type>label</type>
+        <id>204</id>
+        <posX>320</posX>
+        <posY>555</posY>
+        <width>288</width>
+        <align>right</align>
+        <label>#tetris_level</label>
+		<font>font12</font>
+		<animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>
+      </control>
+      <control>
+        <description>Lines: label</description>
+        <type>label</type>
+        <id>205</id>
+        <posX>40</posX>
+        <posY>597</posY>
+        <label>19007</label>
+		<font>font12</font>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control>
+      <control>
+        <description>Lines</description>
+        <type>label</type>
+        <id>206</id>
+        <posX>320</posX>
+        <posY>597</posY>
+        <width>288</width>
+        <align>right</align>
+        <label>#tetris_lines</label>
+		<font>font12</font>
+	    <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>		
+      </control>
+      <control>
+        <description>Highscore: label</description>
+        <type>label</type>
+        <id>205</id>
+        <posX>40</posX>
+        <posY>640</posY>
+        <label>19008</label>
+		<font>font12</font>
+		<animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>
+      </control>
+      <control>
+        <description>Highscore</description>
+        <type>label</type>
+        <id>206</id>
+        <posX>320</posX>
+        <posY>640</posY>
+        <width>288</width>
+        <align>right</align>
+        <label>#tetris_highscore</label>
+		<font>font12</font>
+		<animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>
+      </control>
+	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>
+    </control>
+	
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <control>
+        <description>Tetris control</description>
+        <type>tetris</type>
+        <id>10</id>
+        <posX>515</posX>
+        <posY>140</posY>
+        <width>702</width>
+        <height>562</height>
+        <font>font14</font>
+        <textcolor>ffffffff</textcolor>
+        <onback>2</onback>
+        <onleft>2</onleft>
+        <onright>10</onright>
+        <onup>10</onup>
+        <ondown>10</ondown>
+        <texture>no99.png</texture>
+        <texturefocus>no99.png</texturefocus>
+        <textureLeft>tetris\guide.png</textureLeft>
+        <textureRight>tetris\guide.png</textureRight>
+        <nextblockx>320</nextblockx>
+        <nextblocky>420</nextblocky>	    
+      </control>	  
+	  	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>
+    </control>
+
+    <!--<import>common.overlays.xml</import>-->
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+	
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

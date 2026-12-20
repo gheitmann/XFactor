@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="XFactorMenuSelector">
+    <entry name="MenuLayout">HorizontalRSS</entry>
+    <entry name="MovingPictureLayout">2</entry>
+    <entry name="TVSeriesLayout">2</entry>
+    <entry name="TVGuideRows">2</entry>
+    <entry name="TVMiniGuideRows">1</entry>
+    <entry name="WeatherForecastAllaysOn">1</entry>
+    <entry name="Animations">1</entry>
+    <entry name="MusicNowPlayingLayout">3</entry>
+    <entry name="UseOverlay">2</entry>
+    <entry name="MusicPlaylistLayout">3</entry>
+    <entry name="ColorTheme">Yellow (dark) - Default</entry>
+    <entry name="KenBurnsBasicHome">0</entry>
+    <entry name="KenBurnsGlobalSearch">0</entry>
+    <entry name="KenBurnsLastFM">0</entry>
+    <entry name="KenBurnsLyrics">0</entry>
+    <entry name="KenBurnsMusicLibrary">0</entry>
+    <entry name="KenBurnsMusicNowPlaying">0</entry>
+    <entry name="KenBurnsMusicPlaylist">0</entry>
+    <entry name="KenBurnsMusicVids">0</entry>
+    <entry name="KenBurnsMVids">0</entry>
+    <entry name="KenBurnsMyVideo">0</entry>
+    <entry name="KenBurnsOnlineVideos">0</entry>
+    <entry name="KenBurnsRadio">0</entry>
+    <entry name="KenBurnsRadioTime">0</entry>
+    <entry name="KenBurnsSpotifier">0</entry>
+    <entry name="KenBurnsSpotifyMP">0</entry>
+    <entry name="KenBurnsTVSection">0</entry>
+    <entry name="KenBurnsYouTube">0</entry>
+    <entry name="KenBurnsScoreCenter">0</entry>
+  </section>
+</profile>

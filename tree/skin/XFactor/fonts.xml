@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<fonts>
+<define>font15:font16</define>
+<define>font17:font18</define>
+  <!-- This file contains all the fonts used by the skin. Each font can be configured seperately and uses the 
+       following format format: 
+	<font>
+		<name>name of font used in the skin .xml files</name>
+		<filename>name of the font</filename>
+		<height>height of the font</height>
+		<bold>[yes|no]</bold>
+		<italic>[yes|no]</italic>
+		<start>start character (numeric) default : 0</start>
+		<end>end character (numeric) default : 255</end>
+	</font>
+  !-->
+
+     <!-- Default -->   
+  <font>
+    <name>font10</name>
+    <filename>Fluid Body Caps</filename>
+    <height>10</height>
+    <start>0</start>
+    <end>1536</end>
+  </font>  
+  
+  <font>
+    <name>font11</name>
+    <filename>Fluid Body Caps</filename>
+    <height>11</height>
+    <start>0</start>
+    <end>1536</end>
+  </font>   
+  
+  <font>
+    <name>font12</name>
+    <filename>Fluid Body Caps</filename>
+    <height>13</height>
+    <start>0</start>
+    <end>1536</end>
+  </font>   
+  
+  <font>
+    <name>font13</name>
+    <filename>Fluid Body Caps</filename>
+    <height>12</height>
+    <start>0</start>
+    <end>1536</end>
+  </font>   
+  
+  <font>
+    <name>font14</name>
+    <filename>Fluid Body Caps</filename>
+    <height>14</height>
+    <start>0</start>
+    <end>1536</end>
+  </font>     
+  
+  <font>
+    <name>font16</name>
+    <filename>Fluid Body Caps</filename>
+    <height>16</height>
+    <start>0</start>
+    <end>1536</end>
+  </font>   
+  
+  <font>
+    <name>font18</name>
+    <filename>Fluid Body Caps</filename>
+    <height>18</height>
+    <start>0</start>
+    <end>1536</end>	
+	<bold>yes</bold>
+  </font>
+  
+  <font>
+    <name>font22</name>
+    <filename>Sansation Bold</filename>
+    <height>22</height>
+    <start>0</start>
+    <end>1536</end>	
+	<bold>no</bold>
+  </font>
+  
+   <font>
+    <name>font32</name>
+    <filename>Sansation Bold</filename>
+    <height>32</height>
+    <start>0</start>
+    <end>1536</end>	
+    <bold>no</bold>
+  </font>  
+  
+  <font>
+    <name>fontLowerCase13</name>
+    <filename>Fluid</filename>
+    <height>13</height>
+    <start>0</start>
+    <end>1536</end>	
+    <bold>no</bold>
+  </font> 
+  
+  <font>
+    <name>fontLowerCase14</name>
+    <filename>Fluid</filename>
+    <height>14</height>
+    <start>0</start>
+    <end>1536</end>	
+    <bold>no</bold>
+  </font>  
+  
+  <font>
+    <name>fontLowerCase16</name>
+    <filename>Fluid</filename>
+    <height>16</height>
+    <start>0</start>
+    <end>1536</end>	
+    <bold>no</bold>
+  </font>
+  
+  <font>
+    <name>fontLowerCase18</name>
+    <filename>Sansation</filename>
+    <height>18</height>
+    <start>0</start>
+    <end>1536</end>	
+    <bold>no</bold>
+  </font>
+  
+  <font>
+    <name>fontLowerCase20</name>
+    <filename>Sansation</filename>
+    <height>20</height>
+    <start>0</start>
+    <end>1536</end>	
+    <bold>no</bold>
+  </font>  
+  
+  <!-- X-Face Title Caps --> 
+  <font>
+    <name>xfactorTC10</name>
+	<filename>Fluid Title Caps</filename>	
+    <height>10</height>
+    <start>0</start>
+    <end>1536</end>
+    <bold>no</bold>
+  </font>     
+  
+  <font>
+    <name>xfactorTC11</name>
+	<filename>Fluid Title Caps</filename>	
+    <height>11</height>
+    <start>0</start>
+    <end>1536</end>
+    <bold>no</bold>
+  </font> 
+  
+  <font>
+    <name>xfactorTC12</name>
+	<filename>Fluid Title Caps</filename>	
+    <height>12</height>
+    <start>0</start>
+    <end>1536</end>
+    <bold>no</bold>
+  </font> 
+  
+  <font>
+    <name>xfactorTC14</name>
+	<filename>Fluid Title Caps</filename>	
+    <height>14</height>
+    <start>0</start>
+    <end>1536</end>
+    <bold>no</bold>
+  </font>   
+  
+   <font>
+    <name>xfactorTC30</name>
+	<filename>Fluid Title Caps</filename>	
+    <height>50</height>
+    <start>0</start>
+    <end>1536</end>
+    <bold>no</bold>
+  </font>
+    
+    <font>
+    <name>xfactorTC50</name>
+	<filename>Fluid Title Caps</filename>	
+    <height>70</height>
+    <start>0</start>
+    <end>1536</end>
+    <bold>no</bold>
+  </font>
+  
+    
+</fonts>

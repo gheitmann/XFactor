@@ -1,0 +1,87 @@
+<window>
+	<id>40918376</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<controls>
+		
+				<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>svtplay_bg.png</texture>
+		</control>
+		
+		<control>
+			<type>label</type>
+			<description>Top Title</description>
+			<id>6</id>
+			<posX>493</posX>
+			<posY>13</posY>
+			<width>350</width>
+			<font>xfactorTC12</font>
+			<align>right</align>
+			<visible>yes</visible>
+			<label>#header.label</label>
+			<visible>no</visible>
+		</control>
+
+
+		<control>
+			<type>image</type>
+			<description>movie poster</description>
+			<id>1</id>
+		  <posX>50</posX>
+		  <posY>300</posY>
+		  <width>319</width>
+		  <height>185</height>
+			<visible>yes</visible>
+			<texture>#picture</texture>
+		</control>
+		
+		<control>
+		  <description>Bg Video</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>10</posX>
+		  <posY>270</posY>
+		  <width>410</width>
+		  <height>266</height>
+		  <texture>thumb_rounded_flip.png</texture> 	  
+		</control>	
+		
+		<control>
+			<description>textarea</description>
+			<type>textboxscrollup</type>
+			<id>141</id>
+			<posX>50</posX>
+			<posY>500</posY>
+			<width>600</width>
+			<height>150</height>
+			<font>fontLowerCase13</font>
+			<textcolor>ffffffff</textcolor>
+			<label>#description</label>
+			<visible>yes</visible>
+			<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV Show Title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>50</posX>
+			<posY>250</posY>
+			<width>850</width>
+			<font>font22</font>
+			<label>#selecteditem</label>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>
+		<!-- importing the default video facade view, with id 50 -->
+<import>common.facade.onlinevids.xml</import>
+		<!--<import>common.overlays.xml</import>-->		
+		<import>common.time.xml</import>
+	</controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

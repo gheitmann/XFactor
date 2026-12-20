@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+      <animation effect="slide" time="250" end="800,0">WindowClose</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+		  <posX>570</posX>
+	      <posY>220</posY>		  
+		  <width>650</width>		  
+		  <height>550</height>		  
+          <id>50</id>
+          <scrollOffset>2</scrollOffset>
+	<onleft>2</onleft>	
+    <spinWidth>46</spinWidth>
+    <spinHeight>33</spinHeight>
+    <spinPosX>1111</spinPosX>
+    <spinPosY>690</spinPosY>
+    <spinAlign>Right</spinAlign>
+    <spinColor>ffffffff</spinColor>
+    <textureUp>page_up_nofocus.png</textureUp>
+    <textureDown>page_down_nofocus.png</textureDown>
+    <textureUpFocus>page_up_focus.png</textureUpFocus>
+    <textureDownFocus>page_down_focus.png</textureDownFocus>
+    <textureFocus>list_sub_focus.png</textureFocus>
+    <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+    <textureHeight>40</textureHeight>
+    <image>emtpy.png</image>
+    <font>fontLowerCase13</font>
+    <shadedColor>20ffffff</shadedColor>
+    <selectedColor>80000000</selectedColor>
+    <playedColor>ffa0d0ff</playedColor>
+    <textcolor>ffffffff</textcolor>
+    <textcolor2>ffffffff</textcolor2>
+    <textcolor3>ffffffff</textcolor3>
+    <colordiffuse>ffffffff</colordiffuse>
+    <remoteColor>ffFFA075</remoteColor>
+    <downloadColor>ff80ff80</downloadColor>
+    <scrollStartDelaySec>1</scrollStartDelaySec>
+    <textXOff>8</textXOff>
+    <textYOff>5</textYOff>
+    <textXOff2>0</textXOff2>
+    <textYOff2>5</textYOff2>
+    <itemWidth>32</itemWidth>
+    <itemHeight>32</itemHeight>
+    <IconXOff>12</IconXOff>
+    <IconYOff>4</IconYOff>
+    <suffix>|</suffix>	
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+		  <posX>260</posX>
+		  <width>440</width>
+          <id>50</id>
+          <scrollOffset>0</scrollOffset>
+          <onleft>2</onleft>
+          <onright>2</onright>
+    <spinWidth>46</spinWidth>
+    <spinHeight>33</spinHeight>
+    <spinPosX>1057</spinPosX>
+    <spinPosY>662</spinPosY>
+    <spinAlign>Right</spinAlign>
+    <spinColor>ffffffff</spinColor>
+    <textureUp>page_up_nofocus.png</textureUp>
+    <textureDown>page_down_nofocus.png</textureDown>
+    <textureUpFocus>page_up_focus.png</textureUpFocus>
+    <textureDownFocus>page_down_focus.png</textureDownFocus>
+    <itemWidth>155</itemWidth>
+    <itemHeight>160</itemHeight>
+    <textureWidth>132</textureWidth>
+    <textureHeight>132</textureHeight>
+    <thumbWidth>123</thumbWidth>
+    <thumbHeight>125</thumbHeight>
+    <thumbPosX>4</thumbPosX>
+    <thumbPosY>2</thumbPosY>
+    <imageFolder>icon_empty_nofocus.png</imageFolder>
+    <imageFolderFocus>icon_empty_focus.png</imageFolderFocus>
+    <font>fontLowerCase13</font>
+    <selectedColor>ffffffff</selectedColor>
+    <textcolor>ffffffff</textcolor>
+    <colordiffuse>ffffffff</colordiffuse>
+    <remoteColor>ffFFA075</remoteColor>
+    <downloadColor>ff80ff80</downloadColor>
+    <scrollStartDelaySec>1</scrollStartDelaySec>
+    <suffix>|</suffix>
+    <textureWidthBig>192</textureWidthBig>
+    <textureHeightBig>135</textureHeightBig>
+    <itemWidthBig>252</itemWidthBig>
+    <itemHeightBig>177</itemHeightBig>
+    <thumbWidthBig>149</thumbWidthBig>
+    <thumbHeightBig>105</thumbHeightBig>
+    <thumbPosXBig>21</thumbPosXBig>
+    <thumbPosYBig>15</thumbPosYBig>
+    <thumbZoom>yes</thumbZoom>
+    <enableFocusZoom>yes</enableFocusZoom>
+    <textXOff>0</textXOff>
+    <textYOff>0</textYOff>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>23375</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <description>BG</description>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>280</posX>
+      <posY>215</posY>
+      <width>720</width>
+      <height>290</height>
+      <texture>dialogmiddle.png</texture>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>dialog Heading</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>373</posX>
+      <posY>275</posY>
+      <width>524</width>
+      <label></label>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>dialog line</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>373</posX>
+      <posY>360</posY>
+      <label></label>
+      <align>center</align>
+      <width>524</width>
+      <font>font18</font>
+      <textcolor>ffffffff</textcolor>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>OK button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>895</posX>
+      <posY>265</posY>
+      <width>50</width>
+      <height>50</height>      
+      <textureFocus>dialogue_shutdown_focus.png</textureFocus>
+      <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+      <label>-</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

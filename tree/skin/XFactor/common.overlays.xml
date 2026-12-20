@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--
+Contains Music and Video Overlay
+same location everywhere
+-->
+<window>
+  <controls>
+    <!--                                    :: DUMMY / BACKGROUND ::                                    -->
+    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>2000</posX>
+      <label>#Play.Current.Album</label>
+      <visible>player.hasmedia+control.hastext(3337)</visible>
+    </control>
+    <control>
+      <description>dummy (visible when there is a next track)</description>
+      <type>label</type>
+      <id>3338</id>
+      <posX>2000</posX>
+      <label>#Play.Next.Title</label>
+      <visible>player.hasmedia+control.hastext(3338)</visible>
+    </control>    	
+			<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>26</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay_bg.png</texture>
+	  <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>       
+    </control>			
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>150</posX>
+      <posY>37</posY>
+      <width>255</width>
+      <height>113</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+      <texture>#fanarthandler.music.overlay.play</texture>
+	  <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>        
+    </control>	
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>26</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay_cutout.png</texture>
+	  <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>         
+    </control>		
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>26</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay_transp.png</texture>
+	  <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>       
+    </control>		
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>26</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay_glass.png</texture>
+	  <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>      
+    </control>		
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>26</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay.png</texture>
+	  <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>      
+    </control>	
+	
+	
+    <control>
+      <description>Bg Now Playing Video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>44</posY>
+      <width>159</width>
+      <height>96</height>
+      <texture>LCD.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+
+
+	
+<control>
+      <description>White line separator video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>199</posX>
+      <posY>64</posY>
+      <width>210</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+      <!-- Not visible in regular home and my plugins -->
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+	<control>
+      <description>White line separator music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>151</posX>
+      <posY>58</posY>
+      <width>240</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+      <!-- Not visible in regular home and my plugins -->
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+    <!--                                    :: MUSIC OVERLAY IN BASIC HOME ::                                    -->
+	
+
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>25</posX>
+      <posY>39</posY>
+      <width>108</width>
+      <height>108</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]+!Control.hasthumb(981412)</visible>
+    </control>	
+	
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <id>981412</id>
+      <posX>25</posX>
+      <posY>39</posY>
+      <width>108</width>
+      <height>108</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#Play.Current.Thumb</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+	
+	    <control>
+      <description>Bg Now Playing Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>24</posX>
+      <posY>38</posY>
+      <width>110</width>
+      <height>110</height>
+      <texture>music_frame_overlay.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>
+	<control>
+      <description>artist info label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>240</width>
+      <height>40</height>
+      <posX>152</posX>
+      <posY>42</posY>
+      <label>#Play.Current.Artist</label>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+      <font>xfactorTC10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>	
+    
+    <control>
+      <description>album info label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>240</width>
+      <height>40</height>
+      <posX>150</posX>
+      <posY>62</posY>
+      <label>#Play.Current.Album</label>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>	
+
+<control>
+      <description>now playing label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>240</width>
+      <height>45</height>
+      <posX>150</posX>
+      <posY>89</posY>
+      <label>4540</label>
+      <align>left</align>
+      <textcolor>ff99CCCC</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>		
+
+    <control>
+      <description>title info label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>240</width>
+      <height>40</height>
+      <posX>150</posX>
+      <posY>104</posY>
+      <label>#Play.Current.Title</label>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>		    
+	    <control>
+      <description>play time / duration label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>180</width>
+      <height>40</height>
+      <posX>150</posX>
+      <posY>119</posY>
+      <align>left</align>
+      <label>#currentplaytime / #duration</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+    
+    <!--                                    :: VIDEO OVERLAY IN BASIC HOME ::                                    -->
+    <control>
+      <description>video preview window BACKGROUND</description>
+      <type>button</type>
+      <id>17</id>
+	  <posX>38</posX>
+      <posY>49</posY>
+      <width>144</width>
+      <height>87</height>
+      <textureFocus>video_window_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <action>18</action>
+      <ondown>50</ondown>
+      <onright>77012</onright>
+      <onleft>1903</onleft>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>
+	
+    <control>
+      <description>video preview window</description>
+      <type>videowindow</type>
+      <id>0</id>
+      <posX>38</posX>
+      <posY>49</posY>
+      <width>144</width>
+      <height>87</height>
+      <textureFocus>-</textureFocus>	 
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+    <control>
+      <description>artist info label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>45</posY>
+      <width>180</width>
+      <height>40</height>
+      <label>#Play.Current.Title</label>
+      <textcolor>ffffffff</textcolor>
+      <font>xfactorTC10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+  
+    <control>
+      <description>year info label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>65</posY>
+      <width>180</width>
+      <height>40</height>
+      <label>#Play.Current.Year</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+   
+    <control>
+      <description>album info label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>80</posY>
+      <width>180</width>
+      <height>40</height>
+      <label>#Play.Current.Genre</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+    
+    <control>
+      <description>album info label</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>95</posY>
+      <width>180</width>
+      <height>40</height>
+      <label>#Play.Current.Director</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+    
+    <control>
+      <description>play time / duration label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>110</posY>
+      <width>180</width>
+      <height>40</height>
+      <label>#currentplaytime / #duration</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font10</font>
+      <visible>![facadeview.smallicons|facadeview.largeicons]+!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+<!--	  <animation effect="fade" start="200" end="0" time="200">WindowClose</animation>
+			<animation effect="fade" start="0" end="200" time="200">WindowOpen</animation>-->
+    </control>	
+    
+  </controls>
+</window>

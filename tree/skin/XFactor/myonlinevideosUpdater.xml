@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4757</id>
+  <defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label</define>
+  <define>#header.image</define>
+  <controls>
+    
+    <!-- *** WINDOW DEFAULTS *** -->
+
+    <control><!-- *** This is only needed for compatibility with 1.02 *** -->
+      <description>BG</description>
+      <type>image</type>
+      <width>1280</width>
+      <height>720</height>
+    </control>	
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>trailers_bg.png</texture>
+		</control>
+		
+   
+    
+    <control>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <id>50</id>
+<posX>670</posX>
+          <posY>225</posY>
+          <height>510</height>
+		  <width>600</width>
+        <spinPosY>800</spinPosY>
+        <spinPosX>1400</spinPosX>
+		<font>fontLowerCase14</font>
+				<onleft>7307101</onleft>
+        <onright>7307101</onright>
+		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>	
+		    <textureHeight>40</textureHeight>
+			<image>emtpy.png</image>
+			<textXOff>8</textXOff>
+    <textYOff>5</textYOff>
+    <textXOff2>410</textXOff2>
+    <textYOff2>5</textYOff2>
+	<textXOff3>470</textXOff3>
+	<textYOff3>3</textYOff3>
+    <itemWidth>32</itemWidth>
+    <itemHeight>32</itemHeight>
+    <IconXOff>12</IconXOff>
+    <IconYOff>4</IconYOff>	  
+	 
+    </control>
+
+      
+ <control>
+      <description>Big Episode Thumb</description>
+      <type>image</type>
+      <posX>48</posX>
+      <posY>253</posY>
+      <width>323</width>
+      <height>212</height>	        
+      <texture>#selectedthumb</texture>
+    </control>		
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>235</posY>
+      <width>360</width>
+      <height>250</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <visible>Control.HasFocus(50)</visible>      
+    </control>
+	
+    <control>
+		<description>Selected Item</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>480</posY>
+		<width>600</width>
+		<label>#selecteditem</label>		
+		<font>font18</font>    
+    </control>    
+    <control>      
+		<description>Owner Label</description>
+		<type>label</type>				
+		<posX>40</posX>
+		<posY>510</posY>
+		<width>600</width>
+		<textcolor>ff99CCCC</textcolor>
+		<font>font16</font>
+      <label>#OnlineVideos.Translation.Creator.Label</label>
+      <visible>control.hastext(501)</visible>
+    </control>
+    <control>
+		<id>501</id>		
+		<description>Owner</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>540</posY>
+		<width>600</width>	
+		<font>font14</font>
+      <label>#OnlineVideos.owner</label>
+    </control>
+    <control>
+      <description>Description</description>
+		<posX>40</posX>
+		<posY>570</posY>
+		<width>600</width>
+		<height>140</height>
+		<font>fontLowerCase13</font>		
+		<seperator>----------------------------------------------------------------------------------------</seperator>
+      <label>#OnlineVideos.desc</label>
+      <textcolor>White</textcolor>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>           
+
+  
+    <!-- *** HIDDEN MENU *** -->
+    		<control>
+	      <type>actiongroup</type>
+	      <description>action menu</description>
+	      <defaultcontrol>2</defaultcontrol>
+	      <onexit>50</onexit>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	
+	      <control>
+        <id>7307101</id>
+	        <label>496</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>1000</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>50</onup>
+		  <ondown>502</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+	      </control>	    
+
+	  	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>360</height>
+      <texture>drop_down_menu_bg.png</texture>	
+  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1110,37" time="550" reversible="false">visiblechange</animation>   
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+    </control>
+		  
+	      <control>
+	        <type>group</type>
+	        <description>group element</description>
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+        <posX>1000</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>
+      <control>
+        <type>button</type>
+        <description>refresh button</description>
+        <id>502</id>
+        <onright>50</onright>
+        <onup>17</onup>          
+        <label>#OnlineVideos.Translation.Refresh.Label</label>
+        <font>font11</font>
+        <height>37</height>
+        <textYOff>3</textYOff>
+        <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+      </control>             
+      <control>
+        <type>selectbutton</type>          
+        <description>filter button</description>
+        <id>503</id>
+        <onright>50</onright>
+        <onup>502</onup>
+        <label>#OnlineVideos.Translation.Filter.Label</label>
+        <font>font11</font>
+        <height>37</height>
+        <textYOff>3</textYOff>
+        <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+      </control>         
+	        <control>
+        <type>selectbutton</type>          
+        <description>filter button for Creator</description>
+        <id>506</id>
+        <onright>50</onright>
+        <onup>503</onup>
+        <label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Creator.Label</label>
+        <font>font11</font>
+        <height>37</height>
+        <textYOff>3</textYOff>
+        <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+      </control>
+      <control>
+        <type>selectbutton</type>          
+        <description>filter button for Language</description>
+        <id>507</id>
+        <onright>50</onright>
+        <onup>506</onup>
+        <label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Language.Label</label>
+        <font>font11</font>
+        <height>37</height>
+        <textYOff>3</textYOff>
+        <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+      </control>
+      <control>
+        <type>selectbutton</type>
+        <description>Order By</description>
+        <id>504</id>
+        <onright>50</onright>
+        <onup>503</onup>
+        <ondown>505</ondown>
+        <label>#OnlineVideos.Translation.SortOptions.Label</label>
+        <font>font11</font>
+        <height>37</height>
+        <textYOff>3</textYOff>
+        <visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+      </control>   
+       <control>
+        <type>button</type>
+        <description>full update button</description>
+        <id>505</id>
+        <onright>50</onright>
+        <onup>504</onup>          
+        <ondown>50</ondown>
+        <label>#OnlineVideos.Translation.FullUpdate.Label</label>
+        <font>font11</font>
+        <height>37</height>
+        <textYOff>3</textYOff>        
+		<visible>[Control.HasFocus(7307101)|Control.HasFocus(502)|Control.HasFocus(503)|Control.HasFocus(504)|Control.HasFocus(505)|Control.HasFocus(506)|Control.HasFocus(507)]+!Control.hasfocus(50)</visible>
+      </control>         
+    </control>    
+	    </control>    
+    <import>common.time.xml</import>
+	        <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>8765</id>
+  <defaultcontrol>3</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+
+    
+    <control>
+      <description>movies background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>mediaslayer_bg.png</texture>      
+    </control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>1040</posX>
+      <posY>250</posY>
+      <width>220</width>
+      <height>720</height>
+      <layout>StackLayout</layout>     
+      <control>
+        <description>Rip Disc</description>
+        <type>button</type>
+        <id>3</id>
+        <label>Rip Disc</label>
+		<onup>25</onup>
+		<ondown>4</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>		
+      </control>
+      <control>
+        <description>About</description>
+        <type>button</type>
+        <id>4</id>
+        <label>About</label>       
+		<onup>3</onup>
+		<ondown>10</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>			
+      </control>
+      <control>
+        <description>hidden</description>
+        <type>button</type>
+        <id>0</id>
+        <label></label>
+        <visible>no</visible>
+      </control>
+      <control>
+        <description>art</description>
+        <type>togglebutton</type>
+        <id>10</id>
+        <label>Get Cover Art</label>
+		<onup>4</onup>
+		<ondown>19</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>			
+      </control>
+      <control>
+        <description>eject</description>
+        <type>togglebutton</type>
+        <id>19</id>
+        <label>Eject Disc</label>
+		<onup>10</onup>
+		<ondown>9</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>			
+      </control>      
+      <control>
+        <description>target</description>
+        <type>button</type>
+        <id>9</id>
+        <label>Music</label>
+		<onup>19</onup>
+		<ondown>14</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>			
+      </control>
+      <control>
+        <description>format</description>
+        <type>button</type>
+        <id>14</id>
+        <label>Ogg Vorbis</label>
+		<onup>9</onup>
+		<ondown>24</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>			
+      </control>
+      <control>
+      <description>target</description>
+        <type>button</type>
+        <id>24</id>
+        <label>Video</label>
+		<onup>14</onup>
+		<ondown>18</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>			
+      </control>
+      <control>
+        <description>DVD mode</description>
+        <type>button</type>
+        <id>18</id>
+        <label>Full Disc</label>
+		<onup>24</onup>
+		<ondown>25</ondown>
+		<onleft>25</onleft>
+		<onright>25</onright>	
+      </control>
+    </control>
+
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>340</posX>
+      <posY>245</posY>
+      <width>470</width>
+      <height>20</height>
+      <texture>osdprogressback.png</texture>
+      <visible>Control.IsVisible(8)</visible>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>track progress</description>
+      <id>8</id>
+      <posX>330</posX>
+      <posY>245</posY>
+      <width>490</width>
+      <height>20</height>
+			<texturebg>-</texturebg>
+			<lefttexture>osdprogressleft.png</lefttexture>
+			<midtexture>osdprogressmid.png</midtexture>
+			<righttexture>osdprogressright.png</righttexture>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>340</posX>
+      <posY>285</posY>
+      <width>470</width>
+      <height>20</height>
+      <texture>osdprogressback.png</texture>
+      <visible>Control.IsVisible(12)</visible>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>tot progress</description>
+      <id>12</id>
+      <posX>330</posX>
+      <posY>285</posY>
+      <width>490</width>
+      <height>20</height>
+			<texturebg>-</texturebg>
+			<lefttexture>osdprogressleft.png</lefttexture>
+			<midtexture>osdprogressmid.png</midtexture>
+			<righttexture>osdprogressright.png</righttexture>
+    </control>
+
+    <control>
+      <description>Artist header</description>
+      <type>label</type>
+      <id>15</id>
+      <posX>340</posX>
+      <posY>325</posY>
+      <label>171</label>
+      <textcolor>99ffffff</textcolor>
+    </control>
+    <control>
+      <description>Artist name</description>
+      <type>label</type>
+      <id>6</id>
+      <posX>410</posX>
+      <posY>325</posY>
+      <label></label>
+	  
+    </control>
+
+    <control>
+      <description>Album header</description>
+      <type>label</type>
+      <id>16</id>
+      <posX>340</posX>
+      <posY>305</posY>
+      <label>170</label>
+      <textcolor>99ffffff</textcolor>
+    </control>
+    <control>
+      <description>Album name</description>
+      <type>label</type>
+      <id>7</id>
+      <posX>410</posX>
+      <posY>305</posY>
+      <label></label>
+    </control>
+
+    <control>
+      <description>text label - STATUS</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>340</posX>
+      <posY>225</posY>
+      <font>xfactorTC12</font>
+      <label></label>
+    </control>
+    <control>
+      <description>text label - TOTAL STATUS</description>
+      <type>label</type>
+      <id>13</id>
+      <posX>340</posX>
+      <posY>265</posY>
+      <font>xfactorTC12</font>
+      <label></label>
+    </control>
+
+    
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>22</id>
+      <posX>51</posX>
+      <posY>272</posY>
+      <width>269</width>
+      <height>383</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">-</texture>    
+    </control>
+		<control>
+      <id>23</id>
+      <type>image</type>
+      <posX>10</posX>
+      <posY>260</posY>
+      <width>328</width>
+      <height>413</height>
+      <texture>dvdframe.png</texture>	  
+    </control>	
+	
+  	    <control>
+	  <description>Music Thumb Default</description>
+      <id>21</id>
+      <type>image</type>
+      <posX>26</posX>
+      <posY>241</posY>
+      <width>288</width>
+      <height>288</height>	  
+	  <keepaspectratio>no</keepaspectratio>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">nothumb.png</texture> 
+		<visible>!Control.hasthumb(20)</visible>
+    </control>	
+    <control>
+	  <description>Music Thumb</description>
+      <id>20</id>
+      <type>image</type>
+      <posX>26</posX>
+      <posY>241</posY>
+      <width>288</width>
+      <height>288</height>
+	  <keepaspectratio>no</keepaspectratio>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">-</texture>      
+    </control>	
+	    <control>
+      <description>Bg Music</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>25</posX>
+      <posY>240</posY>
+      <width>290</width>
+      <height>290</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">cdframe_rounded.png</texture> 
+    </control>
+
+
+
+    <control>
+	  <description>textarea</description> 
+	  <type>textbox</type> 
+	  <id>25</id> 
+	  <posX>340</posX>
+	  <posY>355</posY>
+	  <width>520</width>
+	  <height>360</height>  
+	  <onleft>3</onleft>
+	  <onright>3</onright>
+	  <onup>3</onup>
+	  <ondown>3</ondown>
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+        <spinPosX>1040</spinPosX>
+        <spinPosY>690</spinPosY>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>	 
+	  <!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+	</control>
+
+
+	     	    <control>
+      <description>spin control</description>
+      <type>spincontrol</type>
+      <id>26</id>
+      <posX>2000</posX>  
+      <posY>690</posY>
+		<width>30</width>
+		<height>30</height>
+		<onleft>3</onleft>
+		<onright>3</onright>		
+		<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>	  	  
+		<visible>yes</visible>
+    </control>
+	      
+    <import>common.time.xml</import>
+	
+		<control>
+      <description>Heading</description>
+      <type>label</type>
+      <id>2</id>
+	  <posX>470</posX> 
+	  <posY>1</posY> 
+	  <font>font12</font> 
+	  <align>right</align> 
+	  <textcolor>ffffffff</textcolor> 
+      <label>Media Slayer</label>
+    </control>
+
+  </controls>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

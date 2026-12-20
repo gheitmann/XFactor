@@ -1,0 +1,11 @@
+SHOT C:\OpenCode\XFactor\evidence\x64-XFactor-Skin_default.png 872704 rc 0
+SKIN [2026-12-20 23:13:18,858] [Log    ] [MPMain   ] [INFO ] - Main: Skin is XFactor using theme Skin default
+ERRORS 2 MISSING 6 LOG_LINES 4124
+ERR [2026-12-20 23:13:21,926] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+ERR [2026-12-20 23:13:30,730] [Log    ] [MPMain   ] [ERROR] - Exception: System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+MISS [2026-12-20 23:13:22,669] [Log    ] [21       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 23:13:29,502] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 23:13:29,544] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:13:30,726] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2020
+MISS [2026-12-20 23:13:31,462] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 23:14:00,011] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

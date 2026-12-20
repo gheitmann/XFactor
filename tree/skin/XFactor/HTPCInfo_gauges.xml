@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+    <controls>
+        <!-- *** PROGRESSBARS *** -->
+                   
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>1</id>
+              <posX>243</posX>
+              <posY>242</posY>
+              <width>225</width>
+              <label>#HTPCInfo.ProcessorUsage</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>240</posY>
+                <label>Processor</label>      
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>260</posY>
+                <width>120</width>
+                <label>Usage</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>255</posX>
+                <posY>260</posY>
+                <width>250</width>
+                <label>#HTPCInfo.ProcessorUsage%</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Core Count Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>280</posY>
+                <label>Processor(s)</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Core Count</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>255</posX>
+                <posY>280</posY>
+                <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Usage Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>300</posY>
+                <label>Type</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Processor Core Count</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>255</posX>
+                <posY>300</posY>
+                <label>#HTPCInfo.ProcessorVersion</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>1</id>
+              <posX>843</posX>
+              <posY>242</posY>
+              <width>225</width>
+              <label>#HTPCInfo.MemoryPercentUsed</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Memory Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>665</posX>
+                <posY>240</posY>
+                <width>120</width>
+                <label>Memory</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Memory Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>665</posX>
+                <posY>260</posY>
+                <label>Usage</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Memory Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>855</posX>
+                <posY>260</posY>
+                <font>font12</font>
+                <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable MBytes free)</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Pagefile Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>665</posX>
+                <posY>280</posY>
+                <label>Pagefile Usage</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Pagefile Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>855</posX>
+                <posY>280</posY>
+                <font>font12</font>
+                <label>#HTPCInfo.PagefileUsed%</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Memory Size Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>665</posX>
+                <posY>300</posY>
+                <label>Memory Size</label>
+				<font>xfactorTC12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Memory Size</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>855</posX>
+                <posY>300</posY>
+                <font>font12</font>
+                <label>#HTPCInfo.MemoryPhysical MBytes</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drives Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>400</posY>
+                <label>Harddisks</label>
+                <font>xfactorTC14</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>1</id>
+              <posX>50</posX>
+              <posY>495</posY>
+              <width>225</width>
+              <label>#HTPCInfo.Drive1PercentUsedSpace</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 1 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>455</posY>				
+                <label>Drive #HTPCInfo.Drive1Name</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 1 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>475</posY>
+                <label>#HTPCInfo.Drive1PercentUsedSpace% used (#HTPCInfo.Drive1FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>1</id>
+              <posX>50</posX>
+              <posY>565</posY>
+              <width>225</width>
+              <label>#HTPCInfo.Drive2PercentUsedSpace</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 2 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>525</posY>				
+                <label>Drive #HTPCInfo.Drive2Name</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 2 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>545</posY>
+                <label>#HTPCInfo.Drive2PercentUsedSpace% used (#HTPCInfo.Drive2FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>1</id>
+              <posX>438</posX>
+              <posY>495</posY>
+              <width>225</width>
+              <label>#HTPCInfo.Drive3PercentUsedSpace</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 3 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>450</posX>
+                <posY>455</posY>
+                <label>Drive #HTPCInfo.Drive3Name</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 3 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>450</posX>
+                <posY>475</posY>
+                <label>#HTPCInfo.Drive3PercentUsedSpace% used (#HTPCInfo.Drive3FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>1</id>
+              <posX>438</posX>
+              <posY>565</posY>
+              <width>225</width>
+              <label>#HTPCInfo.Drive4PercentUsedSpace</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 4 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>450</posX>
+                <posY>525</posY>
+                <label>Drive #HTPCInfo.Drive4Name</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 4 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>450</posX>
+                <posY>545</posY>
+                <label>#HTPCInfo.Drive4PercentUsedSpace% used (#HTPCInfo.Drive4FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+              <type>progress</type>
+              <description>progress</description>
+              <id>123</id>
+              <posX>918</posX>
+              <posY>495</posY>
+              <width>225</width>
+              <label>#HTPCInfo.Drive5PercentUsedSpace</label>
+			  <visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 5 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>930</posX>
+                <posY>455</posY>
+                <label>Drive #HTPCInfo.Drive5Name</label>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+            <control>
+                <description>Drive 5 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>930</posX>
+                <posY>475</posY>
+                <label>#HTPCInfo.Drive5PercentUsedSpace% used (#HTPCInfo.Drive5FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(53)</visible>
+            </control>
+        
+            <!-- *** Processor Gauge *** -->
+            <control>
+                <description>Processor Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>50</posX>
+                <posY>250</posY>
+                <width>145</width>
+                <height>130</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.ProcessorGauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>230</posY>
+                <label>Processor</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>210</posX>
+                <posY>280</posY>
+                <width>120</width>
+                <label>Usage</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>400</posX>
+                <posY>280</posY>
+                <width>250</width>
+                <label>#HTPCInfo.ProcessorUsage%</label>
+				<font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Core Count Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>210</posX>
+                <posY>300</posY>
+                <label>Processor(s)</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Core Count</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>400</posX>
+                <posY>300</posY>
+                <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+				<font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Usage Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>210</posX>
+                <posY>320</posY>
+                <label>Type</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Processor Core Count</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>400</posX>
+                <posY>320</posY>
+                <label>#HTPCInfo.ProcessorVersion</label>
+				<font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Memory Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>50</posX>
+                <posY>400</posY>
+                <width>145</width>
+                <height>130</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.MemoryGauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Memory Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>390</posY>
+                <width>120</width>
+                <label>Memory</label>
+                <align>left</align>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Memory Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>210</posX>
+                <posY>430</posY>
+                <label>Usage</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Memory Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>400</posX>
+                <posY>430</posY>
+                <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable MBytes free)</label>
+				<font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Pagefile Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>210</posX>
+                <posY>450</posY>
+                <label>Pagefile Usage</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Pagefile Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>400</posX>
+                <posY>450</posY>
+                <label>#HTPCInfo.PagefileUsed%</label>
+				<font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Memory Size Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>210</posX>
+                <posY>470</posY>
+                <label>Memory Size</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Memory Size</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>400</posX>
+                <posY>470</posY>
+                <label>#HTPCInfo.MemoryPhysical MBytes</label>
+				<font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** HD Gauges *** -->
+            <!-- *** Drive1 Gauge *** -->
+            <control>
+                <description>Drive1 Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>50</posX>
+                <posY>550</posY>
+                <width>68</width>
+                <height>63</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.Drive1Gauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive2 Gauge *** -->
+            <control>
+                <description>Drive2 Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>50</posX>
+                <posY>620</posY>
+                <width>68</width>
+                <height>63</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.Drive2Gauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive3 Gauge *** -->
+            <control>
+                <description>Drive3 Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>450</posX>
+                <posY>555</posY>
+                <width>68</width>
+                <height>63</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.Drive3Gauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive4 Gauge *** -->
+            <control>
+                <description>Drive4 Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>450</posX>
+                <posY>620</posY>
+                <width>68</width>
+                <height>63</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.Drive4Gauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive5 Gauge *** -->
+            <control>
+                <description>Drive5 Gauge</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>850</posX>
+                <posY>620</posY>
+                <width>68</width>
+                <height>63</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.Drive5Gauge</texture>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Label Drives Gauge *** -->
+            <control>
+                <description>Drives Gauge Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>65</posX>
+                <posY>530</posY>
+                <label>Harddisks</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive 1 Usage *** -->
+            <control>
+                <description>Drive 1 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>130</posX>
+                <posY>555</posY>
+                <label>Drive #HTPCInfo.Drive1Name</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Drive 1 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>130</posX>
+                <posY>575</posY>
+                <label>#HTPCInfo.Drive1PercentUsedSpace% used (#HTPCInfo.Drive1FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive 2 Usage *** -->
+            <control>
+                <description>Drive 2 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>130</posX>
+                <posY>625</posY>
+                <label>Drive #HTPCInfo.Drive2Name</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Drive 2 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>130</posX>
+                <posY>645</posY>
+                <label>#HTPCInfo.Drive2PercentUsedSpace% used (#HTPCInfo.Drive2FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive 3 Usage *** -->
+            <control>
+                <description>Drive 3 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>530</posX>
+                <posY>555</posY>
+                <label>Drive #HTPCInfo.Drive3Name</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Drive 3 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>530</posX>
+                <posY>575</posY>
+                <label>#HTPCInfo.Drive3PercentUsedSpace% used (#HTPCInfo.Drive3FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive F Usage *** -->
+            <control>
+                <description>Drive 4 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>530</posX>
+                <posY>625</posY>
+                <label>Drive #HTPCInfo.Drive4Name</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Drive 4 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>530</posX>
+                <posY>645</posY>
+                <label>#HTPCInfo.Drive4PercentUsedSpace% used (#HTPCInfo.Drive4FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <!-- *** Drive G Usage *** -->
+            <control>
+                <description>Drive 5 Usage Label</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>930</posX>
+                <posY>555</posY>
+                <label>Drive #HTPCInfo.Drive5Name</label>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+            <control>
+                <description>Drive 5 Usage</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>930</posX>
+                <posY>575</posY>
+                <label>#HTPCInfo.Drive5PercentUsedSpace% used (#HTPCInfo.Drive5FreeSpace free)</label>
+                <font>font12</font>
+				<visible>Control.IsVisible(52)</visible>
+            </control>
+    </controls>
+</window>

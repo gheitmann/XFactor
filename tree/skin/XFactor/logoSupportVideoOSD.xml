@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+	<!-- ::::::::::::: LOGO SUPPORT :::::::::::::: -->
+
+
+		<!-- Video Codecs -->
+		<control>
+		  <description>Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\#Play.Current.VideoCodec.Texture.png</texture>
+		  <visible>Control.IsVisible(1700)</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+<!--		<control>
+		  <description>DivX Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\DivX.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, DX)|string.contains(#Play.Current.VideoCodec, DIV)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>XVid Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\xvid.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, XVID)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>			
+		<control>
+		  <description>H264 Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\h264.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, AVC)|string.contains(#Play.Current.VideoCodec,H264)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+		<control>
+		  <description>MPEG4 Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\mp4v.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec,MP4V)|string.contains(#Play.Current.VideoCodec, FMP4)|string.contains(#Play.Current.VideoCodec, MPEG-4V)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>MPEG Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\mp1v.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, MPEG-1V)|string.contains(#Play.Current.VideoCodec,MP1V)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>MPEG2 Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\mp2v.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, MPEG-2V)|string.contains(#Play.Current.VideoCodec,MP2V)|string.contains(#Play.Current.VideoCodec,MPEG2)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>			
+		<control>
+		  <description>WMV Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\wmv.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, WMV)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>VC-1 Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\vc-1.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec, VC-1)|string.contains(#MovingPictures.LocalMedia.videocodec,VC-1)|string.contains(#MovingPictures.LocalMedia.videocodec,VC1)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>Realvideo Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\realvideo.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec,REAL)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>FLASH  Video Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>890</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\flv.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.VideoCodec,FLASH)|string.contains(#Play.Current.VideoCodec,FLV)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		-->
+	
+			<!--Video Resolutions-->	
+		<control>
+		  <description>Video Resolutions</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>938</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoAspectRatio\#Play.Current.VideoResolution.png</texture>
+		  <visible>Control.IsVisible(1700)</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		
+			<!--Video AspectRatio-->	
+		<control>
+		  <description>Video AspectRatio</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>986</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoAspectRatio\#Play.Current.AspectRatio.png</texture>
+		  <visible>Control.IsVisible(1700)</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+
+		<!-- Audio Codecs-->	
+		<control>
+		  <description>Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\#Play.Current.AudioCodec.Texture.png</texture>
+		  <visible>Control.IsVisible(1700)</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+		
+<!--		<control>
+		  <description>AAC Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\AAC.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, AAC)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>
+		<control>
+		  <description>MP3 Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\MP3.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, MPEG-1 AUDIO LAYER 3)|string.contains(#Play.Current.AudioCodec, MP3)|string.contains(#Play.Current.AudioCodec, MPA2L3)|string.contains(#Play.Current.AudioCodec, MPA1L3)|string.contains(#Play.Current.AudioCodec, MPEG-2V)|string.contains(#Play.Current.AudioCodec, V_MPEG)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>
+		<control>
+		  <description>AC3 Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\AC3.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, AC3)|string.contains(#Play.Current.AudioCodec, AC-3)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>
+		<control>
+		  <description>DTS Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\DTS.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, DTS)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>MP2A Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\MP2A.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, MP2A)|string.contains(#Play.Current.AudioCodec, MPEG-1 AUDIO LAYER 2)|string.contains(#Play.Current.AudioCodec,MPA1L2)|string.contains(#Play.Current.AudioCodec,MPA2L2)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+		<control>
+		  <description>WMA Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\wma.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, WMA)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+		<control>
+		  <description>PCM Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\pcm.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, PCM)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>FLAC Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioCodecs\FLAC.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, FLAC)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+		<control>
+		  <description>OGG Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\ogg.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec, OGG)|string.contains(#Play.Current.VideoCodec, OGG)|string.contains(#Play.Current.AudioCodec,VORBIS)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>			
+		<control>
+		  <description>Realaudio Audio Codecs</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1034</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\VideoCodecs\realaudio.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioCodec,REAL)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>			-->
+
+		
+		<!-- Audio Channels-->		
+		<control>
+		  <description>5.1 Audio Channels</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1082</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioChannels\5.1.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioChannels,5.1)|string.contains(#Play.Current.AudioChannels,5)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>
+		<control>
+		  <description>7.1 Audio Channels</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1082</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioChannels\7.1.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioChannels,7.1)|string.contains(#Play.Current.AudioChannels,8)|string.contains(#Play.Current.AudioChannels,7)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+		<control>
+		  <description>Stereo Audio Channels</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1082</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioChannels\stereo.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioChannels,stereo)|string.contains(#Play.Current.AudioChannels,2)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>		
+		<control>
+		  <description>Mono Audio Channels</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1082</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+          <keepaspectratio>yes</keepaspectratio>
+  	      <centered>yes</centered>		  
+		  <texture>Logos\AudioChannels\mono.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.contains(#Play.Current.AudioChannels,mono)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>			
+		
+				<!-- Has Subtitles -->
+		<control>
+		  <description>Subtitles</description>
+		  <type>image</type>
+		  <id>0</id>
+		  <posX>1130</posX>
+		  <posY>518</posY>
+		  <width>48</width>
+		  <height>27</height>
+		  <keepaspectratio>yes</keepaspectratio>
+		  <centered>yes</centered>		
+		  <texture>Logos\Misc\subtitles.png</texture>
+		  <visible>Control.IsVisible(1700)+[string.equals(#Play.Current.HasSubtitles,true)|string.equals(#Play.Current.HasSubtitles,1)]</visible>
+		  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>	
+		</control>	
+
+  
+  </controls>
+</window>

@@ -1,0 +1,171 @@
+<window>
+<id>10236</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<controls>
+
+
+<control>
+	<type>group</type>
+	<description>group element</description>
+        <posX>360</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+        <layout>StackLayout(2,Horizontal)</layout>
+	
+    <control>
+		<type>button</type>
+		<id>2</id>
+		<label>Street:</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>150</width>
+		  <textYOff>0</textYOff>
+          <onleft>22</onleft>
+		  <onright>3</onright>
+          <onup>22</onup>
+		  <ondown>22</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+    </control>
+
+    <control>
+		<type>button</type>
+		<id>3</id>
+		<label>City:</label>
+				  <font>font12</font>
+		  <height>10</height>
+		  <width>150</width>
+		  <textYOff>0</textYOff>
+          <onleft>2</onleft>
+		  <onright>4</onright>
+          <onup>22</onup>
+		  <ondown>22</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+    </control>
+
+	<control>
+		<type>button</type>
+		<id>4</id>
+		<label>Country:</label>
+				  <font>font12</font>
+		  <height>10</height>
+		  <width>150</width>
+		  <textYOff>0</textYOff>
+          <onleft>3</onleft>
+		  <onright>5</onright>
+          <onup>22</onup>
+		  <ondown>22</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+	</control>
+
+	<control>
+		<type>button</type>
+		<id>5</id>
+		
+	<label>Placename:</label>
+			  <font>font12</font>
+		  <height>10</height>
+		  <width>150</width>
+		  <textYOff>0</textYOff>
+          <onleft>4</onleft>
+		  <onright>21</onright>
+          <onup>21</onup>
+		  <ondown>21</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+	</control>
+	
+	<control>
+		<type>button</type>
+		<id>21</id>
+		<label>137</label>
+				  <font>font12</font>
+		  <height>10</height>
+		  <width>150</width>
+		  <textYOff>0</textYOff>
+          <onleft>5</onleft>
+		  <onright>22</onright>
+          <onup>22</onup>
+		  <ondown>22</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+	</control>
+	
+	<control>
+		<type>button</type>
+		<id>22</id>
+		<label>-</label>
+				  <font>font12</font>
+		  <height>10</height>
+		  <width>150</width>
+		  <textYOff>0</textYOff>
+          <onleft>21</onleft>
+		  <onright>2</onright>
+          <onup>22</onup>
+		  <ondown>22</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+	</control>
+</control>
+
+<control>
+	<id>1</id>
+	<type>image</type>
+	<posX>20</posX>
+	<posY>20</posY>
+	<width>980</width>
+	<height>578</height>
+	<texture>black_transp_overlay.png</texture>
+	<colorDiffuse>fffffffff</colorDiffuse>
+</control>
+
+<control>
+	<type>label</type>
+	<id>12</id>
+	<posX>150</posX>
+	<posY>100</posY>
+	<label>x</label>
+</control>
+
+<control>
+	<type>label</type>
+	<posX>150</posX>
+	<posY>130</posY>
+	<width>200</width>
+	<id>13</id>
+	<label>x</label>
+</control>
+
+<control>
+	<type>label</type>
+	<posX>150</posX>
+	<posY>160</posY>
+	<width>200</width>
+	<id>14</id>
+	<label>x</label>
+</control>
+
+<control>
+	<type>label</type>
+	<posX>150</posX>
+	<posY>190</posY>
+	<width>200</width>
+	<id>15</id>
+	<label>x</label>
+</control>
+    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>340</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>	
+</controls>
+</window>

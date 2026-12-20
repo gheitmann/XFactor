@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+		  <posY>140</posY>
+		  <posX>545</posX>
+		  <height>590</height>
+		  <width>500</width>	
+		  <textureHeight>50</textureHeight>
+		  <font>fontLowerCase13</font>
+          <font2>fontLowerCase13</font2>		  
+		  <font3>fontLowerCase13</font3>	
+    <IconXOff>12</IconXOff>
+    <IconYOff>4</IconYOff>
+	    <itemWidth>44</itemWidth>
+    <itemHeight>44</itemHeight>
+		<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>		  
+          <spinPosX>950</spinPosX>
+          <spinPosY>700</spinPosY>
+		  <textXOff>22</textXOff>
+		  <textYOff>0</textYOff>
+		  <textXOff2>600</textXOff2>
+		  <textYOff2>0</textYOff2>	
+		  <textXOff3>600</textXOff3>
+		  <textYOff3>0</textYOff3>		  
+          <spinAlign>Right</spinAlign>
+		  <spinColor>ffcccccc</spinColor>
+          <spinCanFocus>yes</spinCanFocus>
+		  		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>
+         <spinPosX>1200</spinPosX>
+          <spinPosY>683</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+          <onright>2</onright>
+          <onup>2</onup>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>			
+        </control>
+      </control>
+    </control>
+    
+
+    
+  </controls>
+</window>

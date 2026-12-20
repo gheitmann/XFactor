@@ -1,0 +1,404 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+        <id>600</id>
+        <defaultcontrol>2</defaultcontrol>
+        <allowoverlay>no</allowoverlay>
+		<disabletopbar>yes</disabletopbar>		
+        <controls>					
+		    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>2000</posX>
+      <label>#Play.Current.Album</label>
+      <visible>player.hasmedia+control.hastext(3337)</visible>
+    </control>
+		
+                  <control>
+                        <description>BG</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <width>1280</width>
+                        <height>720</height>							
+						<texture>background_default.png</texture>	
+						<animation effect="fade" time="400" reversible="true">VisibleChange</animation>  	  
+                </control>			
+
+		    <control>
+				<description>dummy (visible when music is playing)</description>
+					<type>label</type>
+					<id>678961</id>
+					<posX>2000</posX>
+					<label>#Play.Current.Album</label>
+					<visible>player.hasmedia</visible>
+				</control>
+			    <control>
+			      <description>Bg Video</description>
+			      <type>image</type>
+			      <id>0</id>
+			      <posX>10</posX>
+			      <posY>61</posY>
+				  <width>321</width>
+			      <height>193</height>
+			      <texture>lcd_flat.png</texture>	  
+				  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>  	  
+			    </control>		
+			    <control>
+			      <description>video preview window</description>
+			      <type>videowindow</type>
+			      <id>99</id>
+			      <posX>32</posX>
+			      <posY>78</posY>
+			      <width>276</width>
+			      <height>157</height>
+				        <action>18</action>
+			      <textureFocus>-</textureFocus>	
+				  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+					<visible>!control.hastext(3337)+player.hasmedia</visible>			  
+			    </control>						
+
+				<!--<control>
+      <description>Progress background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>255</posY>
+      <width>250</width>
+      <height>12</height>
+      <texture>osdprogressback.png</texture>
+	  <visible>!control.hastext(678961)+player.hasmedia</visible>
+    </control>
+	
+        <control>
+      <description>progress bar</description>
+      <type>progress</type>
+      <id>20</id>
+      <posX>60</posX>
+      <posY>255</posY>
+      <width>250</width>
+      <height>12</height>
+      <label>#TV.View.Percentage</label>      
+	  	  <visible>!control.hastext(678961)+player.hasmedia</visible>
+    </control>	-->		
+	                <control>
+                        <type>label</type>
+                        <description>Guide Group Label</description>
+                        <id>11</id>
+  					    <posX>550</posX> 
+						<posY>1</posY>
+						<width>400</width>						
+						<font>font12</font> 
+						<align>left</align> 
+						<textcolor>ffffffff</textcolor> 
+                        <label>#TV.Guide.Group</label>
+						<visible>no</visible>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+	
+                <control>
+                        <description>TVGUIDE Panel</description>
+                        <type>image</type>
+                        <id>2</id>
+                        <posX>20</posX>
+                        <posY>340</posY>
+                        <width>1240</width>
+                        <height>360</height>
+                        <colordiffuse>ffffffff</colordiffuse>
+                        <texture>-</texture>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>Single Channel Label</description>
+                        <type>label</type>
+                        <id>32</id>
+                        <posX>395</posX>
+                        <posY>300</posY>
+                        <font>font14</font>
+                        <align>left</align>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+				<control>
+                        <description>Single Channel Image</description>
+                        <type>image</type>
+                        <id>33</id>
+                        <posX>330</posX>
+                        <posY>292</posY>
+                        <width>30</width>
+                        <height>30</height>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <zoom>yes</zoom>
+                        <texture>defaultVideoBig.png</texture>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                        </control>
+                <!-- Timeheader background must be dedfined before Timeheader label template -->
+                <!-- b/c Timeheader is on the background and will be rendered first -->
+                <control>
+                        <description>time header background image template</description>
+                        <type>image</type>
+                        <id>90</id>
+                        <posX>237</posX>
+                        <posY>287</posY>
+						<width>163</width>
+                        <height>34</height>						
+						<texture>tvguide_time_bg.png</texture>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>time header label template</description>
+                        <type>label</type>
+                        <id>40</id>
+                        <posX>305</posX>						
+                        <posY>287</posY>
+                        <font>font16</font>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>				
+                <control>
+                        <description>day spin control</description>
+                        <type>spincontrol</type>
+                        <id>6</id>
+                        <width>35</width>
+                        <height>35</height>
+                        <posX>49</posX>
+                        <posY>287</posY>
+                        <showrange>no</showrange>
+                        <orientation>horizontal</orientation>
+                        <align>center</align>
+                        <onleft>6</onleft>
+                        <onright>8</onright>
+						<textcolor>ff99CCCC</textcolor>
+                        <textureUp>arrow_round_right_nofocus.png</textureUp>
+                        <textureDown>arrow_round_left_nofocus.png</textureDown>
+                        <textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+                        <textureDownFocus>arrow_round_left_focus.png</textureDownFocus>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>time interval spin control</description>
+                        <type>spincontrol</type>
+                        <id>8</id>
+                        <width>35</width>
+                        <height>35</height>
+                        <posX>215</posX>
+                        <posY>287</posY>
+                        <showrange>no</showrange>
+                        <orientation>horizontal</orientation>
+                        <align>center</align>
+                        <textureUp>arrow_round_right_nofocus.png</textureUp>
+                        <textureDown>arrow_round_left_nofocus.png</textureDown>
+                        <textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+                        <textureDownFocus>arrow_round_left_focus.png</textureDownFocus>
+						<onleft>6</onleft>
+                        <onright>8</onright>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                 </control>
+                <control>
+                        <description>Channel template</description>
+                        <type>image</type>
+                        <id>20</id>
+                        <posX>50</posX>
+                        <posY>340</posY>
+                        <width>251</width>
+                        <height>57</height>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>Channel image template</description>
+                        <type>image</type>
+                        <id>7</id>
+                        <width>45</width>
+                        <height>45</height>
+                        <posX>4</posX>
+                        <posY>4</posY><!--2-->
+                        <zoom>no</zoom>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <texture>defaultVideoBig.png</texture>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>channel Label template</description>
+                        <type>label</type>
+                        <id>18</id>
+                        <posX>70</posX>
+                        <posY>10</posY><!--5-->
+                        <width>86</width>
+                        <height>10</height>
+                        <font>font16</font>
+                        <textcolor>FFFFFFFF</textcolor>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+				<!--INFO ABOUT CURRENT PROGRAM IN GUIDE-->
+
+              <control>
+			      <description>Current program logo</description>
+				  <id>0</id>
+			      <type>image</type>
+			      <posX>370</posX>
+			      <posY>40</posY>
+			      <width>70</width>
+			      <height>70</height>
+			      <texture>#TV.Guide.thumb</texture>
+			      <keepaspectratio>yes</keepaspectratio>
+			      <centered>yes</centered>
+				  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+			    </control>
+              <control>
+                        <description>Current program title</description>
+                        <type>label</type>
+                        <id>13</id>
+                        <posX>460</posX>
+                        <posY>40</posY>
+                        <width>900</width>
+                        <label>#TV.Guide.Title</label>
+                        <font>font22</font>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>Current program time</description>
+                        <type>label</type>
+                        <id>14</id>
+                        <posX>460</posX>
+                        <posY>77</posY>
+						<width>300</width>
+                        <label>#TV.Guide.Time</label>
+                        <align>left</align>
+                        <font>font14</font>
+						<textcolor>ff99CCCC</textcolor>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>Current program genre</description>
+                        <type>label</type>
+                        <id>27</id>
+                        <posX>860</posX>
+                        <posY>77</posY>
+                        <width>400</width>
+                        <label>#TV.Guide.Genre</label>
+                        <align>left</align>
+                        <font>font14</font>
+						<textcolor>ff99CCCC</textcolor>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+<!--				<control>
+			      <description>Header Separator Line</description>
+			      <type>image</type>
+			      <id>0</id>
+			      <posX>370</posX>
+			      <posY>102</posY>
+			      <width>900</width>
+			      <height>5</height>
+			      <texture>white_separator_line.png</texture>
+				  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+			    </control>		-->			
+                 <control>
+                        <description>Description1</description>
+                        <type>textboxscrollup</type>
+                        <id>15</id>
+                        <posX>370</posX>
+                        <posY>112</posY>
+                        <width>900</width>
+                        <height>168</height>
+                        <seperator>________________________________________________________________________________________________________________</seperator>
+                        <label>#TV.Guide.Description</label>
+                        <font>fontLowerCase13</font>
+                        <textcolor>FFFFFFFF</textcolor>
+						<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+
+                <control>
+                        <description>template for program title light area</description>
+                        <type>label</type>
+                        <id>24</id>
+                        <visible>no</visible>
+						<posY>20</posY>
+                        <label>-</label>
+                        <font>fontLowerCase14</font>
+						<textcolor>FFFFFFFF</textcolor>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>vertical timeline</description>
+                        <type>image</type>
+                        <id>25</id>
+                        <posX>55</posX>
+                        <posY>314</posY>
+                        <height>385</height>
+                        <colordiffuse>c0ffffff</colordiffuse>
+                        <texture>tvguide_slider.png</texture>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>template for program title darkarea </description>
+                        <type>label</type>
+                        <visible>no</visible>
+                        <id>26</id>
+                        <label>-</label>
+						<posY>20</posY>
+                        <font>fontLowerCase14</font>
+                        <textcolor>FFFFFFFF</textcolor>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+
+                <control>
+                        <description>TvGroup button</description>
+                        <type>button</type>
+                        <id>100</id>
+                        <posX>11</posX>
+                        <posY>337</posY>
+                        <width>30</width>
+                        <height>347</height>
+                        <textureFocus>tv_group_bg_focus.png</textureFocus>
+                        <textureNoFocus>tv_group_bg.png</textureNoFocus>
+                        <label></label>
+                        <onleft>60</onleft>
+                        <onright>6</onright>
+                        <onup>6</onup>
+                        <ondown>6</ondown>
+                        <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                </control>
+                <control>
+                        <description>TvGroup button label</description>
+                        <type>label</type>
+                        <id>0</id>
+                        <posX>40</posX>
+                        <posY>420</posY>
+                        <label>#TV.Guide.ChangeGroup</label>
+                        <font>font12</font>
+                        <textcolor>FFFFFFFF</textcolor>
+                        <animation effect="rotate" end="-90" time="0">WindowOpen</animation>
+                </control>					
+				
+<import>common.time.xml</import>	
+                 <control>
+                        <description>record pin</description>
+                        <type>image</type>
+                        <id>31</id>
+                        <posX>600</posX>
+                        <posY>75</posY>
+      <width>300</width>
+      <height>33</height>
+      <texture>time_bg_big.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+						<animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+                        <visible>no</visible>
+                </control>            	
+				
+
+				
+						
+<!--							    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>15</posY>
+      <width>70</width>
+      <textcolor>ff909090</textcolor>
+      <font>font14</font>
+      <label>#time</label>
+      <align>left</align>
+
+    </control>
+	-->
+ </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

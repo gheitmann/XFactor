@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <!--  FanArt support BEGIN -->    
+    <control>
+      <description>DUMMY CONTROL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919295</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>  
+	
+    <control>
+      <description>DUMMY CONTROL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919296</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>  
+	
+    <control>
+      <description>DUMMY CONTROL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919294</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+    </control>    
+	  <!-- FanArt support END -->	 
+   
+  </controls>
+</window>

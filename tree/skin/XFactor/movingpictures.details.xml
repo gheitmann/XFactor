@@ -1,0 +1,668 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the details view
+-->
+<window>
+  <allowoverlay>yes</allowoverlay>  
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+
+      <control>
+      <description>PLAY Button</description>
+      <type>button</type>
+      <id>6</id>
+      <label>Play</label>
+      <posX>1100</posX>
+	  <posY>1</posY>     
+	  <height>10</height>
+	  <textYOff>0</textYOff>		
+      <onup>9879876</onup>
+      <ondown>9879876</ondown>
+      <onleft>9879876</onleft>
+      <onright>9879876</onright>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  <unfocusedAlpha>200</unfocusedAlpha>
+	  <dimColor>0x99ffffff</dimColor>	
+	  <textcolor>ffffffff</textcolor>
+	  <colordiffuse>ffffffff</colordiffuse>
+	  <disabledcolor>ff909090</disabledcolor>
+	  <textcolorNoFocus>ff909090</textcolorNoFocus>	 
+	  <font>font12</font>	  
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+    </control>
+  
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+<!--      <defaultcontrol>9879876</defaultcontrol>-->
+      <onexit>50</onexit>	    
+	  <dimColor>ffffffff</dimColor>	  
+	  <control>
+		<description>Summary Tab</description>
+		<type>button</type>
+		<id>9879876</id>
+  	    <posX>980</posX>
+	    <posY>457</posY>
+	    <width>128</width>
+	    <height>24</height>	  
+	    <label>Summary</label>
+	    <textureNoFocus>-</textureNoFocus>
+	    <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>6</onup>
+	    <ondown>6</ondown>
+	    <onleft>9879877</onleft>
+	    <onright>9879877</onright>
+	    <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+      </control>	
+	  <control>
+        <description>Details Tab</description>
+        <type>button</type>
+        <id>9879877</id>
+        <posX>1107</posX>
+        <posY>457</posY>
+        <width>128</width>
+        <height>24</height>	  
+	    <label>Details</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+        <onup>6</onup>
+	    <ondown>6</ondown>
+	    <onleft>9879876</onleft>
+	    <onright>9879876</onright>
+	    <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+      </control>		
+	  <control>
+        <description>Summary Tab Focus Image</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>980</posX>
+        <posY>458</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879876)|Control.HasFocus(6)]</visible>
+	  </control>		
+	  <control>
+        <description>Summary Tab UnFocus Image</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>980</posX>
+        <posY>458</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!Control.HasFocus(9879876)</visible>
+	  </control>	
+	  <control>
+        <description>Details Tab Focus Image</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1107</posX>
+        <posY>458</posY>
+        <width>128</width>
+        <height>24</height> 
+        <texture>tab.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+Control.HasFocus(9879877)</visible>
+	  </control>		
+	  <control>
+        <description>Details Tab UnFocus Image</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1107</posX>
+        <posY>458</posY>
+        <width>128</width>
+        <height>24</height> 
+        <texture>tab.png</texture>	    
+		<colordiffuse>99ffffff</colordiffuse>
+	    <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!Control.HasFocus(9879877)</visible>
+	  </control>	
+	</control>
+	
+    <control>
+      <description>Movie Backdrop</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movie_detail_bg1.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>	
+    
+    <!--            :: MAIN DETAILS ::            -->
+
+    <control>
+      <description>Default Cover Art</description>
+      <type>image</type>
+      <id>0</id>
+      <id>60</id>
+      <posX>50</posX>
+      <posY>308</posY>
+      <width>264</width>
+      <height>384</height>
+      <texture>defaultposter.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!control.hasthumb(60)</visible>
+    </control>
+    
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>60</id>
+      <posX>50</posX>
+      <posY>308</posY>
+      <width>264</width>
+      <height>384</height>
+      <texture>#MovingPictures.Coverart</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+    </control>
+	
+		<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>290</posY>
+      <width>301</width>
+      <height>420</height>
+	  <texture>poster_frame_rounder_corners.png</texture>	  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible> 
+    </control>
+	
+			<control>
+      <description>Watched Indicator - UnWatched (new)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>210</posX>
+      <posY>302</posY>
+      <width>110</width>
+      <height>114</height>
+      <texture>new_icon.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!Control.IsVisible(9)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>	
+    
+	<!-- ****************** GENERAL ************************ -->
+	<control>
+      <description>CERTIFICATION</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1060</posX>
+      <posY>490</posY>
+      <width>180</width>
+      <height>40</height>
+      <keepaspectratio>true</keepaspectratio>
+      <texture>Logos\#MovingPictures.SelectedMovie.certification.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+    </control>
+	
+    <control>
+      <description>Title Label</description>
+      <type>label</type>
+      <posX>342</posX>
+      <posY>486</posY>
+      <width>840</width>
+      <font>fontLowerCase18</font>
+      <textcolor>ffffffff</textcolor>  
+      <label>#MovingPictures.SelectedMovie.title</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+    </control>
+   
+    <!-- ****************** SUMMARY ************************ -->
+	
+	<control>
+      <type>imagelist</type>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>519</posY>
+      <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>star_empty.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>10</imagesToDraw>
+      <percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>      
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>
+	
+	<control>
+	  <description>Star Rating Value</description>
+	  <id>0</id>
+	  <type>label</type>
+	  <label>#MovingPictures.SelectedMovie.score.localized / 10</label>
+	  <posX>605</posX>
+	  <posY>517</posY>
+	  <width>200</width>
+	  <align>left</align>
+	  <font>fontLowerCase14</font>
+	  <shadowAngle>45</shadowAngle>
+	  <shadowDistance>2</shadowDistance>
+	  <shadowColor>ff222222</shadowColor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+	</control>	
+	
+	<control>
+      <description>genre title</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Genre.Label: #MovingPictures.SelectedMovie.genres</label>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>679</posY>
+      <width>500</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff99CCCC</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>	
+
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Year.Label: #MovingPictures.SelectedMovie.year</label>
+      <id>0</id>
+      <posX>880</posX>
+      <posY>679</posY>
+      <width>180</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff99CCCC</textcolor>  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>
+	
+	<control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Runtime.Label: #MovingPictures.SelectedMovie.runtime.localized.short</label>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>679</posY>
+      <width>180</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff99CCCC</textcolor>  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>			
+	
+<!--    <control>
+      <description>White line separator video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>546</posY>
+      <width>880</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>-->
+	
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>545</posY>
+      <width>900</width>
+      <height>127</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>fontLowerCase13</font>
+      <label>#MovingPictures.SelectedMovie.summary</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(6)|Control.HasFocus(9879876)]</visible>
+    </control>
+	
+	
+	<!-- ****************** DETAILS ************************ -->
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Year.Label</label>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>518</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor>  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.year</label>
+      <id>0</id>
+      <posX>520</posX>
+      <posY>518</posY>
+      <width>840</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+<control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Runtime.Label</label>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>543</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor>  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+    
+    <control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.runtime.localized.short</label>
+      <id>0</id>
+      <posX>520</posX>
+      <posY>543</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>	
+	
+	<control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.StarRating.Label</label>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>568</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor>  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+	<control>
+	  <description>Star Rating Value</description>
+	  <id>0</id>
+	  <type>label</type>
+	  <label>#MovingPictures.SelectedMovie.score.localized / 10</label>
+	  <posX>520</posX>
+	  <posY>568</posY>
+	  <width>320</width>
+	  <align>left</align>
+	  <font>fontLowerCase14</font>
+	  <shadowAngle>45</shadowAngle>
+	  <shadowDistance>2</shadowDistance>
+	  <shadowColor>ff222222</shadowColor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+	</control>
+	
+    <control>
+      <description>watched title</description>
+      <type>label</type>
+      <label>Watched</label>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>593</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+    <control>
+      <description>watched value</description>
+      <type>label</type>      
+      <id>0</id>
+      <posX>520</posX>
+      <posY>593</posY>
+      <width>270</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <label>Yes</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+Control.IsVisible(9)+[Control.HasFocus(9879877)]</visible>
+    </control>	
+	
+    <control>
+      <description>watched value</description>
+      <type>label</type>      
+      <id>0</id>
+      <posX>520</posX>
+      <posY>593</posY>
+      <width>270</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <label>No</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+!Control.IsVisible(9)+[Control.HasFocus(9879877)]</visible>
+    </control>		
+	
+    <control>
+      <description>director</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Directors.Label</label>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>543</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor>  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+    
+    <control>
+      <description>director</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.directors</label>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>543</posY>
+      <width>320</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+
+    <control>
+      <description>writer</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Writers.Label</label>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>568</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+    
+    <control>
+      <description>writer</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.writers</label>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>568</posY>
+      <width>320</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+	    <control>
+      <description>genre title</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Genre.Label</label>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>593</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+    <control>
+      <description>genre below the movie title</description>
+      <type>label</type>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>593</posY>
+      <width>320</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+	
+	    <control>
+      <description>actor</description>
+      <type>label</type>
+      <label>#MovingPictures.Translation.Actors.Label</label>
+      <id>0</id>
+      <posX>342</posX>
+      <posY>618</posY>
+      <width>800</width>
+      <font>fontLowerCase14</font>
+      <textcolor>ff909090</textcolor>	  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>
+    
+    <control>
+      <description>actor</description>
+      <type>textboxscrollup</type>
+      <label>#MovingPictures.SelectedMovie.actors</label>
+      <id>0</id>
+      <posX>520</posX>
+      <posY>618</posY>
+      <width>740</width>
+	  <height>90</height>
+      <font>fontLowerCase14</font>
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>!Control.IsVisible(50)+!Control.IsVisible(51)+[Control.HasFocus(9879877)]</visible>
+    </control>	
+
+    
+	<!-- MediaInfo Logos (Details View)-->
+	<control>
+	  <description>Video Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>342</posX>
+	  <posY>440</posY>
+	  <width>70</width>
+	  <height>40</height>
+	  <texture>Logos\VideoCodecs\#MovingPictures.LocalMedia.videocodec.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>	
+	<control>
+	  <description>Video Resolutions</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>417</posX>
+	  <posY>440</posY>
+	  <width>70</width>
+	  <height>40</height>
+	  <texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoresolution.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>
+	<control>
+	  <description>Video AspectRatio</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>492</posX>
+	  <posY>440</posY>
+	  <width>70</width>
+	  <height>40</height>
+	  <texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>	
+	<control>
+	  <description>Audio Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>567</posX>
+	  <posY>440</posY>
+	  <width>70</width>
+	  <height>40</height>
+	  <texture>Logos\AudioCodecs\#MovingPictures.LocalMedia.audiocodec.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>
+	<control>
+	  <description>Audio Channels</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>642</posX>
+	  <posY>440</posY>
+	  <width>70</width>
+	  <height>40</height>
+	  <texture>Logos\AudioChannels\#MovingPictures.LocalMedia.audiochannels.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>	
+	<control>
+	  <description>Subtitles</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>717</posX>
+	  <posY>440</posY>
+	  <width>70</width>
+	  <height>40</height>
+	  <texture>Logos\Misc\#MovingPictures.LocalMedia.Subtitles.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+	</control>
+		
+    
+  </controls>
+</window>

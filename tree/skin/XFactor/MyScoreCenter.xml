@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>42000</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#useSelectedFanart:Yes</define>
+  <controls>
+  
+      <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919291</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919292</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+	
+	<control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>	
+  
+  <control>
+      <description>BackGround</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>scorecenter.png</texture>
+    </control>
+
+    <!-- backdrop matching current sport -->
+    <control>
+      <description>backdrop</description>
+      <type>image</type>
+      <id>30</id>
+      <posX>0</posX>
+      <posY>191</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#fanarthandler.scorecenter.backdrop1.selected</texture>
+	    	  <visible>control.isvisible(91919291)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+    </control>
+	
+	    <control>
+      <description>backdrop</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>191</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#fanarthandler.scorecenter.backdrop2.selected</texture>
+	    	  <visible>control.isvisible(91919292)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+    </control>
+		
+
+    
+    <control>
+      <description>Current Category</description>
+      <type>image</type>
+      <posX>10</posX>
+      <posY>195</posY>
+      <width>40</width>
+      <height>40</height>
+      <texture>#ScoreCenter.CatIco</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>	  
+    </control>
+	
+    <control>
+      <description>Current League Image</description>
+      <type>image</type>
+      <posX>70</posX>
+      <posY>195</posY>
+      <width>40</width>
+      <height>40</height>
+      <texture>#ScoreCenter.LIco</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+    <control>
+      <description>Current Score Image</description>
+      <type>image</type>
+      <posX>130</posX>
+      <posY>195</posY>
+      <width>40</width>
+      <height>40</height>
+      <texture>#ScoreCenter.ScoreIco</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+    </control>
+
+
+    <control>
+      <description>Current Results</description>
+      <type>label</type>
+      <posX>350</posX>
+      <posY>200</posY>
+      <label>#ScoreCenter.Results</label>
+      <font>xfactorTC14</font>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    
+    <control>
+      <description>Scores</description>
+      <type>listcontrol</type>
+      <id>10</id>
+      <posX>10</posX>
+      <posY>240</posY>
+      <width>320</width>
+      <height>480</height>
+      <textXOff>10</textXOff>
+      <textYOff>2</textYOff>
+      <IconXOff>5</IconXOff>
+      <IconYOff>5</IconYOff>
+      <textvisible2>no</textvisible2>
+      <textvisible3>no</textvisible3>
+      <spaceBetweenItems>2</spaceBetweenItems>
+      <textureHeight>35</textureHeight>
+      <keepaspectratio>yes</keepaspectratio>
+      <spinPosX>320</spinPosX>
+      <spinPosY>690</spinPosY>
+      <onright>40</onright>
+
+    <spinWidth>46</spinWidth>
+    <spinHeight>33</spinHeight>
+    <spinAlign>Left</spinAlign>
+    <spinColor>ff99CCCC</spinColor>
+    <textureHeight>40</textureHeight>
+    <font>fontLowerCase13</font>
+    <scrollStartDelaySec>1</scrollStartDelaySec>
+    <itemWidth>32</itemWidth>
+    <itemHeight>32</itemHeight>
+    <suffix>|</suffix>
+	  
+    </control>
+
+    <!-- This control defines the area and the format (font and color)
+    in which the score will be displayed -->
+    <control>
+      <description>Results</description>
+      <type>textboxscrollup</type>
+      <id>20</id>
+      <posX>350</posX>
+      <posY>230</posY>
+      <visible>yes</visible>
+      <width>900</width>
+      <height>480</height>
+	  <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ffFFFFFFff</textcolor>
+      <font>font11</font>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+	  <!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+    </control>
+    
+    <control>
+      <description>Next Button</description>
+      <type>button</type>
+      <id>40</id>
+      <posX>230</posX>
+      <posY>670</posY>
+      <width>100</width>
+      <label>Next</label>
+      <onup>10</onup>
+      <ondown>10</ondown>
+    </control>
+	
+		
+	
+	<!--<import>common.overlays_right.xml</import>-->
+	<import>common.window.xml</import>		
+    <import>common.time.xml</import>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

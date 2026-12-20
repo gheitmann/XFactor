@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>567834</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>
+    <control>
+      <description>BackGround</description>
+      <type>image</type>
+      <id>19</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+    </control>
+	
+	<import>common.time.xml</import>
+           <control>
+      <description>Start</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>60</posX>
+      <posY>97</posY>
+      <width>220</width>
+      <height>31</height>
+      <label>Start</label>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>7</onup>
+      <ondown>8</ondown>
+    </control>
+    <control>
+      <description>GameType</description>
+      <type>selectbutton</type>
+      <id>8</id>
+      <posX>60</posX>
+      <posY>131</posY>
+      <width>220</width>
+      <height>31</height>
+      <label>Game: Standard</label>
+      <onleft>8</onleft>
+      <onright>8</onright>
+      <onup>2</onup>
+      <ondown>3</ondown>
+      <subitems>
+        <subitem>Game: Standard</subitem>
+        <subitem>Game: Same</subitem>
+        <subitem>Game: Different</subitem>
+        <subitem>Game: Computer</subitem>
+      </subitems>
+    </control>
+    <control>
+      <description>Level</description>
+      <type>selectbutton</type>
+      <id>3</id>
+      <posX>60</posX>
+      <posY>165</posY>
+      <width>220</width>
+      <height>31</height>
+      <label>Level: Amateur</label>
+      <onleft>3</onleft>
+      <onright>3</onright>
+      <onup>8</onup>
+      <ondown>4</ondown>
+      <subitems>
+        <subitem>Level: Amateur</subitem>
+        <subitem>Level: Normal</subitem>
+        <subitem>Level: Professional</subitem>
+      </subitems>
+    </control>
+    <control>
+      <description>CheckRow</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>60</posX>
+      <posY>199</posY>
+      <width>220</width>
+      <height>31</height>
+      <label>Check row</label>
+      <onleft>4</onleft>
+      <onright>4</onright>
+      <onup>3</onup>
+      <ondown>5</ondown>
+    </control>
+    <control>
+      <description>Surrender</description>
+      <type>button</type>
+      <id>5</id>
+      <posX>60</posX>
+      <posY>233</posY>
+      <width>220</width>
+      <height>31</height>
+      <label>I Surrender</label>
+      <onleft>5</onleft>
+      <onright>5</onright>
+      <onup>4</onup>
+      <ondown>6</ondown>
+    </control>
+    <control>
+      <description>Zoom level</description>
+      <type>selectbutton</type>
+      <id>6</id>
+      <posX>60</posX>
+      <posY>267</posY>
+	  <width>220</width>
+      <label>Zoom: 100%</label>
+      <onright>6</onright>
+      <onleft>6</onleft>
+      <onup>5</onup>
+      <ondown>7</ondown>
+      <subitems>
+        <subitem>Zoom: 100%</subitem>
+        <subitem>Zoom: 120%</subitem>
+        <subitem>Zoom: 140%</subitem>
+        <subitem>Zoom: 160%</subitem>
+        <subitem>Zoom: 180%</subitem>
+        <subitem>Zoom: 200%</subitem>
+        <subitem>Zoom: 220%</subitem>
+        <subitem>Zoom: 240%</subitem>
+        <subitem>Zoom: 260%</subitem>
+        <subitem>Zoom: 280%</subitem>
+        <subitem>Zoom: 300%</subitem>
+        <subitem>Zoom: 320%</subitem>
+        <subitem>Zoom: 340%</subitem>
+        <subitem>Zoom: 360%</subitem>
+        <subitem>Zoom: 380%</subitem>
+        <subitem>Zoom: 400%</subitem>
+      </subitems>
+    </control>
+    <control>
+      <description>Whatsthis</description>
+      <type>button</type>
+      <id>7</id>
+      <posX>60</posX>
+      <posY>301</posY>
+      <width>220</width>
+      <height>31</height>
+      <label>What's this?</label>
+      <onleft>7</onleft>
+      <onright>7</onright>
+      <onup>6</onup>
+      <ondown>2</ondown>
+    </control>
+
+    <control>
+      <description>BW Label</description>
+      <type>label</type>
+      <id>95</id>
+      <visible>no</visible>
+      <posY>1</posY>
+      <width>143</width>
+      <height>20</height>
+      <label>Correct computer</label>
+      <font>font32</font>
+      <align>Left</align>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>Black Comp</description>
+      <type>selectbutton</type>
+      <id>96</id>
+      <visible>no</visible>
+      <posY>1</posY>
+      <width>110</width>
+      <height>25</height>
+      <label>Black: 0</label>
+      <textXOff>12</textXOff>
+      <textYOff>1</textYOff>
+      <textXOff2>28</textXOff2>
+      <textYOff2>1</textYOff2>
+      <onright>96</onright>
+      <onleft>96</onleft>
+      <onup>98</onup>
+      <ondown>97</ondown>
+      <subitems>
+        <subitem>Black: 0</subitem>
+        <subitem>Black: 1</subitem>
+        <subitem>Black: 2</subitem>
+        <subitem>Black: 3</subitem>
+        <subitem>Black: 4</subitem>
+      </subitems>
+    </control>
+    <control>
+      <description>White Comp</description>
+      <type>selectbutton</type>
+      <id>97</id>
+      <visible>no</visible>
+      <posX>1</posX>
+      <posY>48</posY>
+      <width>110</width>
+      <height>25</height>
+      <textXOff>12</textXOff>
+      <textYOff>1</textYOff>
+      <textXOff2>28</textXOff2>
+      <textYOff2>1</textYOff2>
+      <label>White: 0</label>
+      <onright>97</onright>
+      <onleft>97</onleft>
+      <onup>96</onup>
+      <ondown>98</ondown>
+      <subitems>
+        <subitem>White: 0</subitem>
+        <subitem>White: 1</subitem>
+        <subitem>White: 2</subitem>
+        <subitem>White: 3</subitem>
+        <subitem>White: 4</subitem>
+      </subitems>
+    </control>
+    <control>
+      <description>Ok Comp</description>
+      <type>button</type>
+      <id>98</id>
+      <visible>no</visible>
+      <posY>75</posY>
+      <width>68</width>
+      <height>25</height>
+      <textYOff>1</textYOff>
+      <label>Correct</label>
+      <onleft>5</onleft>
+      <onright>5</onright>
+      <onup>97</onup>
+      <ondown>96</ondown>
+    </control>
+
+    <control>
+      <description>Playground Human</description>
+      <type>image</type>
+      <id>20</id>
+      <visible>no</visible>
+      <posX>0</posX>
+      <posY>0</posY>
+      <texture>Mastermind_Back.png</texture>
+    </control>
+    <control>
+      <description>Playground Computer</description>
+      <type>image</type>
+      <id>21</id>
+      <visible>no</visible>
+      <posX>0</posX>
+      <posY>0</posY>
+      <texture>Mastermind_Back.png</texture>
+    </control>
+	
+	
+   
+ 	 
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2337</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.hover:maxdome_background.png</define>
+  <controls>
+        
+    <control>
+      <type>image</type>
+      <description>BG</description>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>maxdome background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#header.hover</texture>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <type>fadelabel</type>
+      <description>Top Title</description>
+      <id>0</id>
+      <posX>200</posX>
+      <posY>3</posY>
+      <width>350</width>
+      <font>font12</font>
+      <align>left</align>
+      <visible>yes</visible>
+      <label>Wilkommen bei Maxdome</label>
+      <animation effect="slide" start="-514,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+    </control>
+
+    <control>
+         <description>login image</description>
+         <type>image</type>
+         <id>1200</id>
+         <posX>560</posX>
+         <posY>18</posY>
+         <width>15</width>
+         <height>15</height>
+    </control>          
+              
+
+  <!--   Changed:   --> 
+    <control>
+         <type>image</type>
+         <description>hover image</description>
+         <id>1000</id>
+         <posX>900</posX>
+         <posY>325</posY>
+         <width>166</width>
+         <height>210</height>      
+         <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>   
+         <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+ 
+    <control>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <id>50</id>
+      <posX>390</posX> 
+      <posY>250</posY> 
+      <width>275</width> 
+      <height>450</height> 
+  <font>fontLowerCase14</font> 
+  <font2>font10</font2> 
+  <font3>font11</font3> 
+  <textXOff>10</textXOff> 
+  <textYOff>5</textYOff> 
+  <textXOff2>640</textXOff2> 
+  <textYOff2>37</textYOff2> 
+  <textXOff3>70</textXOff3> 
+  <textYOff3>37</textYOff3> 
+  <spinColor>FFFFFFFF</spinColor> 
+  <PinIconXOff>20</PinIconXOff> 
+  <PinIconYOff>10</PinIconYOff> 
+  <PinIconWidth>10</PinIconWidth> 
+  <PinIconHeight>10</PinIconHeight> 
+  <IconXOff>8</IconXOff> 
+  <IconYOff>8</IconYOff> 
+  <itemWidth>30</itemWidth> 
+  <itemHeight>30</itemHeight> 
+      <onright>1101</onright>
+      <onleft>1104</onleft>  
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>  
+    </control>          
+      
+    <control>
+      <description>Maxdome Red Button</description>
+      <type>button</type>
+      <id>1101</id>
+      <textureNoFocus>max_button_red.png</textureNoFocus>
+      <textureFocus>max_button_red_focus.png</textureFocus>
+      <posX>805</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label>Gehe zu</label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>50</onleft>
+      <onright>1102</onright>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <action>9975</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Maxdome Green Button</description>
+      <type>button</type>
+      <id>1102</id>
+      <textureNoFocus>max_button_green.png</textureNoFocus>
+      <textureFocus>max_button_green_focus.png</textureFocus>
+      <posX>895</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label>Merkzettel</label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>1101</onleft>
+      <onright>1103</onright>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <action>9976</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Maxdome Yellow Button</description>
+      <type>button</type>
+      <id>1103</id>
+      <textureNoFocus>max_button_yellow.png</textureNoFocus>
+      <textureFocus>max_button_yellow_focus.png</textureFocus>
+      <posX>985</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label></label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>1102</onleft>
+      <onright>1104</onright>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <action>9977</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Maxdome Blue Button</description>
+      <type>button</type>
+      <id>1104</id>
+      <textureNoFocus>max_button_blue.png</textureNoFocus>
+      <textureFocus>max_button_blue_focus.png</textureFocus>
+      <posX>1075</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label></label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>1103</onleft>
+      <onright>50</onright>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <action>9978</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>        
+    <!--            :: OTHER ::            -->
+    
+        
+    <!--<import>common.overlays.xml</import>-->
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    
+  </controls>
+</window>

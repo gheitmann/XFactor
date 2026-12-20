@@ -1,0 +1,76 @@
+<window>
+  <id>5681</id>
+  <defaultcontrol>5</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<disabletopbar>yes</disabletopbar>  
+  <controls>
+  
+	
+	<import>mp-mytorrents.common.overlay.xml</import> 
+
+	<control>
+	<description>Spin Control BG</description>
+	<type>image</type>
+	<id>0</id>
+	<posX>1096</posX>
+	<posY>10</posY>
+	<width>147</width>
+	<height>31</height>
+	<texture>mediacountbg.png</texture>
+	<visible>true</visible>
+	</control>
+	<control>
+	<description>Spin Control Label</description>
+	<type>label</type>
+	<label>#MyTorrents.Count Items</label>
+	<id>0</id>
+	<posX>1103</posX>
+	<posY>14</posY>
+	<font>font10</font>
+	<textcolor>ff025984</textcolor>
+	<visible>true</visible>
+	</control>    
+
+	<control>
+	<description>listcontrol</description>
+	<type>listcontrol</type>
+	<id>5</id>
+	<posX>200</posX>
+	<posY>250</posY>
+	<width>1000</width>
+	<height>400</height>
+	<textXOff>100</textXOff>
+	<textYOff>0</textYOff>
+	<textXOff2>1000</textXOff2>
+	<textYOff2>0</textYOff2>
+	<textXOff3>10</textXOff3>
+	<textYOff3>0</textYOff3>
+	<scrollOffset>2</scrollOffset>
+	<textcolor>ffffffff</textcolor>
+	<onup>4</onup>
+	<ondown>4</ondown>
+	<onleft>4</onleft>
+	<onright>4</onright>
+	<font>font10</font>
+	<font2>font10</font2>
+	<font3>font10</font3>
+	</control>    
+
+
+	<control>
+	<description>Try Me</description>
+	<type>button</type>
+	<id>4</id>
+	<posX>60</posX>
+	<posY>637</posY>
+	<label>Back</label>
+	<onup>5</onup>
+	<ondown>5</ondown>
+	<font>font12</font>
+	</control>
+
+	   <!--<import>common.overlays.xml</import>-->	
+    <import>common.time.xml</import>
+	
+  </controls>
+</window>

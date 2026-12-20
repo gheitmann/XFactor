@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+	<control>
+      <description>Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>963</posX>
+      <posY>40</posY>
+      <width>314</width>
+      <height>150</height>
+      <texture>dialog_743_336.png</texture>
+	  <visible>control.hasfocus(63700)|control.hasfocus(63800)</visible>       
+    </control>			
+
+	    <control>
+      <description>Header</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1060</posX>
+      <posY>49</posY>
+      <width>180</width>
+      <height>40</height>
+      <label>Latest Movies</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font11</font>
+      <visible>control.hasfocus(63700)|control.hasfocus(63800)</visible>       
+    </control>		
+	 
+	
+    <control>
+		<description>Movie Poster 1</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>963</posX>
+        <posY>55</posY>
+		<width>72</width>
+		<height>106</height>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<zoom>yes</zoom>
+		<texture>#infoservice.recentlyAdded.series[1].thumb</texture>
+		<visible>control.hasfocus(63700)|control.hasfocus(63800)</visible>       
+    </control>	
+		
+    <control>
+      <description>Cover Image 1</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>973</posX>
+      <posY>65</posY>
+      <width>82</width>
+      <height>115</height>
+      <texture>poster_frame_rounder_corners_small.png</texture>
+      <visible>control.hasfocus(63700)|control.hasfocus(63800)</visible>       
+    </control>
+    
+
+    
+  </controls>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,400" time="550">WindowOpen</animation>  
+</window>

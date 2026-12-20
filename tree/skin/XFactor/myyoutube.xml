@@ -1,0 +1,247 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2390</id>
+  <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+  
+      <control>
+      <description>Background to be displayed when there is no Movie Backdrop</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+	        <width>1280</width>
+      <height>720</height>
+      <texture>movie.png</texture>
+	  <visible>!facadeview.list</visible>
+    </control>
+  		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>onlinevids_bg.png</texture>
+			<visible>![facadeview.smallicons|facadeview.largeicons|facadeview.filmstrip]</visible>
+		</control>
+		    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movpic_tv_overlay_filmstrip.png</texture>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+    </control>		
+    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>		
+			    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>bottom_overlay.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>	
+		
+		<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>112</posX>
+	  <posY>245</posY>
+	  <width>630</width>
+	  <height>379</height>
+	  <texture>LCD.png</texture>	  
+	  <visible>facadeview.list</visible>
+	</control>	  
+
+    <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>146</posX>
+      <posY>279</posY>
+      <width>564</width>
+      <height>313</height>
+      <texture>#selectedthumb</texture>
+      <visible>[facadeview.list|facadeview.album]+!player.hasmedia</visible>
+    </control>	
+	
+    <control>
+      <description>video preview window BACKGROUND</description>
+      <type>button</type>
+      <id>17</id>
+      <posX>146</posX>
+      <posY>279</posY>
+      <width>564</width>
+      <height>313</height>
+      <textureFocus>tv_green_border.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <action>18</action>
+	  <onup>2</onup>
+      <ondown>2</ondown>
+      <onright>50</onright>
+      <onleft>50</onleft>
+      <visible>player.hasmedia+facadeview.list</visible>
+    </control>	
+	
+	    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>146</posX>
+      <posY>279</posY>
+      <width>564</width>
+      <height>313</height>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+	  <visible>player.hasmedia+facadeview.list</visible>
+    </control>	
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>	 
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>		
+        <posX>500</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+        <layout>StackLayout(2,Horizontal)</layout>			
+      <control>
+        <type>button</type>
+        <description>View </description>
+        <id>2</id>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>200</width>
+		  <textYOff>0</textYOff>
+          <onleft>5</onleft>
+		  <onright>3</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <type>button</type>
+        <description>Search</description>
+        <id>3</id>
+		<label>137</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>200</width>
+		  <textYOff>0</textYOff>
+          <onleft>2</onleft>
+		  <onright>4</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <type>button</type>
+        <description>Catergories</description>
+        <label>Catergories</label>
+        <id>4</id>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>200</width>
+		  <textYOff>0</textYOff>
+          <onleft>3</onleft>
+		  <onright>5</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <description>HQOptions</description>
+        <type>togglebutton</type>
+        <id>5</id>
+		  <font>font12</font>
+		  <height>10</height>		 
+		  <textYOff>0</textYOff>
+          <onleft>4</onleft>
+		  <onright>2</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+        <textureFocus>list_background_focus_ledon.png</textureFocus>
+        <textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+        <AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>
+      </control>
+
+	  
+    </control>
+
+    <control>
+      <type>label</type>
+      <id>101</id>
+      <posX>10</posX>
+      <posY>655</posY>
+	  <width>820</width>	  
+	  <align>left</align>
+	  <textcolor>ffffffff</textcolor>    
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>      
+    </control>
+    <control>
+      <type>label</type>
+      <id>112</id>
+      <posX>720</posX>
+      <posY>700</posY>
+      <width>150</width>
+      <height>45</height>
+      <label></label>
+      <font>font12</font>
+      <align>left</align>
+    </control>
+    <control>
+      <description>Biography</description>
+      <type>textboxscrollup</type>
+      <id>113</id>
+      <posX>10</posX>
+      <posY>680</posY>
+      <width>690</width>
+      <height>55</height>
+      <label></label>
+      <font>fontLowerCase13</font>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>
+
+	
+	
+		<import>common.facade.youtube.xml</import>
+		<import>common.time.xml</import>
+        <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>480</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

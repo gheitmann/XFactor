@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>1</id>
+  <defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#useSelectedFanart:Yes</define>
+  <controls>
+    <import>common.window.xml</import>
+
+	    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>2000</posX>
+      <label>#Play.Current.Album</label>
+      <visible>player.hasmedia+control.hastext(3337)</visible>
+    </control>	
+	
+	<control>	
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919291</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919292</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+	
+	<control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	  <visible>no</visible>
+	</control>		
+	
+	
+	<!--  ***************************** MENU PART  ****************************************** -->	
+	<control>
+      <description>Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>      
+	  <visible>!control.isvisible(91919293)</visible>
+    </control>		
+	
+		<control>
+	  <description>FANART BACKGROUND 1</description>
+	  <id>897686</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.movie.backdrop1.selected</texture>  
+	  <visible>control.isvisible(91919291)+control.isvisible(91919293)</visible>	
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>897687</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.movie.backdrop2.selected</texture>  
+	  <visible>control.isvisible(91919292)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>
+	
+		<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>0</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>black_bg_semi_transp.png</texture>  
+	  <visible>control.isvisible(91919293)</visible>
+	</control>
+
+	
+	    <control>
+      <description>Header</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>415</posX>
+      <posY>100</posY>
+      <width>300</width>
+      <label>Television</label>
+      <font>font32</font>
+      <align>right</align>
+    </control>
+
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>25</posX>
+      <posY>170</posY>
+	  	<onexit>99</onexit>
+		<align>left</align>	  
+      <layout>StackLayout</layout>
+      <control>
+        <description>TVGuide</description>
+        <type>button</type>
+        <id>2</id>
+        <label>600</label>        
+        <hyperlink>600</hyperlink>
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>	
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>		
+        <onup>9</onup>
+        <ondown>4</ondown>
+		<onright>99</onright>
+		<onleft>99</onleft>
+      </control>
+      <control>
+        <description>Recordings</description>
+        <type>button</type>
+        <id>4</id>
+        <label>604</label>
+        <hyperlink>603</hyperlink>
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>			
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>		
+        <onright>99</onright>
+        <onup>2</onup>
+        <ondown>7</ondown>
+		<onleft>99</onleft>
+      </control>	 
+      <control>
+        <description>Upcoming Recordings</description>
+        <type>button</type>
+        <id>7</id>
+        <label>603</label>        
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>			
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>	
+		<onup>4</onup>
+        <ondown>8</ondown>
+        <onright>99</onright>
+		<onleft>99</onleft>
+      </control>
+      <control>
+        <description>Active Recordings</description>
+        <type>button</type>
+        <id>8</id>
+        <label>200052</label>        
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>			
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>
+		<onup>7</onup>
+		<ondown>5</ondown>
+        <onright>99</onright>
+		<onleft>99</onleft>
+      </control>	
+      <control>
+        <description>Channel button</description>
+        <type>button</type>
+        <id>5</id>
+        <label>602</label>        
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>			
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>
+		<onup>8</onup>
+        <ondown>6</ondown>
+		<onleft>99</onleft>
+        <onright>99</onright>		
+      </control>	  
+	  <control>
+        <description>TV On/Off button</description>
+        <type>togglebutton</type>
+        <id>6</id>
+        <label>707</label>
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>					
+		<AltTextureFocus>listbg_togglebutton_off_fo.png</AltTextureFocus>
+        <AltTextureNoFocus>listbg_togglebutton_off_nf.png</AltTextureNoFocus>             
+		<textureFocus>listbg_togglebutton_on_fo.png</textureFocus>
+		<textureNoFocus>listbg_togglebutton_on_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>50</textXOff>
+        <onup>5</onup>
+        <ondown>3</ondown>
+        <onright>99</onright>
+		<onleft>99</onleft>
+      </control>	  	  
+      <control>
+        <description>Search</description>
+        <type>button</type>
+        <id>3</id>
+        <label>137</label>
+        <hyperlink>49850</hyperlink>        
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>			
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>
+		<onup>6</onup>
+        <ondown>9</ondown>
+        <onright>99</onright>
+		<onleft>99</onleft>
+      </control>
+      <control>
+        <description>Teletext</description>
+        <type>button</type>
+        <id>9</id>
+        <label>Teletext</label>
+        <font>font18</font>
+		<textalign>right</textalign>
+		<align>left</align>
+		<textcolor>ffffff</textcolor>
+		<disabledcolor>ffffff</disabledcolor>			
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+        <height>45</height>
+		<width>390</width>
+        <textYOff>4</textYOff>
+        <textXOff>5</textXOff>
+		<onup>3</onup>
+		<ondown>2</ondown>
+        <onright>99</onright>
+		<onleft>99</onleft>	
+      </control>
+    </control>
+	<!-- *********************************************************************************** -->	
+
+	<!--  ***************************** VIDEO WINDOW  ****************************************** -->
+	
+	<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>475</posX>
+	  <posY>75</posY>
+	  <width>482</width>
+	  <height>302</height><!--232-->
+	  <texture>lcd_flat.png</texture>	  
+	</control>		
+    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+	  <posX>510</posX>
+	  <posY>102</posY>
+	  <width>412</width>
+	  <height>245</height>
+      <onup>2</onup>
+      <ondown>2</ondown>
+        <onright>2</onright>
+		<onleft>2</onleft>	
+		<action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+    </control>
+
+		
+	<!--  ***************************** PROGRESS BAR  ****************************************** -->	
+<!--				                <control>
+                        <description>Progress Bar Background</description>
+                        <type>image</type>
+                        <id>1</id>
+                        <posX>489</posX>
+                        <posY>332</posY>
+                        <width>291</width>
+                        <height>16</height>
+                        <texture>osdprogressback.png</texture>
+                        <keepaspectratio>no</keepaspectratio>
+						<visible>player.hasmedia</visible>
+                </control>	
+
+	                <control>
+                        <description>TV Progress Bar</description>
+                        <type>progress</type>
+                        <id>20</id>
+                        <posX>477</posX>
+                        <posY>335</posY>
+                        <width>316</width>
+                        <height>10</height>
+						<texturebg>-</texturebg>
+						<label>#TV.View.Percentage</label>
+						<visible>player.hasmedia</visible>
+                </control>
+	-->			
+
+	<!-- *********************************************************************************** -->
+<!--	    <control>
+      <description>Recording Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>930</posX>
+      <posY>220</posY>
+      <width>600</width>
+      <label>Now Recording</label>
+      <font>font14</font>
+	  <textcolor>ff99CCCC</textcolor>
+      <align>left</align>
+	  <visible>player.recording</visible>	  
+    </control>	
+    <control>
+      <description>Recording Channelname</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>930</posX>
+      <posY>240</posY>
+      <width>600</width>
+      <label>#TV1.Record.channel   #TV.Record.start - #TV.Record.stop</label>
+      <font>font12</font>
+	  <textcolor>ff909090</textcolor>   
+      <align>left</align>
+	  <visible>player.recording</visible>	  
+    </control>	
+    <control>
+      <description>Recording program title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>930</posX>
+      <posY>260</posY>
+      <width>600</width>
+      <label>#TV.Record.title</label>
+      <font>font12</font>
+	  <textcolor>ff909090</textcolor>   
+	  <align>left</align>
+	  <visible>player.recording</visible>
+    </control>	-->
+
+
+	<!--  ***************************** CURRENT TV PROGRAM INFO  ****************************************** -->
+    <control>
+      <description>Current Channel Thumb</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>485</posX>
+      <posY>400</posY>
+      <width>58</width>
+      <height>58</height>
+	  <keepaspectratio>yes</keepaspectratio>      
+      <texture>#TV.View.thumb</texture>
+	  <visible>player.hasmedia</visible>
+    </control>	
+
+    <control>
+      <description>Current Channelname</description>
+      <type>label</type>
+      <id>13</id>
+      <posX>560</posX>
+      <posY>432</posY>
+      <width>600</width>
+      <label>#TV.View.channel   #TV.View.start - #TV.View.stop</label>
+      <font>font14</font>
+      <align>left</align>
+	  <visible>player.hasmedia</visible>
+    </control>	
+    <control>
+      <description>Current program title</description>
+      <type>label</type>
+      <id>13</id>
+      <posX>560</posX>
+      <posY>395</posY>
+      <width>600</width>
+      <label>#TV.View.title</label>
+      <font>font22</font>
+	  <align>left</align>
+	  <visible>player.hasmedia</visible>
+    </control>
+	<control>
+      <description>Header Separator Line</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>485</posX>
+      <posY>460</posY>
+      <width>600</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+	  <visible>player.hasmedia</visible>
+    </control>			
+    <control>
+      <description>Description1</description>
+      <type>textboxscrollup</type>
+      <id>15</id>
+      <posX>485</posX>
+      <posY>475</posY>
+      <width>600</width>
+      <height>230</height>
+      <seperator>_______________________________________________________________________________________________________________</seperator>
+      <label>#TV.View.description</label>
+      <font>fontLowerCase14</font>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+	  <visible>player.hasmedia</visible>
+    </control>
+<import>common.time.xml</import>
+    <control>
+      <description>record pin</description>
+      <type>image</type>
+      <id>24</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>300</width>
+      <height>33</height>
+      <texture>time_bg_big.png</texture>
+      <visible>no</visible>
+<!--	  <animation effect="fade" start="0" end="100" time="550" delay="1000" reversible="false" condition="true" pulse="true">Conditional</animation>-->
+    </control>
+
+	<control>
+		<description>progress bar</description>
+		<type>progress</type>
+		<id>20</id>
+		<posX>2565</posX>
+		<posY>480</posY>
+		<width>640</width>
+		<height>15</height>
+		<label>#TV.View.Percentage</label>
+		<visible>yes</visible>
+	</control>
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  	    <animation effect="fade" start="100" end="0" time="600">WindowClose</animation>
+</window>

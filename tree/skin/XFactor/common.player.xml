@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+        <controls>
+	
+	  <control>
+                        <description>OSD Seek Frame Image</description>
+                        <type>image</type>
+                        <id>0</id>
+						<posX>1010</posX>
+						<posY>555</posY>
+                        <width>126</width>
+                        <height>78</height>                        
+						<visible>player.rewinding|player.forwarding</visible>						
+                        <texture>osdseekframe.png</texture>					
+                </control>			
+					
+                <control>
+                        <description>FastForward Image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1127</posX>
+                        <posY>566</posY>
+                        <width>23</width>
+                        <height>54</height>
+                        <visible>player.forwarding+!Control.IsVisible(10)</visible>
+                        <texture>osdseekforward.png</texture>
+                </control>
+                <control>
+                        <description>Rewind Image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1096</posX>
+                        <posY>566</posY>
+                        <width>22</width>
+                        <height>55</height>
+                        <visible>player.rewinding+!Control.IsVisible(10)</visible>
+                        <texture>osdseekrewind.png</texture>
+                </control>
+                <control>
+                        <description>2x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1018</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.forwarding2x+!Control.IsVisible(10)</visible>
+                        <texture>osd2x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>4x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1030</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.forwarding4x+!Control.IsVisible(10)</visible>
+                        <texture>osd4x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>8x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1042</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.forwarding8x+!Control.IsVisible(10)</visible>
+                        <texture>osd8x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>16x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1050</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.forwarding16x+!Control.IsVisible(10)</visible>
+                        <texture>osd16x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>32x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1066</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.forwarding32x+!Control.IsVisible(10)</visible>
+                        <texture>osd32x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <!--***************** rewinding **************-->
+                <control>
+                        <description>-32x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1018</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.rewinding32x+!Control.IsVisible(10)</visible>
+                        <texture>osd32x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>-16x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1030</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.rewinding16x+!Control.IsVisible(10)</visible>
+                        <texture>osd16x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>-8x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1042</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.rewinding8x+!Control.IsVisible(10)</visible>
+                        <texture>osd8x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>-4x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1054</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.rewinding4x+!Control.IsVisible(10)</visible>
+                        <texture>osd4x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>-2x image</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>1066</posX>
+                        <posY>564</posY>
+                        <width>62</width>
+                        <height>62</height>
+                        <visible>player.rewinding2x+!Control.IsVisible(10)</visible>
+                        <texture>osd2x.png</texture>
+                        <colordiffuse>ff888888</colordiffuse>
+                </control>
+                <control>
+                        <description>pause label</description>
+                        <type>label</type>
+                        <id>16</id>
+                        <posX>0</posX>
+                        <posY>671</posY>
+                        <width>1280</width>
+                        <height>25</height>
+                        <align>center</align>
+                        <visible>no</visible>
+                        <label>112</label>
+                        <font>xfactorTC12</font>
+                        <colordiffuse>White</colordiffuse>
+                        <visible>player.paused</visible>
+                </control>
+		    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>594</posX>
+      <posY>650</posY>
+      <width>93</width>
+      <height>48</height>
+      <texture>xfactor_clock.png</texture>
+      <visible>window.isosdvisible+!player.paused</visible>
+    </control>				
+				<control>
+		            <description>Time</description>
+		            <type>label</type>
+		            <id>0</id>
+					<posX>0</posX>
+					<posY>671</posY>
+					<width>1280</width>
+					<height>25</height>
+					<align>center</align>
+					<font>xfactorTC12</font>
+					<label>#time</label>
+					<visible>window.isosdvisible+!player.paused</visible>
+				</control>				
+					
+        </controls>
+</window>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>63453335</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+    <disabletopbar>yes</disabletopbar>
+	<controls>				
+				
+	<control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>200</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>				
+      <control>
+        <id>7307101</id>
+        <label>924</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>870</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>200</onleft>
+		  <onright>200</onright>
+          <onup>2</onup>
+		  <ondown>2</ondown>		
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>	
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>870</posX>
+      <posY>37</posY>
+      <width>360</width>
+      <height>100</height>
+      <texture>drop_down_menu_bg.png</texture>	
+	  <animation effect="fade" start="0" end ="100" time=" 250" acceleration=" -0.4" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)</visible>
+    </control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+		<visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)</visible>
+        <posX>880</posX>
+        <posY>40</posY>
+		<id>24</id>
+		<layout>StackLayout</layout>
+			<control>
+				<description>View-As</description>
+				<type>button</type>
+				<id>2</id>
+				<label>100</label>
+				<onright>50</onright>
+				<onup>17</onup>
+				<font>font12</font>
+				<width>338</width>	
+				<textYOff>0</textYOff>	
+			</control>
+			<control>
+				<description>Sort</description>
+				<type>sortbutton</type>
+				<id>3</id>
+				<onright>50</onright>
+				<font>font12</font>
+				<width>338</width>	
+				<textYOff>0</textYOff>	
+			</control>    
+		</control>   
+		</control>   
+		
+		<import>common.facade.pictures.xml</import>
+		<import>common.time.xml</import>	
+		<control>
+			<description>Menu backgroung</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>-2</posY>
+			<width>944</width>
+			<height>35</height>
+			<texture>clock_menu_bg.png</texture>
+		</control>
+	</controls>
+	<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

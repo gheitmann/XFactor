@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>9811</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#title.color:ffFFFFFFFF</define>
+  <!-- Title Color                        Default: ffFFFFFFFF -->
+  <define>#text.color:ffFFFFFFFF</define>
+  <!-- Text Color                         Default: ffFFFFFFFF -->
+  <define>#default.color:ffFFFFFFFF</define>
+  <!-- Normal List Color                  Default: ffFFFFFFFF -->
+  <define>#watched.color:ffFFFFFFFF</define>
+  <!-- Watched List Color                 Default: ff808080 -->
+  <define>#notpresent.color:ffFFFFFFFF</define>
+  <!-- File Not Present in List Color     Default: ffF87B72 -->
+  <define>#iswatched:#TVSeries.Episode.WatchedFlag</define>
+  
+   <!-- Setup will replace the *.png with a '-' if user does not want them -->
+  <define>#overlaywubg:overlaywubg.png</define>
+  <define>#tvseries_Watched:tvseries_Watched.png</define>
+  <define>#tvseries_UnWatched:tvseries_UnWatched.png</define>
+  <define>#tvseries_WatchedNA:tvseries_WatchedNA.png</define>
+  <define>#tvseries_UnWatchedNA:tvseries_UnWatchedNA.png</define>
+  
+  <controls>
+
+  
+    <import>TVSeries.dummy.xml</import>
+    <!--
+    ::::::::::::::::::::::::::::
+    :: FANART AND BACKGROUNDS ::
+    ::::::::::::::::::::::::::::
+    -->
+		
+
+    <control>
+      <description>Default Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture> 
+    </control>		
+		
+    <control>
+      <description>Fanart Background #1</description>
+      <type>image</type>
+      <id>524</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#TVSeries.Fanart.1</texture>
+      <animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+	  <animation effect="fade" start="0" end="100" time="300" delay="80" reversible="false">Visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+    </control>	
+    <control>
+      <description>Fanart Background #2</description>
+      <type>image</type>
+      <id>525</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#TVSeries.Fanart.2</texture>
+	  <animation effect="fade" start="0" end="100" time="300" delay="80" reversible="false">Visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+    </control>
+
+<!--BACKGROUND OVERLAY START 
+<control>
+  <description>Background Overlay</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_overlay.png</texture>
+</control>
+BACKGROUND OVERLAY END-->
+	
+	    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>tvseries_bg_filmstrip_s.png</texture>
+	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(1238)+Control.IsVisible(50)+!Control.IsVisible(1239)</visible>
+    </control>		
+	
+	    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movpic_tv_overlay_filmstrip_flip.png</texture>
+	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+!Control.IsVisible(1238)+Control.IsVisible(50)+!Control.IsVisible(1239)</visible>
+    </control>	
+	
+	<import>TVSeries.widebanners.xml</import>
+	<import>TVSeries.list.xml</import>
+			    	
+					<!--
+<control>
+  <description>Media Count Label</description> 
+  <type>label</type> 
+  <label>Total Tv Shows: #TVSeries.SeriesCount</label> 
+  <id>0</id> 
+  <posX>470</posX> 
+  <posY>1</posY> 
+  <font>font12</font> 
+  <align>right</align> 
+  <textcolor>ffffffff</textcolor> 
+  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+  <visible>Control.IsVisible(1237)</visible> 
+  </control>		-->
+		
+
+  
+    
+    <!--
+    ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+    :::::::::::::::::::::::::::::::::: GROUPED VIEW :: LIST VIEW :: CHANNELS/GENRES ::
+    ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+    -->
+    <control Style="smallTitleB">
+      <description>Title Shadow</description>
+      <textcolor>ff000000</textcolor>
+      <type>label</type>
+      <label>#selecteditem Series</label>
+      <posX>71</posX>
+      <posY>241</posY>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <description>Title</description>
+      <textcolor>ffFFFFFFff</textcolor>
+      <type>label</type>
+      <label>#selecteditem Series</label>
+      <posX>70</posX>
+      <posY>240</posY>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>Control.IsVisible(1240)+facadeview.list</visible>
+    </control>
+    <control>
+      <description>Shows in this Group</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>70</posX>
+      <posY>260</posY>
+      <width>540</width>
+      <height>335</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ffFFFFFFff</textcolor>
+      <font>font11</font>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+      <visible>Control.IsVisible(1240)+facadeview.list</visible>
+      <label>#TVSeries.Description</label>
+    </control>
+
+
+	
+<!-- ************************ FILMSTRIP VIEW ********************************-->
+    
+    <control>
+      <description>Series Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>7</posX>
+      <posY>55</posY>
+      <width>490</width>
+    <textcolor>ffFFFFFF</textcolor>
+      <align>left</align>
+      <font>fontLowerCase18</font>
+      <label>#TVSeries.Title</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>		
+	
+    <control Style="TVSeriesTitle">
+	  <description>Series First Aired Title</description>
+      <label>#TVSeries.Series.InfoPanelLine2Key</label>
+      <type>label</type>
+      <posX>7</posX>
+      <posY>88</posY>
+	  <width>480</width>
+	  <font>font12</font>
+	  <textcolor>ff909090</textcolor> 	  
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesLabel">
+	  <description>Series First Aired Value</description>
+      <label>#TVSeries.Series.InfoPanelLine2Value</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>88</posY>
+	  <width>360</width>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 	  
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesTitle">
+	  <description>Series Genre Title</description>
+      <label>#TVSeries.Series.InfoPanelLine1Key</label>
+      <type>label</type>
+      <posX>7</posX>
+      <posY>112</posY>
+	  <font>font12</font>
+	  <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesLabel">
+	  <description>Series Genre Value</description>
+      <label>#TVSeries.Series.InfoPanelLine1Value</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>112</posY>
+	  <width>360</width>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>	
+    <control Style="TVSeriesTitle">
+	  <description>Series Runtime Title</description>
+      <label>#TVSeries.Series.InfoPanelLine4Key</label>
+      <type>label</type>
+      <posX>7</posX>
+      <posY>135</posY>
+	  <font>font12</font>
+	  <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesLabel">
+	  <description>Series Runtime Value</description>
+      <label>#TVSeries.Series.InfoPanelLine4Value</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>135</posY>    
+      <width>360</width>	  
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesTitle">
+	  <description>Series Runtime Title</description>
+      <label>Watched</label>
+      <type>label</type>
+      <posX>7</posX>
+      <posY>159</posY>
+	  <font>font12</font>
+	  <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>	
+	
+    <control>
+      <description>Series Watched Icon</description>
+      <id>0</id>
+      <label>Yes</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>159</posY>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 	  
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)+Control.IsVisible(1243)+Control.IsVisible(1244)</visible>
+    </control>
+    <control>
+      <description>Series Un-Watched Icon</description>
+      <label>No</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>159</posY>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)+!Control.IsVisible(1243)+Control.IsVisible(1244)</visible>
+    </control>
+    <control>
+      <description>Series Not Available and Watched Icon</description>
+      <label>Yes</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>159</posY>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)+Control.IsVisible(1243)+!Control.IsVisible(1244)</visible>
+    </control>
+    <control>
+      <description>Series Not Available and Un-Watched Icon</description>
+      <label>No</label>
+      <type>label</type>
+      <posX>140</posX>
+      <posY>159</posY>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)+!Control.IsVisible(1243)+!Control.IsVisible(1244)</visible>
+    </control>
+    <control>
+      <description>Series Description</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>7</posX>
+      <posY>190</posY>
+      <width>520</width>
+      <height>140</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>fontLowerCase13</font>
+      <label>#TVSeries.Description</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible> 
+    </control>	
+	    
+		    <control>
+      <type>imagelist</type>
+      <id>1001</id>
+      <posX>290</posX>
+      <posY>160</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#TVSeries.Series.RatingPath</percentage>      
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(1238)+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+	
+	
+		<control>
+      <description>Genre Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>681</posY>
+	  <width>1280</width>	  
+	  <align>center</align>
+	  <textcolor>ff303030</textcolor>    
+      <font>fontLowerCase14</font>
+      <label>#TVSeries.Series.InfoPanelLine1Value</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+!Control.IsVisible(1238)+Control.HasFocus(50)</visible>
+    </control>	
+	    <control>
+      <description>Genre Label</description>	  
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>680</posY>
+      <width>1280</width>
+      <textcolor>80ffffff</textcolor>
+      <font>fontLowerCase14</font>
+      <label>#TVSeries.Series.InfoPanelLine1Value</label>
+      <align>center</align>	  
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+!Control.IsVisible(1238)+Control.HasFocus(50)</visible>
+    </control>	
+	<control>
+      <description>Title Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>705</posY>
+	  <width>1280</width>	  
+	  <align>center</align>
+	  <textcolor>ff303030</textcolor>    
+      <font>fontLowerCase18</font>
+      <label>#TVSeries.Title</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+!Control.IsVisible(1238)+Control.HasFocus(50)</visible>
+    </control>	
+	    <control>
+      <description>Title Label</description>	  
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>704</posY>
+      <width>1280</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>fontLowerCase18</font>
+      <label>#TVSeries.Title</label>
+      <align>center</align>	  
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+!Control.IsVisible(1238)+Control.HasFocus(50)</visible>
+    </control>		
+	
+
+
+	
+
+        <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>50</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>		
+      <control>
+        <id>7307101</id>
+        <label>VIEW OPTIONS</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>650</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307103</onleft>
+		  <onright>7307102</onright>
+          <onup>50</onup>
+		  <ondown>2</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <id>7307102</id>
+        <label>PLAYLIST</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>850</posX>
+        <posY>1</posY>
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307101</onleft>
+		  <onright>7307103</onright>
+          <onup>50</onup>
+		  <ondown>20</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <id>7307103</id>
+        <label>SETTINGS</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>1050</posX>
+        <posY>1</posY>
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307102</onleft>
+		  <onright>7307101</onright>
+          <onup>50</onup>
+		  <ondown>4</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>	  
+	
+		  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>640</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>105</height>
+      <texture>drop_down_menu_bg.png</texture>	
+  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="760,37" time="550" reversible="false">visiblechange</animation>
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(5)|Control.HasFocus(3)</visible>
+    </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+		<visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(5)|Control.HasFocus(3)</visible>
+        <posX>650</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>		
+        <control>
+          <description>Switch View</description>
+          <type>button</type>
+          <id>2</id>
+          <label>457</label>
+		  <font>font12</font>
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>7307103</onleft>
+		  <onright>7307102</onright>
+          <onup>50</onup>
+		  <ondown>5</ondown>
+        </control>		
+		        <control>
+          <description>Run Import</description>
+          <type>button</type>
+          <id>5</id>
+          <label>Run Import</label>
+		  <font>font12</font>		 
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>7307103</onleft>
+		  <onright>7307102</onright>
+          <onup>2</onup>
+		  <ondown>3</ondown>
+        </control>
+        <control>
+          <description>Change Layout</description>
+          <type>button</type>
+          <id>3</id>
+          <label>Change Layout</label>
+		  <font>font12</font>
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>7307103</onleft>
+		  <onright>7307102</onright>
+          <onup>5</onup>
+		  <ondown>50</ondown>
+        </control>
+		</control>
+		
+			  <control>
+      <description>menu 2 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>840</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>80</height>
+      <texture>drop_down_menu_bg.png</texture>	 
+  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="960,37" time="550" reversible="false">visiblechange</animation>
+	  <visible>Control.HasFocus(7307102)|Control.HasFocus(20)|Control.HasFocus(9)</visible>
+    </control>	
+      <control>
+        <type>group</type>
+        <description>group element</description>
+		<visible>Control.HasFocus(7307102)|Control.HasFocus(20)|Control.HasFocus(9)</visible>
+        <posX>850</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>
+				<control>
+            <description>Current Playlist</description>
+            <type>button</type>
+            <id>20</id>
+            <label>4555</label>
+            <action>33</action>
+		  <font>font12</font>
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>7307101</onleft>
+		  <onright>7307103</onright>
+          <onup>50</onup>
+		  <ondown>9</ondown>
+        </control>	
+        <control>
+            <description>My Playlists</description>
+            <type>button</type>
+            <id>9</id>
+            <label>983</label>
+		  <font>font12</font>
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>7307101</onleft>
+		  <onright>7307103</onright>
+          <onup>20</onup>
+		  <ondown>50</ondown>
+        </control>
+		</control>
+		
+	  <control>
+      <description>menu 3 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1040</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>80</height>
+      <texture>drop_down_menu_bg.png</texture>	 
+  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1160,37" time="550" reversible="false">visiblechange</animation> 
+	  <visible>Control.HasFocus(7307103)|Control.HasFocus(4)|Control.HasFocus(66608)</visible>
+    </control>		
+		<control>
+        <type>group</type>
+        <description>group element</description>
+		<visible>Control.HasFocus(7307103)|Control.HasFocus(4)|Control.HasFocus(66608)</visible>
+        <posX>1050</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>		
+        <control>
+          <description>Options</description>
+          <type>button</type>
+          <id>4</id>
+          <label>496</label>
+		  <font>font12</font>
+		  <width>110</width>
+		  <textYOff>0</textYOff>
+          <onleft>7307102</onleft>
+		  <onright>7307101</onright>
+          <onup>50</onup>
+		  <ondown>66608</ondown>
+        </control>			
+        <control>
+          <description>Video Settings</description>
+          <type>button</type>
+          <id>66608</id>
+          <label>Video Settings</label>
+          <hyperlink>703</hyperlink>
+		  <font>font12</font>  
+		  <textYOff>0</textYOff>
+          <onleft>7307102</onleft>
+		  <onright>7307101</onright>
+          <onup>4</onup>
+		  <ondown>50</ondown>
+        </control>
+      </control>
+    </control>
+ 
+	<import>TVSeries.common.facade.xml</import>
+ 
+  
+  
+    <!--
+    ::::::::::::::::::::::::::::::
+    :: IMPORT PROCESS ANIMATION ::
+    ::::::::::::::::::::::::::::::
+    -->
+    <control>
+      <description>Import Animation</description>
+      <type>animation</type>
+      <id>51</id>
+      <posX>561</posX>
+      <posY>350</posY>
+      <width>157</width>
+      <height>24</height>
+      <textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png;common.waiting.7.png;common.waiting.6.png;common.waiting.5.png;common.waiting.4.png;common.waiting.3.png;common.waiting.2.png</textures>
+<!--      <Duration>0:0:03</Duration>-->
+<Duration>0:0:01.5</Duration>
+      <keepaspectratio>yes</keepaspectratio>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+    </control>
+
+		
+
+	<import>common.time.xml</import>
+		    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>620</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

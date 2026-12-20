@@ -1,0 +1,463 @@
+<window>
+	<id>6622</id>
+	<defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar> 
+	<define>#header.label:MusicTrivia</define>	
+	<define>#useSelectedFanart:Yes</define>
+	<controls>
+	
+	    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919291</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919292</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+	
+	<control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	  <visible>no</visible>
+	</control>	
+      
+	  <control>
+		<description>music background image</description>
+		<id>0</id>
+		<type>multiimage</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<imagepath>music</imagepath>
+		<timeperimage>30000</timeperimage>
+		<fadetime>800</fadetime>
+		<loop>yes</loop>
+		<randomize>True</randomize>		
+		<visible>!control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+	</control>	
+	
+	<control>
+	  <description>FANART BACKGROUND 1</description>
+	  <id>897686</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop1.selected</texture>  
+	  <visible>control.isvisible(91919291)+control.isvisible(91919293)</visible>	
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>897687</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop2.selected</texture>  
+	  <visible>control.isvisible(91919292)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>	
+	
+
+		<control>
+	  <description>FANART BACKGROUND overlay</description>
+	  <id>0</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>black_bg_semi_transp.png</texture>  
+	</control>
+
+
+		<control>
+			<description>Start Button</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>60</posX>
+			<posY>121</posY>
+			<label>#MusicTrivia.Translation.NewGame.Label</label>
+			<onleft>2</onleft>
+			<onright>50</onright>
+			<onup>17</onup>
+			<ondown>3</ondown>
+			<font>font12</font>
+		</control>
+		<control>
+			<description>Stop</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>60</posX>
+			<posY>161</posY>
+			<label>#MusicTrivia.Translation.StopGame.Label</label>
+			<onleft>3</onleft>
+			<onright>50</onright>
+			<onup>2</onup>
+			<ondown>4</ondown>
+			<font>font12</font>
+		</control>
+		<control>
+			<description>Tries</description>
+			<type>selectbutton</type>
+			<id>4</id>
+			<posX>60</posX>
+			<posY>201</posY>
+			<label></label>
+			<onleft>4</onleft>
+			<onright>50</onright>
+			<onup>3</onup>
+			<ondown>5</ondown>
+			<font>font12</font>
+		</control>
+		<control>
+			<description>Time</description>
+			<type>selectbutton</type>
+			<id>5</id>
+			<posX>60</posX>
+			<posY>241</posY>
+			<label></label>
+			<onleft>5</onleft>
+			<onright>50</onright>
+			<onup>4</onup>
+			<ondown>901</ondown>
+			<font>font12</font>
+		</control>
+		<control>
+			<description>Options</description>
+			<type>button</type>
+			<id>901</id>
+			<posX>60</posX>
+			<posY>281</posY>
+			<label>496</label>
+			<action>106</action>
+			<onleft>901</onleft>
+			<onright>50</onright>
+			<onup>5</onup>
+			<ondown>2</ondown>
+			<font>font12</font>
+		</control>
+
+				<control>
+			<type>label</type>
+			<description>Timer label</description>
+			<id>0</id>
+			<posX>350</posX>
+			<posY>121</posY>
+			<label>#MusicTrivia.Translation.Timer.Label</label>
+			<font>font22</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Timer value label</description>
+			<id>11</id>
+			<posX>485</posX>
+			<posY>121</posY>
+			<label>00</label>
+			<font>font22</font>
+			<align>right</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Points label</description>
+			<id>0</id>
+			<posX>350</posX>
+			<posY>181</posY>
+			<label>#MusicTrivia.Translation.Points.Label:</label>
+			<font>font22</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Points value label</description>
+			<id>12</id>
+			<posX>485</posX>
+			<posY>181</posY>
+			<label></label>
+			<font>font22</font>
+			<align>right</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<description>Player 1 label</description>
+			<id>510</id>
+			<posX>75</posX>
+			<posY>340</posY>
+			<label>#MusicTrivia.Translation.PlayerOne.Label</label>
+			<font>fontLowerCase18</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>511</id>
+			<posX>75</posX>
+			<posY>380</posY>
+			<label>#MusicTrivia.Translation.CorrectClean.Label:</label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>512</id>
+			<posX>200</posX>
+			<posY>380</posY>
+			<label></label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>513</id>
+			<posX>75</posX>
+			<posY>410</posY>
+			<label>#MusicTrivia.Translation.WrongClean.Label:</label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>514</id>
+			<posX>200</posX>
+			<posY>410</posY>
+			<label/>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>515</id>
+			<posX>75</posX>
+			<posY>435</posY>
+			<label>#MusicTrivia.Translation.Score.Label:</label>
+			<font>fontLowerCase18</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>516</id>
+			<posX>196</posX>
+			<posY>435</posY>
+			<label></label>
+			<font>fontLowerCase18</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>label</type>
+			<description>Player 2 label</description>
+			<id>520</id>
+			<posX>75</posX>
+			<posY>485</posY>
+			<label>#MusicTrivia.Translation.PlayerTwo.Label</label>
+			<font>fontLowerCase18</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<description>p2 correct: label</description>
+			<id>521</id>
+			<posX>75</posX>
+			<posY>525</posY>
+			<label>#MusicTrivia.Translation.CorrectClean.Label:</label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>522</id>
+			<description>p2 number of correct label</description>
+			<posX>200</posX>
+			<posY>525</posY>
+			<label></label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>523</id>
+			<description>p2 wrong: label</description>
+			<posX>75</posX>
+			<posY>555</posY>
+			<label>#MusicTrivia.Translation.WrongClean.Label:</label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>524</id>
+			<description>p2 number wrong label</description>
+			<posX>200</posX>
+			<posY>555</posY>
+			<label></label>
+			<font>font14</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>525</id>
+			<description>p2 score: label</description>
+			<posX>75</posX>
+			<posY>580</posY>
+			<label>#MusicTrivia.Translation.Score.Label:</label>
+			<font>fontLowerCase18</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<type>label</type>
+			<id>526</id>
+			<description>p2 number score label</description>
+			<posX>196</posX>
+			<posY>580</posY>
+			<label></label>
+			<font>fontLowerCase18</font>
+			<align>left</align>
+			<textcolor>White</textcolor>
+			<animation effect="fade" time="200">WindowOpen</animation>
+			<animation effect="fade" time="200">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>listcontrol</type>
+			<description>scheduler recordings listcontrol</description>
+			<id>50</id>
+			<posX>645</posX>
+			<posY>121</posY>
+			<height>600</height>
+			<width>600</width>
+			<onleft>3</onleft>
+			<onright>50</onright>
+			<font>fontLowerCase13</font>
+			<font2>font11</font2>
+			<font3>font12</font3>
+			<textXOff>20</textXOff>
+			<textXOff2>120</textXOff2>
+			<textXOff3>120</textXOff3>
+			<textYOff>11</textYOff>
+			<textYOff2>88</textYOff2>
+			<textYOff3>40</textYOff3>
+			<IconXOff>5</IconXOff>
+			<IconYOff>5</IconYOff>
+			<textcolor2>ffa9d0f7</textcolor2>
+			<textcolor3>ffa9d0f7</textcolor3>
+			<itemHeight>90</itemHeight>
+			<itemWidth>90</itemWidth>
+			<textureHeight>100</textureHeight>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+
+		<control>
+			<description>DUMMY BUTTON - optional for hidden menu visibility</description>
+			<type>button</type>
+			<id>500</id>
+			<posX>480</posX>
+			<posY>0</posY>
+			<width>800</width>
+			<height>720</height>
+			<label></label>
+			<onright>50</onright>
+			<onleft>2</onleft>
+			<onup>500</onup>
+			<ondown>500</ondown>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<!--<visible>!String.Contains(#MusicTrivia.Game.InProgress,rue)</visible>-->
+			<visible>no</visible>
+		</control>
+						
+		<import>common.time.xml</import>
+
+	</controls>
+</window>

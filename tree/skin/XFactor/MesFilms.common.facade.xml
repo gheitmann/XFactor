@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+  
+  		<control>
+        	 	<type>group</type>
+  <control>
+        			<description>composite control consisting of a list control and a thumbnail panel</description>
+        			<type>facadeview</type>
+        			<id>1026</id>
+				<control>
+            				<description>Thumbnail Panel</description>
+            				<type>thumbnailpanel</type>
+        <posX>50</posX>
+        <posY>60</posY>
+        <width>1220</width>
+        <height>600</height>
+        <spinPosX>2000</spinPosX>
+        <spinPosY>720</spinPosY>
+        <spinColor>ffcccccc</spinColor> 
+        <textureWidth>128</textureWidth>
+        <textureHeight>181</textureHeight>
+        <itemWidth>132</itemWidth>
+        <itemHeight>185</itemHeight>
+        <thumbWidth>128</thumbWidth>
+        <thumbHeight>181</thumbHeight>
+        <thumbPosX>0</thumbPosX>
+        <thumbPosY>0</thumbPosY>                                                
+                <imageFolderFocus>poster_frame_rounder_corners_wall.png</imageFolderFocus>              
+                <imageFolder>poster_frame_rounder_corners_wall.png</imageFolder> 
+                <imageFolderFocus>-</imageFolderFocus>          
+                <imageFolder>-</imageFolder> 
+        <font>fontLowerCase13</font>
+        <downloadColor>ffFFFFFFFF</downloadColor>
+        <remoteColor>ffFFFFFFFF</remoteColor>
+                <itemWidthBig>197</itemWidthBig>
+        <itemHeightBig>284</itemHeightBig>                                        
+        <textureWidthBig>193</textureWidthBig>
+        <textureHeightBig>280</textureHeightBig>
+        <thumbWidthBig>193</thumbWidthBig>
+        <thumbHeightBig>280</thumbHeightBig>
+        <thumbPosXBig>0</thumbPosXBig>
+        <thumbPosYBig>0</thumbPosYBig>
+        <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>no</enableFocusZoom>
+                <keepaspectratio>no</keepaspectratio> 
+                <showFrame>true</showFrame>
+                <frameNoFocus>poster_frame_rounder_corners_wall.png</frameNoFocus> 
+                <frameFocus>poster_frame_rounder_corners_wall.png</frameFocus>
+                <onleft>6</onleft>
+        <onright>6</onright>      
+                <unfocusedAlpha>180</unfocusedAlpha>            
+                <scrollOffset>1</scrollOffset>
+        <zoomXPixels>24</zoomXPixels>
+            <zoomYPixels>35</zoomYPixels> 
+         			</control>
+          			<control>
+            				<type>listcontrol</type>
+            				<description>listcontrol</description>
+							<id>1026</id>
+        <type>listcontrol</type>
+        <posY>45</posY>
+        <posX>859</posX>
+        <height>700</height>
+        <width>390</width>
+        <spinPosY>800</spinPosY>
+        <spinPosX>1400</spinPosX>
+        <textXOff>16</textXOff>
+		<textYOff>0</textYOff>
+		<textureFocus>selected_in_list.png</textureFocus> 
+        <textureNoFocus>unselected_in_list.png</textureNoFocus> 
+		        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+		<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>
+		<spinCanFocus>no</spinCanFocus>
+		<font>fontLowerCase14</font>	
+	    <textureHeight>30</textureHeight> 	
+		<textcolor>D8D8BF</textcolor>	
+				<onleft>6</onleft>
+        <onright>6</onright>
+		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>	
+         			</control>
+        			<control>
+          				<description>Filmstrip view</description>
+				        <type>filmstrip</type>
+				        <id>1026</id>
+          <onup>6</onup>
+          <ondown>6</ondown>
+           <dimColor>90ffffff</dimColor>		
+          <posX>40</posX>
+          <posY>400</posY>
+          <spinPosX>1400</spinPosX>
+          <spinPosY>680</spinPosY>
+          <scrollOffset>3</scrollOffset>
+		  <width>1280</width>					
+          <height>576</height>
+          <thumbWidth>131</thumbWidth>
+          <thumbHeight>192</thumbHeight>
+          <thumbPosX>10</thumbPosX>
+          <thumbPosY>9</thumbPosY>        
+		  <itemWidth>175</itemWidth>
+          <itemHeight>285</itemHeight>
+          <textureWidth>149</textureWidth>
+          <textureHeight>265</textureHeight>		  
+		  <imageFolderFocus>-</imageFolderFocus> 
+          <frame>poster_frame_rounder_corners_flip_small2.png</frame>
+          <frameFocus>poster_frame_rounder_corners_flip_small_focus2.png</frameFocus>
+          <thumbs flipY="true" diffuse="diffuseoverlay.png"></thumbs>
+          <InfoImage>-</InfoImage>
+   	      <background>-</background>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>		  		  
+		  <unfocusedAlpha>255</unfocusedAlpha>	  
+		  <thumbAnimation effect="zoom" tween="back" easing="out" start="100,100" reversible="false" end="138,138" center="0,602" time="400">focus</thumbAnimation>
+		  <thumbAnimation effect="zoom" start="138,138" reversible="false" end="100,100" center="0,615" time="100">unfocus</thumbAnimation>
+				</control>
+
+	      	</control>
+		</control>
+  
+  </controls>
+</window>

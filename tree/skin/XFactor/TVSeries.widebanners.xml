@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window> 
+  <controls>
+	<!-- THUMBS VIEW  -->
+	
+    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>tvseries_bg_widebanners.png</texture>
+	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>					    
+
+	    <control>
+      <description>Series Title Shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>19</posX>
+      <posY>476</posY>
+      <width>730</width>
+      <textcolor>ff303030</textcolor>
+      <align>left</align>
+      <font>font32</font>
+      <label>#TVSeries.Title</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>	
+    <control>
+      <description>Series Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>18</posX>
+      <posY>475</posY>
+      <width>730</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <align>left</align>
+      <font>font32</font>
+      <label>#TVSeries.Title</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>	
+    <control Style="TVSeriesTitle">
+	  <description>Series Genre Title</description>
+      <label>#TVSeries.Series.InfoPanelLine1Key</label>
+      <type>label</type>
+      <posX>333</posX>
+      <posY>536</posY>
+	  <font>font12</font>
+	  <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesLabel">
+	  <description>Series Genre Value</description>
+      <label>#TVSeries.Series.InfoPanelLine1Value</label>
+      <type>label</type>
+      <posX>425</posX>
+      <posY>536</posY>
+	  <width>500</width>
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>		
+	    <control Style="TVSeriesTitle">
+	  <description>Series Runtime Title</description>
+      <label>#TVSeries.Series.InfoPanelLine4Key</label>
+      <type>label</type>
+      <posX>18</posX>
+      <posY>536</posY>
+	  <font>font12</font>
+	  <textcolor>ff909090</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+    <control Style="TVSeriesLabel">
+	  <description>Series Runtime Value</description>
+      <label>#TVSeries.Series.InfoPanelLine4Value</label>
+      <type>label</type>
+      <posX>138</posX>
+      <posY>536</posY>    
+      <width>360</width>	  
+	  <font>font12</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+
+  <control>
+      <description>Series Description</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>18</posX>
+      <posY>571</posY>
+      <width>850</width>
+      <height>140</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>fontLowerCase13</font>
+      <label>#TVSeries.Description</label>
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>	  
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>	
+
+			    <control>
+      <type>imagelist</type>
+      <id>1001</id>
+      <posX>880</posX>
+      <posY>571</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#TVSeries.Series.RatingPath</percentage>      
+	  <animation effect="fade" time="350" reversible="true">VisibleChange</animation>
+	  <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(1239)+!Control.IsVisible(1240)</visible>
+    </control>
+	
+	
+  </controls>
+
+</window>

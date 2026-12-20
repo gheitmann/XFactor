@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<window>
+<controls>
+
+<control>
+  <description>Weather focus button</description>
+  <type>button</type>
+  <id>73071091</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <height>1</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+</control>
+
+  <control>
+  <description>Weather bg</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>0</posX> 
+  <posY>0</posY>
+  <height>720</height>
+  <width>1280</width>
+  <texture>weather_bg.png</texture>		
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>    
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>		
+ 
+<control>
+  <description>Weather image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>450</posX>
+  <posY>240</posY>
+  <height>128</height>
+  <width>128</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.today.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>Today Label</description>
+  <type>label</type>
+  <id>1</id>
+  <align>left</align>
+  <posX>400</posX>
+  <posY>172</posY>
+  <width>335</width>
+  <font>fontLowerCase18</font>
+  <label>Today</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>	 
+
+<control>
+  <description>Forecast Label</description>
+  <type>label</type>
+  <id>1</id>
+  <align>left</align>
+  <posX>743</posX>
+  <posY>172</posY>
+  <width>335</width>
+  <font>fontLowerCase18</font>
+  <label>Weather Forecast</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>	
+ 
+<control>
+  <description>Weather Location</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>200</posY>
+  <font>fontLowerCase14</font>
+  <label>#infoservice.weather.location</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>	
+
+<control>
+  <description>Last updated</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>225</posY>
+  <textcolor>ff99CCCC</textcolor>
+  <font>font11</font>
+  <label>Last Updated: #infoservice.weather.lastupdated.datetime</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>	
+  
+<control>
+  <description>Thermometer image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>280</posX>
+  <posY>290</posY>
+  <height>45</height>
+  <width>12</width>
+  <centered>yes</centered>
+  <texture>thermometer.png</texture>			
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>	 
+ 
+<control>
+  <description>Weather Temperature</description>
+  <type>label</type>
+  <id>1</id>
+  <width>400</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>300</posX>
+  <posY>280</posY>
+  <font>font32</font>
+  <label>#infoservice.weather.today.temp</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+ 
+<control>
+  <description>Weather Condition</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>370</posY>
+  <font>fontLowerCase14</font>
+  <scrollStartDelaySec>7200</scrollStartDelaySec>
+  <label>#infoservice.weather.today.condition</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Feels Like Label</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>425</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>Feels Like</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Feels Like Value</description>
+  <type>label</type>
+  <id>1</id>
+  <width>200</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>400</posX>
+  <posY>425</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.today.feelsliketemp</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Humidity Label</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>450</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>Humidity</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Humidity Value</description>
+  <type>label</type>
+  <id>1</id>
+  <width>200</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>400</posX>
+  <posY>450</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.today.humidity</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>UV Index Label</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>475</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>UV Index</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>UV Index Value</description>
+  <type>label</type>
+  <id>1</id>
+  <width>200</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>400</posX>
+  <posY>475</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.today.uvindex</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Wind Label</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>255</posX>
+  <posY>500</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>Wind</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Wind Value</description>
+  <type>label</type>
+  <id>1</id>
+  <width>200</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>400</posX>
+  <posY>500</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.today.wind</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+
+<control>
+  <description>Day 2 Header</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>688</posX>
+  <posY>200</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>#infoservice.weather.forecast2.weekday</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 2 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>688</posX>
+  <posY>225</posY>
+  <height>64</height>
+  <width>64</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast2.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 2 High And Low</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>230</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>High: #infoservice.weather.forecast2.maxtemp     Low: #infoservice.weather.forecast2.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 2 Condition</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>255</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.forecast2.day.condition</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 3 Header</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>688</posX>
+  <posY>290</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>#infoservice.weather.forecast3.weekday</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 3 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>688</posX>
+  <posY>315</posY>
+  <height>64</height>
+  <width>64</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast3.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 3 High And Low</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>320</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>High: #infoservice.weather.forecast3.maxtemp     Low: #infoservice.weather.forecast3.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 3 Condition</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>345</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.forecast3.day.condition</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 4 Header</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>688</posX>
+  <posY>380</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>#infoservice.weather.forecast4.weekday</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 4 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>688</posX>
+  <posY>405</posY>
+  <height>64</height>
+  <width>64</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast4.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 4 High And Low</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>410</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>High: #infoservice.weather.forecast4.maxtemp     Low: #infoservice.weather.forecast4.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 4 Condition</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>435</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.forecast4.day.condition</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 5 Header</description>
+  <type>label</type>
+  <id>1</id>
+  <width>335</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>688</posX>
+  <posY>470</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ff99CCCC</textcolor>
+  <label>#infoservice.weather.forecast5.weekday</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 5 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>688</posX>
+  <posY>495</posY>
+  <height>64</height>
+  <width>64</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast5.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 5 High And Low</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>500</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>High: #infoservice.weather.forecast5.maxtemp     Low: #infoservice.weather.forecast5.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+<control>
+  <description>Day 5 Condition</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>768</posX>
+  <posY>525</posY>
+  <font>fontLowerCase14</font>
+  <textcolor>ffffffff</textcolor>
+  <label>#infoservice.weather.forecast5.day.condition</label>
+  <visible>plugin.isenabled(InfoService)+Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>  
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">VisibleChange</animation>
+</control>
+
+</controls>  
+
+</window>

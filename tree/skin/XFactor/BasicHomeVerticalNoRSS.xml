@@ -1,0 +1,1766 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>35</id>
+<defaultcontrol>77032</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+<define>#usePlayFanart:Yes</define>
+<define>#useSelectedFanart:Yes</define>
+<define>#useRandomGamesFanart:No</define>
+<define>#useRandomTVSeriesFanart:Yes</define>
+<define>#useRandomPluginsFanart:No</define>
+<define>#useRandomMovingPicturesFanart:Yes</define>
+<define>#useRandomMusicFanart:Yes</define>
+<define>#useRandomPicturesFanart:Yes</define>
+<define>#useRandomTVFanart:Yes</define>
+<define>#useRandomMoviesFanart:No</define>
+
+<controls>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>98761234</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <visible>no</visible>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919291</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919292</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+  <type>label</type>
+  <id>91919293</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <visible>no</visible>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 1 RANDOM VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919297</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 2 RANDOM VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919298</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 1 PLAY VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919295</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART 2 PLAY VISIBILITY CONDITION</description>
+  <type>label</type>
+  <id>91919296</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+</control>
+ 
+<control>
+  <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+  <type>label</type>
+  <id>91919294</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <visible>no</visible>
+</control>
+ 
+<control>
+  <description>BACKGROUND 0</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\tvguide\tvguide3_default.jpg</texture>
+  <visible>Control.HasFocus(77044)</visible>
+  <animation effect="fade" start="10" end="100" time="850">VisibleChange</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850">VisibleChange</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 1_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.picture.backdrop1.any</texture>
+  <visible>[Control.HasFocus(77013)|Control.HasFocus(77012)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 1_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.picture.backdrop2.any</texture>
+  <visible>[Control.HasFocus(77013)|Control.HasFocus(77012)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\shutdownbg\default.jpg</texture>
+  <visible>Control.HasFocus(77066)|Control.HasFocus(77067)</visible>
+  <animation effect="fade" start="10" end="100" time="850">VisibleChange</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850">VisibleChange</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 3_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop1.any</texture>
+  <visible>[Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)|Control.HasFocus(77022)]+control.isvisible(91919297)+!control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 3_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop2.any</texture>
+  <visible>[Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)|Control.HasFocus(77022)]+control.isvisible(91919298)+!control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>FANART BACKGROUND 3_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop1.play</texture>
+  <visible>[Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)|Control.HasFocus(77022)]+player.hasmedia+control.isvisible(91919295)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>FANART BACKGROUND 3_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.music.backdrop2.play</texture>
+  <visible>[Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)|Control.HasFocus(77022)]+player.hasmedia+control.isvisible(91919296)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 4_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tvseries.backdrop1.any</texture>
+  <visible>[Control.HasFocus(77045)|Control.HasFocus(77046)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 4_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tvseries.backdrop2.any</texture>
+  <visible>[Control.HasFocus(77045)|Control.HasFocus(77046)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 5_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.movingpicture.backdrop1.any</texture>
+  <visible>[Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)|Control.HasFocus(77032)|Control.HasFocus(17)|Control.HasFocus(91111)|Control.HasFocus(98129812)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 5_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.movingpicture.backdrop2.any</texture>
+  <visible>[Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)|Control.HasFocus(77032)|Control.HasFocus(17)|Control.HasFocus(91111)|Control.HasFocus(98129812)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 6</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\settings\default.jpg</texture>
+  <visible>Control.HasFocus(77064)|Control.HasFocus(77065)</visible>
+  <animation effect="fade" start="10" end="100" time="850">VisibleChange</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850">VisibleChange</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 7</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations\games\default.jpg</texture>
+  <visible>Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)|Control.HasFocus(77052)</visible>
+  <animation effect="fade" start="10" end="100" time="850">VisibleChange</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850">VisibleChange</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 8_1</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tv.backdrop1.any</texture>
+  <visible>[Control.HasFocus(77043)|Control.HasFocus(77047)|Control.HasFocus(77042)]+control.isvisible(91919297)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 8_2</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>#fanarthandler.tv.backdrop2.any</texture>
+  <visible>[Control.HasFocus(77043)|Control.HasFocus(77047)|Control.HasFocus(77042)]+control.isvisible(91919298)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+<control>
+  <description>BACKGROUND 9</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>Animations//weatherbg//#infoservice.weather.today.img.small.filenamewithoutext//weather.jpg</texture>
+  <visible>Control.HasFocus(77063)|Control.HasFocus(77062)|Control.HasFocus(73071091)</visible>
+  <animation effect="fade" start="10" end="100" time="850">VisibleChange</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850">VisibleChange</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="fade" time="400" reversible="false">VisibleChange</animation>-->
+</control>
+ 
+ 
+<control>
+  <description>BACKGROUND LOADING</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_default.png</texture> 
+  <animation effect="fade" start="100" end="0" time="3000" reversible="false">WindowOpen</animation>
+  <animation effect="fade" start="0" end="0" time="10" reversible="false">WindowClose</animation>
+</control>
+ 
+<control>
+  <description>BACKGROUND LOADING</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>LoadingBackdrop.png</texture> 
+  <animation effect="fade" start="100" end="0" time="3000" reversible="false">WindowOpen</animation>
+  <animation effect="fade" start="0" end="0" time="10" reversible="false">WindowClose</animation>
+</control>
+ 
+<!--BACKGROUND OVERLAY START 
+<control>
+  <description>Background Overlay</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_overlay.png</texture>
+</control>
+BACKGROUND OVERLAY END-->
+ 
+<control>
+  <description>Menu Background</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>0</posX>
+  <posY>595</posY>
+  <width>1280</width>
+  <height>80</height>
+  <texture>menu_bg_no_rss.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Bg Now Playing Top Line</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>0</posX>
+  <posY>476</posY>
+  <width>1280</width>
+  <height>10</height>
+  <texture>top.png</texture>
+  <visible>![window.istopmost(0)|window.istopmost(34)]+![Control.HasFocus(73071091)|Control.isvisible(98761234)]</visible>
+</control>
+ 
+<control>
+  <description>Bg Now Playing Bottom Line</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>0</posX>
+  <posY>633</posY>
+  <width>1280</width>
+  <height>10</height>
+  <texture>top.png</texture>
+  <visible>![window.istopmost(0)|window.istopmost(34)]+![Control.HasFocus(73071091)|Control.isvisible(98761234)]</visible>
+</control>
+ 
+<control>
+  <description>Menu 1</description>
+  <type>image</type>
+  <id>6000</id>
+  <posX>0</posX>
+  <posY>485</posY>
+  <width>214</width>
+  <height>110</height>
+  <texture flipY="true" diffuse="Thumb_Mask.png">menu_pictures.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 1 Label</description>
+  <id>6002</id>
+  <type>label</type>
+  <posX>1</posX>
+  <posY>593</posY>
+  <width>215</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ff000000</textcolor>
+  <label>Photos</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 1 Label</description>
+  <id>6002</id>
+  <type>label</type>
+  <posX>0</posX>
+  <posY>592</posY>
+  <width>214</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ffffff</textcolor>
+  <label>Photos</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2</description>
+  <type>image</type>
+  <id>6003</id>
+  <posX>214</posX>
+  <posY>485</posY>
+  <width>214</width>
+  <height>110</height>
+  <texture flipY="true" diffuse="Thumb_Mask.png">menu_music.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Label</description>
+  <id>6005</id>
+  <type>label</type>
+  <posX>215</posX>
+  <posY>593</posY>
+  <width>215</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ff000000</textcolor>
+  <label>Music &amp; Radio</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Label</description>
+  <id>6005</id>
+  <type>label</type>
+  <posX>214</posX>
+  <posY>592</posY>
+  <width>214</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ffffff</textcolor>
+  <label>Music &amp; Radio</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3</description>
+  <type>image</type>
+  <id>6006</id>
+  <posX>428</posX>
+  <posY>485</posY>
+  <width>214</width>
+  <height>110</height>
+  <texture flipY="true" diffuse="Thumb_Mask.png">menu_movie.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Label</description>
+  <id>6008</id>
+  <type>label</type>
+  <posX>429</posX>
+  <posY>593</posY>
+  <width>215</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ff000000</textcolor>
+  <label>Movies</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Label</description>
+  <id>6008</id>
+  <type>label</type>
+  <posX>428</posX>
+  <posY>592</posY>
+  <width>214</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ffffff</textcolor>
+  <label>Movies</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4</description>
+  <type>image</type>
+  <id>6009</id>
+  <posX>642</posX>
+  <posY>485</posY>
+  <width>214</width>
+  <height>110</height>
+  <texture flipY="true" diffuse="Thumb_Mask.png">menu_tv.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Label</description>
+  <id>60011</id>
+  <type>label</type>
+  <posX>643</posX>
+  <posY>593</posY>
+  <width>215</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ff000000</textcolor>
+  <label>TV</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Label</description>
+  <id>60011</id>
+  <type>label</type>
+  <posX>642</posX>
+  <posY>592</posY>
+  <width>214</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ffffff</textcolor>
+  <label>TV</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5</description>
+  <type>image</type>
+  <id>60012</id>
+  <posX>856</posX>
+  <posY>485</posY>
+  <width>214</width>
+  <height>110</height>
+  <texture flipY="true" diffuse="Thumb_Mask.png">menu_games.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5 Label</description>
+  <id>60014</id>
+  <type>label</type>
+  <posX>857</posX>
+  <posY>593</posY>
+  <width>215</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ff000000</textcolor>
+  <label>Games &amp; Sports</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5 Label</description>
+  <id>60014</id>
+  <type>label</type>
+  <posX>856</posX>
+  <posY>592</posY>
+  <width>214</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ffffff</textcolor>
+  <label>Games &amp; Sports</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6</description>
+  <type>image</type>
+  <id>60015</id>
+  <posX>1070</posX>
+  <posY>485</posY>
+  <width>214</width>
+  <height>110</height>
+  <texture flipY="true" diffuse="Thumb_Mask.png">menu_shutdown.png</texture>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Label</description>
+  <id>60017</id>
+  <type>label</type>
+  <posX>1071</posX>
+  <posY>593</posY>
+  <width>215</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ff000000</textcolor>
+  <label>Plugins</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Label</description>
+  <id>60017</id>
+  <type>label</type>
+  <posX>1070</posX>
+  <posY>592</posY>
+  <width>214</width>
+  <height>50</height>
+  <align>center</align>
+  <font>font16</font>
+  <textcolor>ffffff</textcolor>
+  <label>Plugins</label>
+  <visible>!Control.HasFocus(7888)+!Control.HasFocus(7999)+!Control.HasFocus(7777)+!Control.HasFocus(73071091)+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 1 Submenu Background Top</description>
+  <type>image</type>
+  <id>77010</id>
+  <posX>-4</posX>
+  <posY>438</posY>
+  <width>222</width>
+  <height>157</height>
+  <texture>menu_selected_bg_top.png</texture>
+  <visible>[Control.HasFocus(77012)|Control.HasFocus(77013)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+<description>Menu 1 Submenu Background Bottom</description>
+  <type>image</type>
+  <id>77011</id>
+  <posX>-4</posX>
+  <posY>643</posY>
+  <width>222</width>
+  <height>22</height>
+  <texture>menu_selected_bg_bottom.png</texture>
+  <visible>[Control.HasFocus(77012)|Control.HasFocus(77013)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>			
+ 
+<control>
+  <description>Menu 1 Submenu</description>
+  <type>button</type>
+  <id>77012</id>
+  <posX>-4</posX>
+  <posY>585</posY>
+  <width>214</width>
+  <height>51</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <textalign>center</textalign>
+  <label>Photos</label>
+  <textcolor>00ffffff</textcolor>
+  <colordiffuse>00ffffff</colordiffuse>
+  <disabledcolor>00ffffff</disabledcolor>
+  <textcolorNoFocus>00ffffff</textcolorNoFocus>
+  <font>font10</font>
+  <hyperlink>2</hyperlink>
+  <hover>-</hover>
+  <onleft>77062</onleft>
+  <onright>77022</onright>
+  <onup>77013</onup>
+  <ondown>77013</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+  <description>Menu 1 Submenu Button 0</description>
+  <type>button</type>
+  <id>77013</id>
+  <posX>9</posX>
+  <posY>451</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Photos</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>2</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77062</onleft>
+  <onright>77022</onright>
+  <onup>17</onup>
+  <ondown>73071091</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77012)|Control.HasFocus(77013)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Background Top</description>
+  <type>image</type>
+  <id>77020</id>
+  <posX>210</posX>
+  <posY>438</posY>
+  <width>222</width>
+  <height>157</height>
+  <texture>menu_selected_bg_top.png</texture>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+<description>Menu 2 Submenu Background Bottom</description>
+  <type>image</type>
+  <id>77021</id>
+  <posX>210</posX>
+  <posY>643</posY>
+  <width>222</width>
+  <height>22</height>
+  <texture>menu_selected_bg_bottom.png</texture>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>			
+ 
+<control>
+  <description>Menu 2 Submenu</description>
+  <type>button</type>
+  <id>77022</id>
+  <posX>210</posX>
+  <posY>585</posY>
+  <width>214</width>
+  <height>51</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <textalign>center</textalign>
+  <label>Music</label>
+  <textcolor>00ffffff</textcolor>
+  <colordiffuse>00ffffff</colordiffuse>
+  <disabledcolor>00ffffff</disabledcolor>
+  <textcolorNoFocus>00ffffff</textcolorNoFocus>
+  <font>font10</font>
+  <hyperlink>501</hyperlink>
+  <hover>-</hover>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>77028</onup>
+  <ondown>77028</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Button 0</description>
+  <type>button</type>
+  <id>77023</id>
+  <posX>223</posX>
+  <posY>451</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Music</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>501</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>17</onup>
+  <ondown>77024</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Button 1</description>
+  <type>button</type>
+  <id>77024</id>
+  <posX>223</posX>
+  <posY>473</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Radio</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>30</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>77023</onup>
+  <ondown>77025</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Button 2</description>
+  <type>button</type>
+  <id>77025</id>
+  <posX>223</posX>
+  <posY>495</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>RadioTime</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>25650</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>77024</onup>
+  <ondown>77026</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Button 3</description>
+  <type>button</type>
+  <id>77026</id>
+  <posX>223</posX>
+  <posY>517</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Last FM</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>7890</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>77025</onup>
+  <ondown>77027</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Button 4</description>
+  <type>button</type>
+  <id>77027</id>
+  <posX>223</posX>
+  <posY>539</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Playlist</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>500</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>77026</onup>
+  <ondown>77028</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 2 Submenu Button 5</description>
+  <type>button</type>
+  <id>77028</id>
+  <posX>223</posX>
+  <posY>561</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Now Playing</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>510</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77012</onleft>
+  <onright>77032</onright>
+  <onup>77027</onup>
+  <ondown>73071091</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77022)|Control.HasFocus(77023)|Control.HasFocus(77024)|Control.HasFocus(77025)|Control.HasFocus(77026)|Control.HasFocus(77027)|Control.HasFocus(77028)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Background Top</description>
+  <type>image</type>
+  <id>77030</id>
+  <posX>424</posX>
+  <posY>438</posY>
+  <width>222</width>
+  <height>157</height>
+  <texture>menu_selected_bg_top.png</texture>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+<description>Menu 3 Submenu Background Bottom</description>
+  <type>image</type>
+  <id>77031</id>
+  <posX>424</posX>
+  <posY>643</posY>
+  <width>222</width>
+  <height>22</height>
+  <texture>menu_selected_bg_bottom.png</texture>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>			
+ 
+<control>
+  <description>Menu 3 Submenu</description>
+  <type>button</type>
+  <id>77032</id>
+  <posX>424</posX>
+  <posY>585</posY>
+  <width>214</width>
+  <height>51</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <textalign>center</textalign>
+  <label>Movies</label>
+  <textcolor>00ffffff</textcolor>
+  <colordiffuse>00ffffff</colordiffuse>
+  <disabledcolor>00ffffff</disabledcolor>
+  <textcolorNoFocus>00ffffff</textcolorNoFocus>
+  <font>font10</font>
+  <hyperlink>96742</hyperlink>
+  <hover>-</hover>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>77038</onup>
+  <ondown>77038</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Button 0</description>
+  <type>button</type>
+  <id>77033</id>
+  <posX>437</posX>
+  <posY>451</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Movies</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>96742</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>17</onup>
+  <ondown>77034</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Button 1</description>
+  <type>button</type>
+  <id>77034</id>
+  <posX>437</posX>
+  <posY>473</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>DVD</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>3001</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>77033</onup>
+  <ondown>77035</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Button 2</description>
+  <type>button</type>
+  <id>77035</id>
+  <posX>437</posX>
+  <posY>495</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Now Playing</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>730719</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>77034</onup>
+  <ondown>77036</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Button 3</description>
+  <type>button</type>
+  <id>77036</id>
+  <posX>437</posX>
+  <posY>517</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>OnlineVideos</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>4755</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>77035</onup>
+  <ondown>77037</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Button 4</description>
+  <type>button</type>
+  <id>77037</id>
+  <posX>437</posX>
+  <posY>539</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Movie Trailers</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>5900</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>77036</onup>
+  <ondown>77038</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 3 Submenu Button 5</description>
+  <type>button</type>
+  <id>77038</id>
+  <posX>437</posX>
+  <posY>561</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Showtimes</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>7111992</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77022</onleft>
+  <onright>77042</onright>
+  <onup>77037</onup>
+  <ondown>73071091</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77032)|Control.HasFocus(77033)|Control.HasFocus(77034)|Control.HasFocus(77035)|Control.HasFocus(77036)|Control.HasFocus(77037)|Control.HasFocus(77038)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Submenu Background Top</description>
+  <type>image</type>
+  <id>77040</id>
+  <posX>638</posX>
+  <posY>438</posY>
+  <width>222</width>
+  <height>157</height>
+  <texture>menu_selected_bg_top.png</texture>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+<description>Menu 4 Submenu Background Bottom</description>
+  <type>image</type>
+  <id>77041</id>
+  <posX>638</posX>
+  <posY>643</posY>
+  <width>222</width>
+  <height>22</height>
+  <texture>menu_selected_bg_bottom.png</texture>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>			
+ 
+<control>
+  <description>Menu 4 Submenu</description>
+  <type>button</type>
+  <id>77042</id>
+  <posX>638</posX>
+  <posY>585</posY>
+  <width>214</width>
+  <height>51</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <textalign>center</textalign>
+  <label>TV</label>
+  <textcolor>00ffffff</textcolor>
+  <colordiffuse>00ffffff</colordiffuse>
+  <disabledcolor>00ffffff</disabledcolor>
+  <textcolorNoFocus>00ffffff</textcolorNoFocus>
+  <font>font10</font>
+  <hyperlink>1</hyperlink>
+  <hover>-</hover>
+  <onleft>77032</onleft>
+  <onright>77052</onright>
+  <onup>77047</onup>
+  <ondown>77047</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+  <description>Menu 4 Submenu Button 0</description>
+  <type>button</type>
+  <id>77043</id>
+  <posX>651</posX>
+  <posY>451</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>TV</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>1</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77032</onleft>
+  <onright>77052</onright>
+  <onup>17</onup>
+  <ondown>77044</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Submenu Button 1</description>
+  <type>button</type>
+  <id>77044</id>
+  <posX>651</posX>
+  <posY>473</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>TV Guide</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>600</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77032</onleft>
+  <onright>77052</onright>
+  <onup>77043</onup>
+  <ondown>77045</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Submenu Button 2</description>
+  <type>button</type>
+  <id>77045</id>
+  <posX>651</posX>
+  <posY>495</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>TV Recordings</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>603</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77032</onleft>
+  <onright>77052</onright>
+  <onup>77044</onup>
+  <ondown>77046</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Submenu Button 3</description>
+  <type>button</type>
+  <id>77046</id>
+  <posX>651</posX>
+  <posY>517</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>TV Series</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>9811</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77032</onleft>
+  <onright>77052</onright>
+  <onup>77045</onup>
+  <ondown>77047</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 4 Submenu Button 4</description>
+  <type>button</type>
+  <id>77047</id>
+  <posX>651</posX>
+  <posY>539</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Now Playing</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>730719</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77032</onleft>
+  <onright>77052</onright>
+  <onup>77046</onup>
+  <ondown>73071091</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77042)|Control.HasFocus(77043)|Control.HasFocus(77044)|Control.HasFocus(77045)|Control.HasFocus(77046)|Control.HasFocus(77047)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5 Submenu Background Top</description>
+  <type>image</type>
+  <id>77050</id>
+  <posX>852</posX>
+  <posY>438</posY>
+  <width>222</width>
+  <height>157</height>
+  <texture>menu_selected_bg_top.png</texture>
+  <visible>[Control.HasFocus(77052)|Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+<description>Menu 5 Submenu Background Bottom</description>
+  <type>image</type>
+  <id>77051</id>
+  <posX>852</posX>
+  <posY>643</posY>
+  <width>222</width>
+  <height>22</height>
+  <texture>menu_selected_bg_bottom.png</texture>
+  <visible>[Control.HasFocus(77052)|Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>			
+ 
+<control>
+  <description>Menu 5 Submenu</description>
+  <type>button</type>
+  <id>77052</id>
+  <posX>852</posX>
+  <posY>585</posY>
+  <width>214</width>
+  <height>51</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <textalign>center</textalign>
+  <label>Sudoku</label>
+  <textcolor>00ffffff</textcolor>
+  <colordiffuse>00ffffff</colordiffuse>
+  <disabledcolor>00ffffff</disabledcolor>
+  <textcolorNoFocus>00ffffff</textcolorNoFocus>
+  <font>font10</font>
+  <hyperlink>7777</hyperlink>
+  <hover>-</hover>
+  <onleft>77042</onleft>
+  <onright>77062</onright>
+  <onup>77056</onup>
+  <ondown>77056</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+  <description>Menu 5 Submenu Button 0</description>
+  <type>button</type>
+  <id>77053</id>
+  <posX>865</posX>
+  <posY>451</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Sudoku</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>7777</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77042</onleft>
+  <onright>77062</onright>
+  <onup>17</onup>
+  <ondown>77054</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77052)|Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5 Submenu Button 1</description>
+  <type>button</type>
+  <id>77054</id>
+  <posX>865</posX>
+  <posY>473</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Tetris</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>7776</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77042</onleft>
+  <onright>77062</onright>
+  <onup>77053</onup>
+  <ondown>77055</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77052)|Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5 Submenu Button 2</description>
+  <type>button</type>
+  <id>77055</id>
+  <posX>865</posX>
+  <posY>495</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Sport Results</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>42000</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77042</onleft>
+  <onright>77062</onright>
+  <onup>77054</onup>
+  <ondown>77056</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77052)|Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 5 Submenu Button 3</description>
+  <type>button</type>
+  <id>77056</id>
+  <posX>865</posX>
+  <posY>517</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Tetris </label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>7776</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77042</onleft>
+  <onright>77062</onright>
+  <onup>77055</onup>
+  <ondown>73071091</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77052)|Control.HasFocus(77053)|Control.HasFocus(77054)|Control.HasFocus(77055)|Control.HasFocus(77056)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Submenu Background Top</description>
+  <type>image</type>
+  <id>77060</id>
+  <posX>1066</posX>
+  <posY>438</posY>
+  <width>222</width>
+  <height>157</height>
+  <texture>menu_selected_bg_top.png</texture>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+<description>Menu 6 Submenu Background Bottom</description>
+  <type>image</type>
+  <id>77061</id>
+  <posX>1066</posX>
+  <posY>643</posY>
+  <width>222</width>
+  <height>22</height>
+  <texture>menu_selected_bg_bottom.png</texture>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>			
+ 
+<control>
+  <description>Menu 6 Submenu</description>
+  <type>button</type>
+  <id>77062</id>
+  <posX>1066</posX>
+  <posY>585</posY>
+  <width>214</width>
+  <height>51</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+  <textalign>center</textalign>
+  <label>Weather Forecast</label>
+  <textcolor>00ffffff</textcolor>
+  <colordiffuse>00ffffff</colordiffuse>
+  <disabledcolor>00ffffff</disabledcolor>
+  <textcolorNoFocus>00ffffff</textcolorNoFocus>
+  <font>font10</font>
+  <hyperlink>2600</hyperlink>
+  <hover>-</hover>
+  <onleft>77052</onleft>
+  <onright>77012</onright>
+  <onup>77067</onup>
+  <ondown>77067</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+</control>
+ 
+<control>
+  <description>Menu 6 Submenu Button 0</description>
+  <type>button</type>
+  <id>77063</id>
+  <posX>1079</posX>
+  <posY>451</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Weather Forecast</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>2600</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77052</onleft>
+  <onright>77012</onright>
+  <onup>17</onup>
+  <ondown>77064</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Submenu Button 1</description>
+  <type>button</type>
+  <id>77064</id>
+  <posX>1079</posX>
+  <posY>473</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Settings</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>4</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77052</onleft>
+  <onright>77012</onright>
+  <onup>77063</onup>
+  <ondown>77065</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Submenu Button 2</description>
+  <type>button</type>
+  <id>77065</id>
+  <posX>1079</posX>
+  <posY>495</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Plugins</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <hyperlink>34</hyperlink>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77052</onleft>
+  <onright>77012</onright>
+  <onup>77064</onup>
+  <ondown>77066</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Submenu Button 3</description>
+  <type>button</type>
+  <id>77066</id>
+  <posX>1079</posX>
+  <posY>517</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Shutdown</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <action>99</action>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77052</onleft>
+  <onright>77012</onright>
+  <onup>77065</onup>
+  <ondown>77067</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<control>
+  <description>Menu 6 Submenu Button 4</description>
+  <type>button</type>
+  <id>77067</id>
+  <posX>1079</posX>
+  <posY>539</posY>
+  <width>194</width>
+  <height>23</height>
+  <label>Exit</label>
+  <textcolor>FFFFFFFF</textcolor>
+  <font>font12</font>
+  <disabledcolor>FF7d7d7d</disabledcolor>				
+  <textalign>center</textalign>
+  <action>97</action>
+  <hover>-</hover>
+  <textYOff>0</textYOff>
+  <textXOff>0</textXOff>
+  <onleft>77052</onleft>
+  <onright>77012</onright>
+  <onup>77066</onup>
+  <ondown>73071091</ondown>
+  <animation effect="fade" start="0" end ="100" time="250" acceleration="-0.4" reversible="false">visiblechange</animation>
+  <visible>[Control.HasFocus(77062)|Control.HasFocus(77063)|Control.HasFocus(77064)|Control.HasFocus(77065)|Control.HasFocus(77066)|Control.HasFocus(77067)]+!Control.isvisible(98761234)</visible>
+</control>
+ 
+<import>common.basichome.overlay.music.xml</import>
+ 
+<import>common.basichome.overlay.video.xml</import>
+ 
+<import>common.time.basichome.xml</import>
+ 
+<import>common.overlay.fanart.xml</import>
+ 
+<import>common.basichome.weather.xml</import>
+ 
+ 
+<import>xfactor.version.xml</import>    
+ 
+</controls>
+<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+<animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2</id>
+  <defaultcontrol>7307101</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:1</define>
+  <disabletopbar>yes</disabletopbar>    
+  <controls>
+	
+    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+    </control>	
+		    <control>
+	  <description>Music Thumb</description>
+      <id>500</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+	  <keepaspectratio>yes</keepaspectratio>	  
+	  <zoom>yes</zoom>
+	  <zoomfromtop>yes</zoomfromtop>	  
+	  <centered>yes</centered>
+      <visible>facadeview.filmstrip</visible>
+      <texture>#selectedthumb</texture>
+    </control>	
+	
+    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>picture_overlay2.png</texture>
+	  <visible>facadeview.filmstrip</visible>
+    </control>		
+		
+	 <control>
+	  <description>Music Thumb Default</description>
+      <id>78</id>
+      <type>image</type>
+      <posX>101</posX>
+      <posY>151</posY>
+      <width>288</width>
+      <height>288</height>
+      <visible>facadeview.list+!Control.hasthumb(500)</visible>
+      <texture>nothumb.png</texture>    
+    </control>	
+
+    <control>
+	  <description>Music Thumb</description>
+      <id>500</id>
+      <type>image</type>
+      <posX>101</posX>
+      <posY>151</posY>
+      <width>288</width>
+      <height>288</height>
+	  <keepaspectratio>no</keepaspectratio>
+      <visible>facadeview.list</visible>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>      
+    </control>	
+
+	    <control>
+	  <description>Music Thumb Frame</description>
+      <id>78</id>
+      <type>image</type>
+      <posX>100</posX>
+      <posY>150</posY>
+      <width>290</width>
+      <height>290</height>
+      <visible>facadeview.list</visible>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">cdframe_rounded.png</texture> 
+    </control>		
+	
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>480</posX>
+      <posY>132</posY>
+      <width>760</width>
+      <font>font18</font>
+      <visible>facadeview.list</visible>
+      <align>left</align>
+      <label>#selecteditem</label>      
+	  </control>	
+	  	  
+<control>
+  <description>Media Count Label</description> 
+  <type>label</type> 
+  <id>0</id> 
+  <posX>900</posX> 
+  <posY>1</posY> 
+  <font>font12</font> 
+  <width>780</width>
+  <align>right</align> 
+  <textcolor>ffffffff</textcolor> 
+  <label>#selecteditem</label>    
+  <visible>facadeview.largeicons|facadeview.smallicons</visible> 
+  </control>
+	  
+    
+    <!-- FILMSTRIP VIEW -->
+    
+	
+
+	
+	    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movieviewbg.png</texture>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+<!--    <control>
+	  <description>Music Thumb</description>
+      <id>500</id>
+      <type>image</type>
+      <posX>441</posX>
+      <posY>45</posY>
+      <width>398</width>
+      <height>398</height>
+	  <keepaspectratio>no</keepaspectratio>
+      <visible>facadeview.filmstrip</visible>
+      <texture>#selectedthumb</texture>
+    </control>	
+
+	    <control>
+	  <description>Music Thumb Frame</description>
+      <id>78</id>
+      <type>image</type>
+      <posX>440</posX>
+      <posY>44</posY>
+      <width>400</width>
+      <height>400</height>
+      <visible>facadeview.filmstrip</visible>
+      <texture>cdframe_rounded.png</texture>      
+    </control>		-->
+	
+	    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>671</posY>
+      <width>1280</width>
+      <height>42</height>
+      <texture>imagestreamtitle.png</texture>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+
+    
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>693</posY>
+      <width>1280</width>
+      <align>center</align>
+      <font>xfactorTC12</font>
+      <label>#selecteditem</label>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    
+   <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>50</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	
+      <control>
+        <id>7307101</id>
+        <label>924</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>940</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307101</onleft>
+		  <onright>7307101</onright>
+          <onup>50</onup>
+		  <ondown>2</ondown>		
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>	
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>940</posX>
+      <posY>37</posY>
+      <width>310</width>
+      <height>215</height>
+      <texture>drop_down_menu_bg.png</texture>	
+	  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1095,37" time="550" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)</visible>
+    </control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+		<visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)</visible>
+        <posX>950</posX>
+        <posY>40</posY>
+		<layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>
+        <control>
+          <description>View-As</description>
+          <type>button</type>
+          <id>2</id>
+          <label>100</label>
+		  <font>font12</font>
+		  		  <width>288</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>8</onup>		  
+		  <ondown>3</ondown>
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Sort</description>
+          <type>sortbutton</type>
+          <id>3</id>
+          <label>103</label>
+		  <offsetSortButtonX>175</offsetSortButtonX>
+		  <font>font12</font>
+		  <width>165</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>2</onup>
+		  <ondown>4</ondown>
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Switch View</description>
+          <type>button</type>
+          <id>4</id>
+          <label>457</label>
+		  <font>font12</font>
+		  <width>140</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>3</onup>
+		  <ondown>6</ondown>
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>SlideShow button</description>
+          <type>button</type>
+          <id>6</id>
+          <label>108</label>
+		  <font>font12</font>
+		  <width>130</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>4</onup>
+		  <ondown>7</ondown>
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Recursive Slideshow</description>
+          <type>button</type>
+          <id>7</id>
+          <label>361</label>
+		  <font>font12</font>
+		  <textYOff>0</textYOff>
+		  <width>155</width>
+          <onup>6</onup>
+		  <ondown>8</ondown>		  
+          <onleft>50</onleft>
+		  <onright>50</onright>
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Slideshow Settings</description>
+          <type>button</type>
+          <id>8</id>
+          <label>Slideshow Settings</label>
+          <hyperlink>12</hyperlink>
+		  <font>font12</font>
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>7</onup>
+		  <ondown>50</ondown>
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+      </control>
+    </control>
+    
+    <import>common.facade.pictures.xml</import>    
+    <!--<import>common.overlays.xml</import>-->
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+	    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>	
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

@@ -1,0 +1,349 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!--*********************ListView**************************-->    					
+
+    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>moving_picture_bg_list.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible> 	 
+    </control>	
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>35</posX>
+      <posY>93</posY>
+      <width>340</width>
+      <height>525</height>         
+      <texture>defaultposter.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible> 	 
+    </control>
+		
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>35</posX>
+      <posY>93</posY>
+      <width>340</width>
+      <height>525</height>      
+      <texture>#MovingPictures.Coverart</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible> 	 
+    </control>		
+		
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>8</posX>
+      <posY>64</posY>
+      <width>392</width>
+      <height>581</height>      
+      <texture>poster_frame_shadow_big.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible> 	 
+    </control>		
+		
+    <control>
+      <description>Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>46</posY>
+	  <width>420</width>
+	  <textcolor>ffFFFFFF</textcolor>      
+      <font>fontLowerCase18</font>
+      <label>#MovingPictures.SelectedMovie.title</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	 	
+    <control>
+      <description>Year</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>84</posY>
+	  <width>480</width>
+	  <textcolor>ff99CCCC</textcolor>  
+      <font>font12</font>
+      <label>#MovingPictures.SelectedMovie.year</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Genre</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>479</posX>
+      <posY>84</posY>
+	  <width>350</width>
+	  <textcolor>ff99CCCC</textcolor>      
+      <font>font12</font>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+	<control>
+      <description>Runtime Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>110</posY>
+      <textcolor>ff909090</textcolor>
+      <font>font11</font>
+      <label>#MovingPictures.Translation.Runtime.Label</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>
+    <control>
+      <description>Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>560</posX>
+      <posY>110</posY>
+      <width>245</width>
+      <font>font11</font>
+	  <textcolor>ffFFFFFF</textcolor>
+      <label>#MovingPictures.SelectedMovie.runtime.localized.short</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>
+    <control>
+      <description>CERTIFICATION</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>670</posY>
+      <width>180</width>
+      <height>40</height>
+      <keepaspectratio>true</keepaspectratio>
+      <texture>Logos\#MovingPictures.SelectedMovie.certification.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+	<control>
+      <description>Rating Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>618</posX>
+      <posY>675</posY>
+      <textcolor>ff909090</textcolor>
+      <font>font14</font>
+      <label>Rating</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>
+   <control>
+      <description>Rating</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>720</posX>
+      <posY>666</posY>
+      <width>300</width>
+      <font>font22</font>
+	  <textcolor>ff99CCCC</textcolor>  
+      <label>#MovingPictures.SelectedMovie.score.invariant</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+	
+    <control>
+      <description>Watched Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>134</posY>
+	  <textcolor>ff909090</textcolor>      
+      <font>font11</font>
+      <label>WATCHED</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Directors Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>158</posY>
+	  <textcolor>ff909090</textcolor>      
+      <font>font11</font>
+      <label>#MovingPictures.Translation.Directors.Label</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Directors Value</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>560</posX>
+      <posY>156</posY>
+      <width>245</width>
+	  <height>70</height>
+      <font>font11</font>
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <textcolor>ffFFFFFF</textcolor>
+      <label>#MovingPictures.SelectedMovie.directors</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+	    <control>
+      <description>Writers Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>205</posY>
+	  <textcolor>ff909090</textcolor>      
+      <font>font11</font>
+      <label>#MovingPictures.Translation.Writers.Label</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Writers Value</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>560</posX>
+      <posY>203</posY>
+      <width>245</width>
+	  <height>70</height>
+      <font>font11</font>
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+	  <textcolor>ffFFFFFF</textcolor>
+      <label>#MovingPictures.SelectedMovie.writers</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+   <control>
+      <description>Actors Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>251</posY>
+	  <textcolor>ff909090</textcolor>      
+      <font>font11</font>
+      <label>#MovingPictures.Translation.Actors.Label</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Actors Value</description>
+      <type>textboxscrollup</type>
+      <id>0</id>	  
+      <posX>560</posX>
+      <posY>251</posY>
+      <width>245</width>
+	  <height>75</height>
+      <font>font11</font>
+	  <textcolor>ffFFFFFF</textcolor>
+	  <textalign>left</textalign>
+	  <scrollStartDelaySec>7200</scrollStartDelaySec>
+      <label>#MovingPictures.SelectedMovie.actors</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>423</posX>
+      <posY>332</posY>
+      <width>440</width>	  
+      <height>322</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-------------------------------</seperator>
+      <font>fontLowerCase13</font>
+      <textalign>left</textalign>
+      <label>#MovingPictures.SelectedMovie.summary</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <animation effect="zoom" end="1,1" center="250,250" time="10">WindowClose</animation>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>
+	
+	<!-- MediaInfo Logos (Details View)-->
+	<control>
+	  <description>Video Resolutions</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>30</posX>
+	  <posY>650</posY>
+	  <width>60</width>
+	  <height>34</height>
+	  <texture flipY="true" diffuse="Thumb_Mask.png">Logos\VideoCodecs\#MovingPictures.LocalMedia.videocodec.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible>
+	</control>	
+	<control>
+	  <description>Video Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>90</posX>
+	  <posY>650</posY>
+	  <width>60</width>
+	  <height>34</height>
+	  <texture flipY="true" diffuse="Thumb_Mask.png">Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoresolution.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible>
+	</control>
+	<control>
+	  <description>Video Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>150</posX>
+	  <posY>650</posY>
+	  <width>60</width>
+	  <height>34</height>
+	  <texture flipY="true" diffuse="Thumb_Mask.png">Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible>
+	</control>	
+	<control>
+	  <description>Audio Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>210</posX>
+	  <posY>650</posY>
+	  <width>60</width>
+	  <height>34</height>
+	  <texture flipY="true" diffuse="Thumb_Mask.png">Logos\AudioCodecs\#MovingPictures.LocalMedia.audiocodec.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible>
+	</control>
+	<control>
+	  <description>Audio Channels</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>270</posX>
+	  <posY>650</posY>
+	  <width>60</width>
+	  <height>34</height>
+	  <texture flipY="true" diffuse="Thumb_Mask.png">Logos\AudioChannels\#MovingPictures.LocalMedia.audiochannels.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible>
+	</control>	
+	<control>
+	  <description>Subtitles</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>330</posX>
+	  <posY>650</posY>
+	  <width>60</width>
+	  <height>34</height>
+	  <texture flipY="true" diffuse="Thumb_Mask.png">Logos\Misc\#MovingPictures.LocalMedia.Subtitles.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.list+Control.IsVisible(50)</visible>
+	</control>	
+	
+  </controls>
+
+</window>

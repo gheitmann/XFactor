@@ -1,0 +1,2198 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>730711</id>
+  <defaultcontrol>9879871</defaultcontrol>
+  	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	  <define>#header.label:X-Factor Skin Settings</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol.onright:9999</define>
+  <controls>
+
+      <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+	  <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>menu_configuration_bg.png</texture>		
+		<animation effect="fade" time="200" delay="200">windowopen</animation>
+	</control>   
+  
+<import>common.settings.xml</import>
+
+	<control>
+        <description>Menu Layout Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>0</posX>
+        <posY>0</posY>
+        <width>1280</width>
+        <height>720</height>	 
+        <texture>menu_configuration_bg_tab.png</texture>
+	  </control>			
+	
+	<control>
+      <type>group</type>
+      <description>action menu</description>
+      <onexit>#defaultcontrol.onright</onexit>	    
+	  <dimColor>ffffffff</dimColor>	  
+	  <control>
+		<description>Menu Layout Tab</description>
+		<type>button</type>
+		<id>9879871</id>
+  	    <posX>310</posX>
+	    <posY>96</posY>
+	    <width>128</width>
+	    <height>24</height>	  
+	    <label>Menu Layout</label>
+	    <textureNoFocus>-</textureNoFocus>
+	    <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>7307112</ondown>
+	    <onleft>#defaultcontrol.onright</onleft>
+	    <onright>9879872</onright>
+      </control>	
+	  <control>
+        <description>Moving Picture Tab</description>
+        <type>button</type>
+        <id>9879872</id>
+        <posX>440</posX>
+        <posY>96</posY>
+        <width>158</width>
+        <height>24</height>	  
+	    <label>Moving Picture</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>7307118</ondown>
+	    <onleft>9879871</onleft>
+	    <onright>9879873</onright>
+      </control>
+	  <control>
+        <description>TVSeries Tab</description>
+        <type>button</type>
+        <id>9879873</id>
+        <posX>600</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	  
+	    <label>TVSeries</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>73071110</ondown>
+	    <onleft>9879872</onleft>
+	    <onright>9879874</onright>
+      </control>
+	<control>
+        <description>TV Tab</description>
+        <type>button</type>
+        <id>9879874</id>
+        <posX>730</posX>
+        <posY>96</posY>
+        <width>80</width>
+        <height>24</height>	  
+	    <label>TV</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>73071112</ondown>
+	    <onleft>9879873</onleft>
+	    <onright>9879875</onright>
+      </control>
+	  <control>
+        <description>Music Tab</description>
+        <type>button</type>
+        <id>9879875</id>
+        <posX>812</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	  
+	    <label>Music</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>73071136</ondown>
+	    <onleft>9879874</onleft>
+	    <onright>9879877</onright>
+      </control>
+	  <control>
+        <description>Ken Burns Tab</description>
+        <type>button</type>
+        <id>9879877</id>
+        <posX>942</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	  
+	    <label>'Ken Burns'</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>73071137</ondown>
+	    <onleft>9879875</onleft>
+	    <onright>9879876</onright>
+      </control>	  
+	  <control>
+        <description>Other Tab</description>
+        <type>button</type>
+        <id>9879876</id>
+        <posX>1072</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	  
+	    <label>Other</label>
+        <textureNoFocus>-</textureNoFocus>
+        <textureFocus>-</textureFocus>	  
+	    <textcolor>ffffffff</textcolor>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <disabledcolor>ff909090</disabledcolor>
+	    <textcolorNoFocus>ff909090</textcolorNoFocus>	  
+	    <textXOff>0</textXOff>
+	    <textYOff>2</textYOff>
+	    <textalign>center</textalign>
+	    <onup>#defaultcontrol.onright</onup>
+	    <ondown>73071130</ondown>
+	    <onleft>9879877</onleft>
+	    <onright>9879871</onright>
+      </control>
+	  
+	  <control>
+        <description>Menu Layout Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>310</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>
+	  </control>		
+	  <control>
+        <description>Menu Layout Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>310</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)]</visible>
+	  </control>	
+	  
+	  <control>
+        <description>Moving Picture Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>440</posX>
+        <posY>96</posY>
+        <width>158</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879872)|Control.HasFocus(7307118)|Control.HasFocus(7307119)</visible>
+	  </control>		
+	  <control>
+        <description>Moving Picture Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>440</posX>
+        <posY>96</posY>
+        <width>158</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879872)|Control.HasFocus(7307118)|Control.HasFocus(7307119)]</visible>
+	  </control>
+	  
+	  <control>
+        <description>TVSeries Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>600</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879873)|Control.HasFocus(73071110)|Control.HasFocus(73071111)</visible>
+	  </control>		
+	  <control>
+        <description>TVSeries Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>600</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879873)|Control.HasFocus(73071110)|Control.HasFocus(73071111)]</visible>
+	  </control>
+	  
+	  <control>
+        <description>TV Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>730</posX>
+        <posY>96</posY>
+        <width>80</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>
+	  </control>		
+	  <control>
+        <description>TV Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>730</posX>
+        <posY>96</posY>
+        <width>80</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)]</visible>
+	  </control>
+	  
+	  <control>
+        <description>Music Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>812</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)</visible>
+	  </control>		
+	  <control>
+        <description>Music Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>812</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)]</visible>
+	  </control>
+	  
+	  <control>
+        <description>Ken Burns Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>942</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>
+	  </control>		
+	  
+	  <control>
+        <description>Ken Burns Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>942</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)]</visible>
+	  </control>
+	  
+	  <control>
+        <description>Other Tab Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1072</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>ffffffff</colordiffuse>
+	    <visible>Control.HasFocus(9879876)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)</visible>
+	  </control>		
+	  <control>
+        <description>Other Tab No Focus</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1072</posX>
+        <posY>96</posY>
+        <width>128</width>
+        <height>24</height>	 
+        <texture>tab1.png</texture>
+	    <colordiffuse>99ffffff</colordiffuse>
+	    <visible>![Control.HasFocus(9879876)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)]</visible>
+	  </control>
+	</control>
+	
+	
+	
+<!-- ********************  MENU LAYOUT  ********************* -->	  	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_horizontal_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)</visible>
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_horizontal_norss_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(7307113)</visible>
+    </control>	
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_vertical_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(7307114)</visible>
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_vertical_norss_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(7307115)</visible>
+    </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_aeon_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(7307116)</visible>
+    </control>	
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_aeon_norss_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(7307117)</visible>
+    </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>		
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_xfactor_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071122)</visible>
+    </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_xfactor_norss_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071123)</visible>
+    </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_images_pic.png</texture>
+		<animation effect="fade" time="200" delay="200">windowopen</animation>			
+		<visible>Control.HasFocus(73071132)</visible>
+    </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_images_norss_pic.png</texture>
+		<animation effect="fade" time="200" delay="200">windowopen</animation>			
+		<visible>Control.HasFocus(73071133)</visible>
+    </control>		
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_streamedmp_rss_pic.png</texture>
+		<animation effect="fade" time="200" delay="200">windowopen</animation>			
+		<visible>Control.HasFocus(73071134)</visible>
+    </control>	
+	  
+	  <control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>menu_streamedmp_norss_pic.png</texture>
+		<animation effect="fade" time="200" delay="200">windowopen</animation>			
+		<visible>Control.HasFocus(73071135)</visible>
+    </control>	
+	
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>153</posY>
+      <width>340</width>
+      <height>205</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <animation effect="fade" time="200" delay="200">windowopen</animation>	
+	  <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>						
+    </control>	
+	
+	  <control>
+        <description>Header label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>680</posX>
+        <posY>180</posY>
+        <label>Menu Layout</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+		<animation effect="fade" time="200" delay="200">windowopen</animation>	
+	    <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>					 	  
+      </control>		
+	
+      <control>
+        <description>Set Horizontal Menu with RSS</description>
+        <type>togglebutton</type>
+        <id>7307112</id>
+        <posX>680</posX>
+        <posY>220</posY>
+        <label>Horizontal - RSS Bar</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>9879871</onup>
+		<ondown>7307113</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>			
+      </control>
+	  
+      <control>
+        <description>Set Horizontal Menu without RSS</description>
+        <type>togglebutton</type>
+        <id>7307113</id>
+        <posX>680</posX>
+        <posY>255</posY>
+        <label>Horizontal - No RSS Bar</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>7307112</onup>
+		<ondown>7307114</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>			
+      </control>
+
+      <control>
+        <description>Set Vertical Menu with RSS</description>
+        <type>togglebutton</type>
+        <id>7307114</id>
+        <posX>680</posX>
+        <posY>290</posY>
+        <label>Vertical - RSS Bar</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>7307113</onup>
+		<ondown>7307115</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>					
+      </control>
+
+      <control>
+        <description>Set Vertical Menu without RSS</description>
+        <type>togglebutton</type>
+        <id>7307115</id>
+        <posX>680</posX>
+        <posY>325</posY>
+        <label>Vertical - No RSS Bar</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>7307114</onup>
+		<ondown>7307116</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>			
+      </control>	  
+	  
+      <control>
+        <description>Set Aeon Menu with RSS</description>
+        <type>togglebutton</type>
+        <id>7307116</id>
+        <posX>680</posX>
+        <posY>360</posY>
+        <label>Aeon - RSS Bar</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>7307115</onup>
+		<ondown>7307117</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>					
+      </control>	  
+
+      <control>
+        <description>Set Aeono Menu without RSS</description>
+        <type>togglebutton</type>
+        <id>7307117</id>
+        <posX>680</posX>
+        <posY>395</posY>
+        <label>Aeon - No RSS Bar</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>7307116</onup>
+		<ondown>73071122</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>		
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>					
+      </control>	
+
+      <control>
+        <description>XFactor Menu With RSS</description>
+        <type>togglebutton</type>
+        <id>73071122</id>
+        <posX>680</posX>
+        <posY>430</posY>
+        <label>XFactor - RSS (ONLY MP1.1)</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>7307117</onup>
+		<ondown>73071123</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<textcolor>ff990000</textcolor>
+		<disabledcolor>ff990000</disabledcolor>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>		
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>		
+      </control>	
+
+	  <control>
+        <description>XFactor Menu Without RSS</description>
+        <type>togglebutton</type>
+        <id>73071123</id>
+        <posX>680</posX>
+        <posY>465</posY>
+        <label>XFactor - No RSS (ONLY MP1.1)</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>73071122</onup>
+		<ondown>73071132</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+				<textcolor>ff990000</textcolor>
+		<disabledcolor>ff990000</disabledcolor>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>		
+      </control>
+
+	  <control>
+        <description>Images Menu Without RSS</description>
+        <type>togglebutton</type>
+        <id>73071132</id>
+        <posX>680</posX>
+        <posY>500</posY>
+        <label>Images - RSS</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>73071123</onup>
+		<ondown>73071133</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>				
+      </control>
+	  
+	  <control>
+        <description>Images Menu Without RSS</description>
+        <type>togglebutton</type>
+        <id>73071133</id>
+        <posX>680</posX>
+        <posY>535</posY>
+        <label>Images - No RSS</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>73071132</onup>
+		<ondown>73071134</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>			
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>		
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>			
+      </control>
+	  
+	  <control>
+        <description>StreamedMP Menu With RSS</description>
+        <type>togglebutton</type>
+        <id>73071134</id>
+        <posX>680</posX>
+        <posY>570</posY>
+        <label>StreamedMP - RSS</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>73071133</onup>
+		<ondown>73071135</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>			
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>		
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>		
+      </control>
+
+	  <control>
+        <description>StreamedMP Menu Without RSS</description>
+        <type>togglebutton</type>
+        <id>73071135</id>
+        <posX>680</posX>
+        <posY>605</posY>
+        <label>StreamedMP - No RSS</label>
+        <onright>9879872</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onup>73071134</onup>
+		<ondown>7307112</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>			
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879871)|Control.HasFocus(7307112)|Control.HasFocus(7307113)|Control.HasFocus(7307114)|Control.HasFocus(7307115)|Control.HasFocus(7307116)|Control.HasFocus(7307117)|Control.HasFocus(73071122)|Control.HasFocus(73071123)|Control.HasFocus(73071132)|Control.HasFocus(73071133)|Control.HasFocus(73071134)|Control.HasFocus(73071135)</visible>		
+      </control>
+	  
+<!-- ********************  MOVING PICTURES   ********************* -->	  
+	  <control>
+        <description>Moving Pictures label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>330</posX>
+        <posY>360</posY>
+        <label>Moving Pictures</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+	    <visible>Control.HasFocus(9879872)|Control.HasFocus(7307118)|Control.HasFocus(7307119)</visible>	  
+      </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>movingpicture_list1_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879872)|Control.HasFocus(7307118)</visible>	  
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>330</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>movingpicture_list2_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(7307119)</visible>	  
+    </control>	  
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>153</posY>
+      <width>340</width>
+      <height>205</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <animation effect="fade" time="200" delay="200">windowopen</animation>	
+	  <visible>Control.HasFocus(9879872)|Control.HasFocus(7307118)|Control.HasFocus(7307119)</visible>	  		
+    </control>	
+	
+      <control>
+        <description>List View - Poster</description>
+        <type>togglebutton</type>
+        <id>7307118</id>
+        <posX>320</posX>
+        <posY>395</posY>
+        <label>List View - Poster</label>
+        <onright>9879873</onright>
+		<onleft>9879871</onleft>
+        <onup>9879872</onup>
+		<ondown>7307119</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879872)|Control.HasFocus(7307118)|Control.HasFocus(7307119)</visible>	  		
+      </control>
+	  
+      <control>
+        <description>List View - FanartS</description>
+        <type>togglebutton</type>
+        <id>7307119</id>
+        <posX>320</posX>
+        <posY>430</posY>
+        <label>List View - Fanart</label>
+        <onright>9879873</onright>
+		<onleft>9879871</onleft>
+        <onup>7307118</onup>
+		<ondown>7307118</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879872)|Control.HasFocus(7307118)|Control.HasFocus(7307119)</visible>	  
+      </control>	
+
+<!-- ********************  MUSIC PLAYLIST   ********************* -->	  
+	  <control>
+        <description>Music Playlist label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>360</posY>
+        <label>Music Playlist</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  
+      </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>320</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>music_playlist1_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071136)</visible>	  	  
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>320</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>music_playlist2_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071126)</visible>	  	  
+    </control>	  
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>320</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>music_playlist3_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071129)</visible>	  	  
+    </control>	
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>153</posY>
+      <width>340</width>
+      <height>205</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <animation effect="fade" time="200" delay="200">windowopen</animation>	
+	  <visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  	  
+    </control>		
+	
+      <control>
+        <description>Music Playlist - Player</description>
+        <type>togglebutton</type>
+        <id>73071125</id>
+        <posX>320</posX>
+        <posY>395</posY>
+        <label>Playlist - Player</label>
+        <onright>73071127</onright>
+		<onleft>9879874</onleft>
+        <onup>9879875</onup>
+		<ondown>73071126</ondown>
+		<font>font12</font>		
+		<height>30</height>
+		<width>365</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  	  
+      </control>
+	  
+      <control>
+        <description>Music Playlist - Fanart</description>
+        <type>togglebutton</type>
+        <id>73071126</id>
+        <posX>320</posX>
+        <posY>430</posY>
+        <label>Playlist - Fanart1</label>
+        <onright>73071127</onright>
+		<onleft>9879874</onleft>
+        <onup>73071125</onup>
+		<ondown>73071129</ondown>
+		<font>font12</font>
+		<height>30</height>
+		<width>365</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  	  	  	   	  		
+      </control>		  
+	  
+      <control>
+        <description>Music Playlist - Fanart</description>
+        <type>togglebutton</type>
+        <id>73071129</id>
+        <posX>320</posX>
+        <posY>465</posY>
+        <label>Playlist - Fanart2</label>
+        <onright>73071127</onright>
+		<onleft>9879874</onleft>
+        <onup>73071126</onup>
+		<ondown>73071125</ondown>
+		<font>font12</font>
+		<height>30</height>
+		<width>365</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  	  
+      </control>		  	  
+	  
+<!-- ********************  TVSERIES   ********************* -->	  
+	  <control>
+        <description>TVSeries label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>360</posY>
+        <label>TVSeries</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879873)|Control.HasFocus(73071110)|Control.HasFocus(73071111)</visible>	  	  	  
+      </control>	
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>320</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>tvseries_list1_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879873)|Control.HasFocus(73071110)</visible>	  	  	  
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>320</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>tvseries_list2_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071111)</visible>	  	  	  
+    </control>	  
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>310</posX>
+      <posY>143</posY>
+      <width>340</width>
+      <height>205</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <animation effect="fade" time="200" delay="200">windowopen</animation>	
+	  <visible>Control.HasFocus(9879873)|Control.HasFocus(73071110)|Control.HasFocus(73071111)</visible>	  	  	  		
+    </control>		
+	
+      <control>
+        <description>List View - Poster</description>
+        <type>togglebutton</type>
+        <id>73071110</id>
+        <posX>320</posX>
+        <posY>395</posY>
+        <label>List View - Poster</label>
+		<onright>9879874</onright>
+		<onleft>9879872</onleft>
+        <onup>9879873</onup>
+		<ondown>73071111</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879873)|Control.HasFocus(73071110)|Control.HasFocus(73071111)</visible>	  	  	  		
+      </control>
+	  
+      <control>
+        <description>List View - Fanart</description>
+        <type>togglebutton</type>
+        <id>73071111</id>
+        <posX>320</posX>
+        <posY>430</posY>
+        <label>List View - Fanart</label>
+        <onright>9879874</onright>
+		<onleft>9879872</onleft>
+        <onup>73071110</onup>
+		<ondown>73071110</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879873)|Control.HasFocus(73071110)|Control.HasFocus(73071111)</visible>	  	  	  
+      </control>		  
+	  
+<!-- ********************  MUSIC NOW PLAYING   ********************* -->
+	  
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>music_now_playing1_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071127)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071129)</visible>	  	  	  
+    </control>
+	
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>music_now_playing2_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071128)</visible>	  	  	  
+    </control>	  
+	
+		<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>720</posX>
+		<posY>170</posY>
+		<width>300</width>
+		<height>169</height>
+		<texture>music_now_playing3_pic.png</texture>
+			  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(73071136)</visible>	  	  	  
+    </control>	
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>700</posX>
+      <posY>153</posY>
+      <width>340</width>
+      <height>205</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <animation effect="fade" time="200" delay="200">windowopen</animation>	
+	  <visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  
+    </control>	
+
+	  <control>
+        <description>Music Now Playing label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>710</posX>
+        <posY>360</posY>
+        <label>Music Now Playing</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	  <visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  
+      </control>	
+	
+      <control>
+        <description>Music Now Playing - Black</description>
+        <type>togglebutton</type>
+        <id>73071127</id>
+        <posX>710</posX>
+        <posY>395</posY>
+        <label>Music Now Playing - Black</label>
+        <onright>9879877</onright>
+		<onleft>73071125</onleft>
+        <onup>9879875</onup>
+		<ondown>73071128</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>485</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  
+      </control>
+	  
+      <control>
+        <description>Music Now Playing - Transparent</description>
+        <type>togglebutton</type>
+        <id>73071128</id>
+        <posX>710</posX>
+        <posY>430</posY>
+        <label>Music Now Playing - Transparent 1</label>
+        <onright>9879877</onright>
+		<onleft>73071125</onleft>
+        <onup>73071127</onup>
+		<ondown>73071136</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>485</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  
+      </control>	 
+
+      <control>
+        <description>Music Now Playing - Transparent</description>
+        <type>togglebutton</type>
+        <id>73071136</id>
+        <posX>710</posX>
+        <posY>465</posY>
+        <label>Music Now Playing - Transparent 2</label>
+        <onright>9879877</onright>
+		<onleft>73071125</onleft>
+        <onup>73071128</onup>
+		<ondown>73071136</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>485</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879875)|Control.HasFocus(73071125)|Control.HasFocus(73071126)|Control.HasFocus(73071127)|Control.HasFocus(73071128)|Control.HasFocus(73071129)|Control.HasFocus(73071136)</visible>	  	  
+      </control>		  
+
+	  <!-- ********************  TV GUIDE   ********************* -->	  
+	  <control>
+        <description>TV Guide label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>180</posY>
+        <label>TV Guide</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	  		
+      </control>	
+	
+      <control>
+        <description>TV Guide 6</description>
+        <type>togglebutton</type>
+        <id>73071112</id>
+        <posX>320</posX>
+        <posY>215</posY>
+        <label>TV Guide - 6 Rows</label>
+        <onright>9879875</onright>
+		<onleft>9879874</onleft>
+        <onup>9879874</onup>
+		<ondown>73071113</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	  		
+      </control>
+	  
+      <control>
+        <description>TV Guide 8</description>
+        <type>togglebutton</type>
+        <id>73071113</id>
+        <posX>320</posX>
+        <posY>250</posY>
+        <label>TV Guide - 8 Rows</label>
+        <onright>9879875</onright>
+		<onleft>9879874</onleft>
+        <onup>73071112</onup>
+		<ondown>73071114</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	  		
+      </control>	
+
+      <control>
+        <description>TV Guide 10</description>
+        <type>togglebutton</type>
+        <id>73071114</id>
+        <posX>320</posX>
+        <posY>285</posY>
+        <label>TV Guide - 10 Rows</label>
+        <onright>9879875</onright>
+		<onleft>9879874</onleft>
+        <onup>73071113</onup>
+		<ondown>73071115</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	  		
+      </control>	
+	  
+<!-- ********************  TV MINIGUIDE  ********************* -->	  
+	  <control>
+        <description>TV Miniguide label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>330</posY>
+        <label>TV Miniguide</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+	  <visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	   	  	  
+      </control>	
+
+      <control>
+        <description>TV Miniguide - 4 Rows</description>
+        <type>togglebutton</type>
+        <id>73071115</id>
+        <posX>320</posX>
+        <posY>365</posY>
+        <label>TV Miniguide - 4 Rows</label>
+        <onright>9879875</onright>
+		<onleft>9879874</onleft>
+        <onup>73071114</onup>
+		<ondown>73071116</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	  
+      </control>
+	  
+      <control>
+        <description>TV Miniguide - 7 Rows</description>
+        <type>togglebutton</type>
+        <id>73071116</id>
+        <posX>320</posX>
+        <posY>400</posY>
+        <label>TV Miniguide - 7 Rows</label>
+        <onright>9879875</onright>
+		<onleft>9879874</onleft>
+        <onup>73071115</onup>
+		<ondown>73071112</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879874)|Control.HasFocus(73071112)|Control.HasFocus(73071113)|Control.HasFocus(73071114)|Control.HasFocus(73071115)|Control.HasFocus(73071116)</visible>	  	  	  
+      </control>
+
+<!-- **************COLOR THEME **************************-->	
+	  <control>
+        <description>Color Theme label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>545</posY>
+        <label>Color Theme</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  		
+      </control>	
+	  
+	        <control>
+        <description>Color Theme Button</description>
+        <type>button</type>
+        <id>73071124</id>
+        <posX>320</posX>
+        <posY>580</posY>
+		<label></label>
+        <onup>73071121</onup>
+		<ondown>73071130</ondown>
+		<onright>9879871</onright>
+		<onleft>9879875</onleft>
+		<font>font12</font>
+		<height>30</height>
+		<width>370</width>
+		<textYOff>0</textYOff>	
+		<textYOff2>0</textYOff2>	
+        <textXOff>15</textXOff>
+		<textXOff2>12</textXOff2>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  		
+      </control>
+	  
+<!-- **************SKIN OVERLAT **************************-->	
+	  <control>
+        <description>Skin Overlay label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+		<posY>180</posY>
+        <label>Skin Overlay</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  	  	  	  	  
+      </control>	
+	  
+	  <control>
+        <description>Skin Overlay Button</description>
+        <type>togglebutton</type>
+        <id>73071130</id>
+        <posX>320</posX>
+        <posY>215</posY>
+		<label>Overlay - Yes</label>
+        <onup>9879876</onup>
+		<ondown>73071131</ondown>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>		
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>	 
+
+	  <control>
+        <description>Skin Overlay Button</description>
+        <type>togglebutton</type>
+        <id>73071131</id>
+        <posX>320</posX>
+        <posY>250</posY>
+		<label>Overlay - No</label>
+        <onup>73071130</onup>
+		<ondown>73071117</ondown>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>		
+		<font>font12</font>		
+		<height>35</height>
+		<width>445</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>	  
+	  
+<!-- **************WEATHER FORECAST **************************-->	  
+	  <control>
+        <description>Menu label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>290</posY>
+        <label>Weather Forecast</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+	  <visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>	
+	  
+      <control>
+        <description>Show Weather Forecast On Down Key</description>
+        <type>togglebutton</type>
+        <id>73071117</id>
+        <posX>320</posX>
+        <posY>325</posY>
+        <label>Show Weather Forecast On Down Key</label>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>
+        <onup>73071131</onup>
+		<ondown>73071118</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>550</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>
+	  
+      <control>
+        <description>Show Weather Forecast On Down Key</description>
+        <type>togglebutton</type>
+        <id>73071118</id>
+        <posX>320</posX>
+        <posY>360</posY>
+        <label>Show Weather Forecast Allways</label>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>
+        <onup>73071117</onup>
+		<ondown>73071119</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>550</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+        <textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>		
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>	  
+
+<!-- **************ANIMATIONS **************************-->	  
+	  <control>
+        <description>Menu label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>400</posY>
+        <label>Animations</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+	  <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>	
+	  
+      <control>
+        <description>Advanced Animations (with zoom)</description>
+        <type>togglebutton</type>
+        <id>73071119</id>
+        <posX>320</posX>
+        <posY>435</posY>
+        <label>Advanced Animations (with zoom)</label>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>
+        <onup>73071118</onup>
+		<ondown>73071120</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>485</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	    	  	  	  
+      </control>
+	  
+      <control>
+        <description>Simple Animations (no zoom)</description>
+        <type>togglebutton</type>
+        <id>73071120</id>
+        <posX>320</posX>
+        <posY>470</posY>
+        <label>Simple Animations (no zoom)</label>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>
+        <onup>73071119</onup>
+		<ondown>73071121</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>485</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  	  	  	  	  
+      </control>	
+	  
+      <control>
+        <description>Animations For MP1.1 Beta</description>
+        <type>togglebutton</type>
+        <id>73071121</id>
+        <posX>320</posX>
+        <posY>505</posY>
+        <label>Animations For MP1.1 Beta</label>
+		<onright>9879871</onright>
+		<onleft>9879877</onleft>
+        <onup>73071120</onup>
+		<ondown>73071124</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>485</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>	
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+		<visible>Control.HasFocus(9879876)|Control.HasFocus(73071124)|Control.HasFocus(73071130)|Control.HasFocus(73071131)|Control.HasFocus(73071117)|Control.HasFocus(73071118)|Control.HasFocus(73071119)|Control.HasFocus(73071120)|Control.HasFocus(73071121)</visible>	  	  	  	  
+      </control>	
+	  
+<!-- ********************  KEN BURNS  ********************* -->	  	
+
+	  <control>
+        <description>Header label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>320</posX>
+        <posY>140</posY>
+        <label>Enable 'Ken Burns' like effect for these sections in MP</label>
+		<font>font16</font>
+		<textcolor>ffffffff</textcolor>
+		<animation effect="fade" time="200" delay="200">windowopen</animation>	
+	    <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>		
+	
+      <control>
+        <description>Basichome</description>
+        <type>togglebutton</type>
+        <id>73071137</id>
+        <posX>320</posX>
+        <posY>180</posY>
+        <label>Basichome</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>9879877</onup>
+		<ondown>73071138</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+	  
+      <control>
+        <description>Global Search</description>
+        <type>togglebutton</type>
+        <id>73071138</id>
+        <posX>320</posX>
+        <posY>215</posY>
+        <label>Global Search</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071137</onup>
+		<ondown>73071139</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Last.FM</description>
+        <type>togglebutton</type>
+        <id>73071139</id>
+        <posX>320</posX>
+        <posY>250</posY>
+        <label>Last.FM</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071138</onup>
+		<ondown>73071140</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Lyrics</description>
+        <type>togglebutton</type>
+        <id>73071140</id>
+        <posX>320</posX>
+        <posY>285</posY>
+        <label>Lyrics</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071139</onup>
+		<ondown>73071141</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Music Library (myMusic)</description>
+        <type>togglebutton</type>
+        <id>73071141</id>
+        <posX>320</posX>
+        <posY>320</posY>
+        <label>Music Library (myMusic)</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071140</onup>
+		<ondown>73071142</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Music Now Playing</description>
+        <type>togglebutton</type>
+        <id>73071142</id>
+        <posX>320</posX>
+        <posY>355</posY>
+        <label>Music Now Playing</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071141</onup>
+		<ondown>73071143</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Music Playlist</description>
+        <type>togglebutton</type>
+        <id>73071143</id>
+        <posX>320</posX>
+        <posY>390</posY>
+        <label>Music Playlist</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071142</onup>
+		<ondown>73071144</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Music Vids</description>
+        <type>togglebutton</type>
+        <id>73071144</id>
+        <posX>320</posX>
+        <posY>425</posY>
+        <label>Music Vids</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071143</onup>
+		<ondown>73071145</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>mVids</description>
+        <type>togglebutton</type>
+        <id>73071145</id>
+        <posX>320</posX>
+        <posY>460</posY>
+        <label>mVids</label>
+        <onright>73071146</onright>
+		<onleft>9879875</onleft>
+        <onup>73071144</onup>
+		<ondown>73071137</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>	
+
+
+
+      <control>
+        <description>Video (myVideo)</description>
+        <type>togglebutton</type>
+        <id>73071146</id>
+        <posX>750</posX>
+        <posY>180</posY>
+        <label>Video (myVideo)</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>9879877</onup>
+		<ondown>73071147</ondown>
+		<font>font12</font>		
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>	
+	    <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+	  
+      <control>
+        <description>Online Videos</description>
+        <type>togglebutton</type>
+        <id>73071147</id>
+        <posX>750</posX>
+        <posY>215</posY>
+        <label>Online Videos</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071146</onup>
+		<ondown>73071148</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Radio</description>
+        <type>togglebutton</type>
+        <id>73071148</id>
+        <posX>750</posX>
+        <posY>250</posY>
+        <label>Radio</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071147</onup>
+		<ondown>73071149</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>RadioTime</description>
+        <type>togglebutton</type>
+        <id>73071149</id>
+        <posX>750</posX>
+        <posY>285</posY>
+        <label>RadioTime</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071148</onup>
+		<ondown>73071150</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Spotify</description>
+        <type>togglebutton</type>
+        <id>73071150</id>
+        <posX>750</posX>
+        <posY>320</posY>
+        <label>Spotify</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071149</onup>
+		<ondown>73071151</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>SpotifyMP</description>
+        <type>togglebutton</type>
+        <id>73071151</id>
+        <posX>750</posX>
+        <posY>355</posY>
+        <label>SpotifyMP</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071150</onup>
+		<ondown>73071152</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>TV Section</description>
+        <type>togglebutton</type>
+        <id>73071152</id>
+        <posX>750</posX>
+        <posY>390</posY>
+        <label>TV Section</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071151</onup>
+		<ondown>73071153</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>Youtube</description>
+        <type>togglebutton</type>
+        <id>73071153</id>
+        <posX>750</posX>
+        <posY>425</posY>
+        <label>Youtube</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071152</onup>
+		<ondown>73071154</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+
+      <control>
+        <description>ScoreCenter</description>
+        <type>togglebutton</type>
+        <id>73071154</id>
+        <posX>750</posX>
+        <posY>460</posY>
+        <label>ScoreCenter</label>
+        <onright>9879876</onright>
+		<onleft>73071137</onleft>
+        <onup>73071153</onup>
+		<ondown>73071146</ondown>
+		<font>font12</font>
+		<height>35</height>
+		<width>400</width>
+		<textYOff>0</textYOff>		
+		<AltTextureFocus>list_background_focus_ledoff.png</AltTextureFocus>
+        <AltTextureNoFocus>list_background_nofocus_ledoff.png</AltTextureNoFocus>             
+		<textureFocus>list_background_focus_ledon.png</textureFocus>
+		<textureNoFocus>list_background_nofocus_ledon.png</textureNoFocus>
+	    <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+	    <animation effect="fade" start="0" end="100" time="200">WindowOpen</animation>		
+        <visible>Control.HasFocus(9879877)|Control.HasFocus(73071137)|Control.HasFocus(73071138)|Control.HasFocus(73071139)|Control.HasFocus(73071140)|Control.HasFocus(73071141)|Control.HasFocus(73071142)|Control.HasFocus(73071143)|Control.HasFocus(73071144)|Control.HasFocus(73071145)|Control.HasFocus(73071146)|Control.HasFocus(73071147)|Control.HasFocus(73071148)|Control.HasFocus(73071149)|Control.HasFocus(73071150)|Control.HasFocus(73071151)|Control.HasFocus(73071152)|Control.HasFocus(73071153)|Control.HasFocus(73071154)</visible>			
+      </control>
+	  
+    <import>common.time.xml</import>
+	
+  </controls>
+</window>

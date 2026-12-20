@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>25652</id>
+    <defaultcontrol>155</defaultcontrol>
+      <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar> 
+	<define>#header.image:radiotime_logo.png</define>
+	<define>#usePlayFanart:Yes</define>
+    <controls>
+
+	    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919295</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919296</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+	
+    <control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919294</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>	  
+  
+	  <control>
+		<description>music background image</description>
+		<id>0</id>
+		<type>multiimage</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<imagepath>music</imagepath>
+		<timeperimage>30000</timeperimage>
+		<fadetime>800</fadetime>
+		<loop>yes</loop>
+		<randomize>True</randomize>		
+		  <visible>!control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+	</control>	
+	
+
+
+	
+	<control>
+  <description>FANART BACKGROUND 1</description>
+  <id>897687</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <keepaspectratio>no</keepaspectratio>
+  <centered>yes</centered>
+  <zoom>yes</zoom>
+  <texture>#fanarthandler.music.backdrop1.play</texture>  
+  	  <visible>control.isvisible(91919295)+control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+</control>
+
+	<control>
+  <description>FANART BACKGROUND 2</description>
+  <id>897682</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <keepaspectratio>no</keepaspectratio>
+  <centered>yes</centered>
+  <zoom>yes</zoom>
+  <texture>#fanarthandler.music.backdrop2.play</texture>  
+  	  <visible>control.isvisible(91919296)+control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+</control>
+
+<!--BACKGROUND OVERLAY START 
+<control>
+  <description>Background Overlay</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_overlay.png</texture>
+</control>
+BACKGROUND OVERLAY END-->	
+	
+		<control>
+		<description>Overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>music_now_playing_overlay.png</texture>		
+	</control> 
+	
+	
+		    <control>
+	  <description>Music Next Thumb Default</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>18</posX>
+      <posY>480</posY>
+      <width>206</width>
+      <height>208</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>     
+	  <visible>player.hasmedia+Control.IsVisible(9867891)+!Control.hasthumb(112)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>album art image</description>
+      <id>112</id>
+     <type>image</type>
+      <posX>18</posX>
+      <posY>480</posY>
+      <width>206</width>
+      <height>208</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#RadioTime.Play.Image</texture>
+    </control>	
+    <control>
+      <description>Frame Next Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>2</posX>
+      <posY>470</posY>
+      <width>235</width>
+      <height>229</height>
+      <texture>poster_frame_rounder_corners_flip.png</texture>	    
+	  <visible>player.hasmedia</visible>	
+    </control>
+	
+		       <control>
+      <type>fadelabel</type>
+      <description>artist label shadow</description>
+      <id>0</id>
+      <posX>236</posX>
+      <posY>466</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>font32</font>	  
+	  <textcolor>ff000000</textcolor>
+	  <visible>player.hasmedia</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>artist label</description>
+      <id>0</id>
+      <posX>235</posX>
+      <posY>465</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>font32</font>	  
+    </control>
+
+		<control>
+      <type>label</type>
+      <description>track label shadow</description>
+      <id>0</id>
+      <posX>236</posX>
+      <posY>526</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#Play.Current.Title</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ff000000</textcolor>
+	  <animation effect="fade" start="0" end="90" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control> 		
+		<control>
+      <type>label</type>
+      <description>track label</description>
+      <id>0</id>
+      <posX>235</posX>
+      <posY>525</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#Play.Current.Title</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" start="0" end="80" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control> 
+			
+	    <control>
+      <type>fadelabel</type>
+      <description>Station label shadow</description>
+      <id>0</id>
+      <posX>236</posX>
+      <posY>558</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#RadioTime.Play.Station</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ff000000</textcolor>
+	  <animation effect="fade" start="0" end="90" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control>	
+    <control>
+      <type>fadelabel</type>
+      <description>Station label</description>
+      <id>0</id>
+      <posX>235</posX>
+      <posY>557</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#RadioTime.Play.Station</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" start="0" end="80" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control>
+	
+
+	
+		<control>
+      <type>label</type>
+      <description>track label shadow</description>
+      <id>0</id>
+      <posX>236</posX>
+      <posY>588</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#RadioTime.Play.Description</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ff000000</textcolor>
+	  <animation effect="fade" start="0" end="90" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control> 		
+		<control>
+      <type>label</type>
+      <description>track label</description>
+      <id>0</id>
+      <posX>235</posX>
+      <posY>587</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#RadioTime.Play.Description</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" start="0" end="80" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control> 
+	
+        
+		<control>
+      <type>label</type>
+      <description>track label shadow</description>
+      <id>0</id>
+      <posX>236</posX>
+      <posY>618</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#RadioTime.Play.Location</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ff000000</textcolor>
+	  <animation effect="fade" start="0" end="90" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control> 		
+		<control>
+      <type>label</type>
+      <description>track label</description>
+      <id>0</id>
+      <posX>235</posX>
+      <posY>617</posY>
+      <width>570</width>
+      <height>26</height>
+      <label>#RadioTime.Play.Location</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" start="0" end="80" time="10" reversible="false">WindowOpen</animation>
+	  <visible>player.hasmedia</visible>
+    </control> 
+
+
+		
+
+		
+		
+        <control>
+            <id>117</id>
+            <description>Progress background</description>
+            <type>image</type>
+            <posX>2000</posX>
+            <posY>486</posY>
+            <width>336</width>
+            <height>30</height>
+            <texture>osd_progress_background.png</texture>
+            <visible>no</visible>
+        </control>
+        <control>
+            <id>118</id>
+            <description>track progress</description>
+            <type>progress</type>
+            <posX>2000</posX>
+            <posY>490</posY>
+            <width>350</width>
+            <label>#percentage</label>
+			<visible>no</visible>
+        </control>
+		
+		
+		
+				    <control>
+      <description>Genres label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>821</posX>
+      <posY>461</posY>
+      <width>512</width>
+      <label>#RadioTime.Translation.Genres.Label</label>
+      <textcolor>ff000000</textcolor>
+      <font>fontLowerCase18</font>
+    </control>		
+		    <control>
+      <description>Genres label</description>
+      <type>label</type>
+      <id>29</id>
+      <posX>820</posX>
+      <posY>460</posY>
+      <width>512</width>
+      <label>#RadioTime.Translation.Genres.Label</label>
+      <textcolor>ff99CCCC</textcolor>
+      <font>fontLowerCase18</font>
+    </control>	
+		
+		
+		    <control>
+      <description>similar label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1041</posX>
+      <posY>461</posY>
+      <width>512</width>
+      <label>#RadioTime.Translation.SimilarStations.Label</label>
+      <textcolor>ff000000</textcolor>
+      <font>fontLowerCase18</font>
+    </control>		
+		    <control>
+      <description>similar label</description>
+      <type>label</type>
+      <id>28</id>
+      <posX>1040</posX>
+      <posY>460</posY>
+      <width>512</width>
+      <label>#RadioTime.Translation.SimilarStations.Label</label>
+      <textcolor>ff99CCCC</textcolor>
+      <font>fontLowerCase18</font>
+    </control>	
+
+		
+		
+		
+        <control>
+            <id>166</id>
+            <description>list genres</description>
+            <type>listcontrol</type>
+            <onright>155</onright>
+            <ondown>155</ondown>
+           <posX>820</posX>
+      <posY>495</posY>
+      <width>200</width>
+      <height>260</height>	  
+		 <textureHeight>30</textureHeight>
+		   <itemHeight>30</itemHeight>
+		   <textXOff>0</textXOff>
+		   <textXOff2>500</textXOff2>
+		   <font>fontLowerCase14</font>
+		  <font2>fontLowerCase14</font2>
+		  <textYOff>-3</textYOff>
+		  <textYOff2>-3</textYOff2>
+		  <IconYOff>1</IconYOff>
+		  <PinIconYOff>1</PinIconYOff>		 
+          <spinPosX>1170</spinPosX>
+          <spinPosY>467</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>		
+        <textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+<spaceBetweenItems>-1</spaceBetweenItems>				
+		  <upBtnYOffset>-10</upBtnYOffset>
+    <downBtnYOffset>-10</downBtnYOffset>
+    <deleteBtnYOffset>-10</deleteBtnYOffset>
+    <shadedColor>20ffffff</shadedColor>
+    <selectedColor>ffffffff</selectedColor>
+    <playedColor>ffffffff</playedColor>
+    <textcolor>ff999999</textcolor>
+    <textcolor2>ff999999</textcolor2>
+    <textcolor3>ff999999</textcolor3>
+    <colordiffuse>ff999999</colordiffuse>
+    <remoteColor>ffffffff</remoteColor>
+    <downloadColor>ffffffff</downloadColor>		  
+		  <scrollOffset>2</scrollOffset>	
+		  <unfocusedAlpha>200</unfocusedAlpha>
+        </control>
+        <control>
+            <id>155</id>
+            <description>list similar</description>
+            <type>listcontrol</type>
+            <onleft>166</onleft>
+            <onup>166</onup>
+           <posX>1040</posX>
+      <posY>495</posY>
+      <width>200</width>
+      <height>260</height>  
+		 <textureHeight>30</textureHeight>
+		   <itemHeight>30</itemHeight>
+		   <textXOff>0</textXOff>
+		   <textXOff2>500</textXOff2>
+		   <font>fontLowerCase14</font>
+		  <font2>fontLowerCase14</font2>
+		  <textYOff>-3</textYOff>
+		  <textYOff2>-3</textYOff2>
+		  <IconYOff>1</IconYOff>
+		  <PinIconYOff>1</PinIconYOff>		 
+          <spinPosX>1170</spinPosX>
+          <spinPosY>467</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>		
+        <textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+<spaceBetweenItems>-1</spaceBetweenItems>				
+		  <upBtnYOffset>-10</upBtnYOffset>
+    <downBtnYOffset>-10</downBtnYOffset>
+    <deleteBtnYOffset>-10</deleteBtnYOffset>
+    <shadedColor>20ffffff</shadedColor>
+    <selectedColor>ffffffff</selectedColor>
+    <playedColor>ffffffff</playedColor>
+    <textcolor>ff999999</textcolor>
+    <textcolor2>ff999999</textcolor2>
+    <textcolor3>ff999999</textcolor3>
+    <colordiffuse>ff999999</colordiffuse>
+    <remoteColor>ffffffff</remoteColor>
+    <downloadColor>ffffffff</downloadColor>		  
+		  <scrollOffset>2</scrollOffset>	
+		  <unfocusedAlpha>200</unfocusedAlpha>
+        </control>
+
+		
+    <import>common.time.xml</import>
+	<import>common.overlay.fanart.xml</import>
+		
+		
+    </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>759</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#useSelectedFanart:Yes</define>
+  <controls>
+  
+  	<control>	
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919291</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919292</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+	
+	<control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	  <visible>no</visible>
+	</control>		
+
+  
+	<control>
+      <description>Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>      
+	  <visible>!control.isvisible(91919293)</visible>
+    </control>	
+	
+	<control>
+	  <description>FANART BACKGROUND 1</description>
+	  <id>897686</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.movie.backdrop1.selected</texture>  
+	  <visible>control.isvisible(91919291)+control.isvisible(91919293)</visible>	
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->  
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>897687</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.movie.backdrop2.selected</texture>  
+	  <visible>control.isvisible(91919292)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>
+	
+		<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>0</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>black_bg_semi_transp.png</texture>  
+	  <visible>control.isvisible(91919293)</visible>
+	</control>
+	
+     <control>
+      <type>group</type>
+      <description>group element</description>
+      <id>24</id>
+        <posX>1000</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+        <layout>StackLayout(2,Horizontal)</layout>		  	  
+      <control>
+        <type>button</type>
+        <description>Keep</description>
+        <id>2</id>
+		  <textYOff>0</textYOff>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>		
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <label>1042</label>
+      </control>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Current program title</description>
+      <id>27</id>
+      <posX>2462</posX>
+      <posY>125</posY>
+      <label>-</label>
+      <disabledcolor>ff808080</disabledcolor>
+      <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+    </control>
+    <control>
+      <type>label</type>
+      <description>Current program time</description>
+      <id>26</id>
+      <posX>2462</posX>
+      <posY>150</posY>
+      <label>-</label>
+      <textcolor>ffb2d4f5</textcolor>
+      <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <description>Description1</description>
+      <id>25</id>
+      <posX>2462</posX>
+      <posY>175</posY>
+      <width>764</width>
+      <height>412</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <font>font13</font>
+      <label>#TV.RecordedTV.Description</label>
+      <textcolor>FFFFFFFF</textcolor>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+      <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+    </control>
+    <control>
+      <type>label</type>
+      <description>genre</description>
+      <id>24</id>
+      <posX>2173</posX>
+      <posY>150</posY>
+      <label>-</label>
+      <align>right</align>
+      <textcolor>ffb2d4f5</textcolor>
+      <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+    </control>
+
+	
+    <control>
+      <type>fadelabel</type>
+      <description>Current program title</description>
+      <id>13</id>
+      <label>-</label>
+      <posX>550</posX>
+      <posY>65</posY>
+      <width>645</width>
+      <font>font18</font>
+	  <align>left</align> 	  
+    </control>
+    <control>
+      <type>label</type>
+      <description>Current program time</description>
+      <id>14</id>
+      <posX>600</posX>
+      <posY>98</posY>
+      <width>600</width>
+      <font>font12</font>
+      <align>left</align>
+      <label>-</label>	  
+    </control>
+	
+    <control>
+      <type>textboxscrollup</type>
+      <description>Description1</description>
+      <id>15</id>
+      <posX>550</posX>
+      <posY>153</posY>
+      <width>645</width>
+      <height>180</height>
+      <seperator>_______________________________________________________________________________________________________________</seperator>
+      <label>-</label>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>genre</description>
+      <id>17</id>
+      <posX>600</posX>
+      <posY>117</posY>
+      <width>600</width>
+      <font>font12</font>
+      <align>left</align>
+      <label>-</label>
+    </control>
+	<import>common.time.xml</import>
+		    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	    	  
+    </control>	
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

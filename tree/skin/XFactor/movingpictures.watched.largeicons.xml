@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>
+<!--		<control>
+      <description>Watched Filtering Indicator - Watched</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1092</posX>
+      <posY>674</posY>
+      <width>300</width>
+      <font>font11</font>
+	  <textcolor>ff99CCCC</textcolor>
+      <label>Watched: YES</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons]+Control.IsVisible(50)+Control.IsVisible(9)</visible>
+    </control>
+    <control>
+      <description>Watched Filtering Indicator - UnWatched</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1092</posX>
+      <posY>674</posY>
+      <width>300</width>
+      <font>font11</font>
+	  <textcolor>ff99CCCC</textcolor>
+      <label>Watched: NO</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons]+Control.IsVisible(50)+!Control.IsVisible(9)</visible>
+    </control>
+			<control>
+      <description>Watched Filtering Indicator - Watched</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1092</posX>
+      <posY>674</posY>
+      <width>300</width>
+      <font>font11</font>
+	  <textcolor>ff99CCCC</textcolor>
+      <label>Watched: YES</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.largeicons]+Control.IsVisible(50)+Control.IsVisible(9)</visible>
+    </control>
+    <control>
+      <description>Watched Filtering Indicator - UnWatched</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1092</posX>
+      <posY>674</posY>
+      <width>300</width>
+      <font>font11</font>
+	  <textcolor>ff99CCCC</textcolor>
+      <label>Watched: NO</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.largeicons]+Control.IsVisible(50)+!Control.IsVisible(9)</visible>
+    </control>-->
+	  </controls>
+</window>

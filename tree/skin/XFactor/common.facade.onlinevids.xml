@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view
+-->
+<window>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+  <control>
+      <description>group element</description>
+      <type>group</type>
+      <visible>!Control.HasFocus(50)</visible>
+    <control>
+      <description>composite control consisting of a list control and a thumbnail panel</description>
+      <type>facadeview</type>
+      <id>50</id>
+      <control>
+        <description>Movie List</description>
+        <type>listcontrol</type>
+        <id>50</id>
+          <posX>670</posX>
+          <posY>225</posY>
+          <height>510</height>
+        <spinPosY>800</spinPosY>
+        <spinPosX>1400</spinPosX>
+		<font>fontLowerCase14</font>
+				<onleft>7307101</onleft>
+        <onright>7307101</onright>
+		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>	
+		    <textureHeight>40</textureHeight>
+			<image>emtpy.png</image>
+			<textXOff>8</textXOff>
+    <textYOff>5</textYOff>
+    <textXOff2>0</textXOff2>
+    <textYOff2>5</textYOff2>
+    <itemWidth>32</itemWidth>
+    <itemHeight>32</itemHeight>
+    <IconXOff>12</IconXOff>
+    <IconYOff>4</IconYOff>
+		<onleft>7307101</onleft>
+        <onright>7307101</onright>
+      </control>
+	        <control>
+        <description>Thumbnail Panel</description>
+        <type>thumbnailpanel</type>
+        <id>50</id> 		 
+		<onleft>7307101</onleft>
+        <onright>7307101</onright>
+        <posX>-11</posX>
+        <posY>27</posY>
+        <width>1320</width>
+        <height>760</height>
+        <spinPosX>1300</spinPosX>
+        <spinPosY>720</spinPosY>
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>		
+		<imageFolder>-</imageFolder> 		
+		<imageFolderFocus>-</imageFolderFocus> 		
+        <textureWidth>118</textureWidth>
+        <textureHeight>175</textureHeight>
+		<itemWidth>98</itemWidth>
+        <itemHeight>155</itemHeight>
+        <thumbWidth>98</thumbWidth>
+        <thumbHeight>155</thumbHeight>
+        <thumbPosX>11</thumbPosX>
+        <thumbPosY>10</thumbPosY>
+        <font>font10</font>
+        <suffix>|</suffix>
+        <textureWidthBig>148</textureWidthBig>
+        <textureHeightBig>226</textureHeightBig>
+        <itemWidthBig>128</itemWidthBig>
+        <itemHeightBig>206</itemHeightBig>
+        <thumbWidthBig>128</thumbWidthBig>
+        <thumbHeightBig>206</thumbHeightBig>
+        <thumbPosXBig>11</thumbPosXBig>
+        <thumbPosYBig>10</thumbPosYBig>
+        <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>no</enableFocusZoom>
+        <unfocusedAlpha>200</unfocusedAlpha>
+		<scrollOffset>1</scrollOffset>	  
+		        <zoomXPixels>24</zoomXPixels>
+	    <zoomYPixels>35</zoomYPixels>
+      </control>
+	          <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <onleft>7307101</onleft>
+          <onright>7307101</onright>
+          <onup>7307101</onup>
+          <ondown>7307101</ondown>
+		  <dimColor>90ffffff</dimColor>		  
+          <posX>106</posX>
+          <posY>420</posY>
+          <spinPosX>1400</spinPosX>
+          <spinPosY>680</spinPosY>
+          <scrollOffset>3</scrollOffset>
+		<width>1200</width>					
+          <height>576</height>
+          <thumbWidth>144</thumbWidth>
+          <thumbHeight>211</thumbHeight>
+          <thumbPosX>12</thumbPosX>
+          <thumbPosY>10</thumbPosY>        
+		  <itemWidth>159</itemWidth>
+          <itemHeight>230</itemHeight>
+          <textureWidth>165</textureWidth>
+          <textureHeight>230</textureHeight>		  
+		  <imageFolderFocus flipY="true" diffuse="diffusemirrorwide.png">poster_frame_rounder_corners_flip_small.png</imageFolderFocus> 
+          <frame flipY="true" diffuse="diffusemirrorwide.png">poster_frame_rounder_corners_flip_small.png</frame>
+          <frameFocus flipY="true" diffuse="diffusemirrorwide.png">poster_frame_rounder_corners_flip_small_focus.png</frameFocus>
+          <thumbs flipY="true" diffuse="diffusemirrorwide.png"></thumbs>
+          <InfoImage flipY="true" diffuse="diffusemirrorwide.png"></InfoImage>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>		  		  
+		  <unfocusedAlpha>200</unfocusedAlpha>
+	      <animation effect="rotatey" start="0" end="-5" center="480,10" tween="back" ease="easeout" time="0" reversible="false" >focus</animation>		  		  
+		  <animation effect="slide" end="-30,0" time="10" reversible="false">unfocus</animation>
+		  <animation effect="rotatex" start="0" end="-1" center="480,0" tween="back" ease="easeout" time="0" reversible="false">focus</animation>		  
+		  <animation effect="rotatex" start="1" end="0" center="480,0" tween="back" ease="easeout" time="0" reversible="false">unfocus</animation>				  
+		  <thumbAnimation effect="zoom" tween="back" easing="out" start="100,100" reversible="false" end="138,138" center="0,570" time="400">focus</thumbAnimation>
+		  <thumbAnimation effect="zoom" start="138,138" reversible="false" end="100,100" center="0,570" time="100">unfocus</thumbAnimation>
+		  <thumbAnimation effect="slide" start="0,0" end="-20,-13" time="0" reversible="false">focus</thumbAnimation>                    
+		  <thumbAnimation effect="rotatey" start="0" end="5" center="480,10" time="0" reversible="false" >focus</thumbAnimation>		
+		  <thumbAnimation effect="rotatey" start="5" end="0" center="480,10" time="0" reversible="false" >unfocus</thumbAnimation>		
+		  <thumbAnimation effect="rotatex" start="0" end="3" center="480,0" time="0" reversible="false" >focus</thumbAnimation>		  
+		  <thumbAnimation effect="rotatex" start="3" end="0" center="480,0" time="0" reversible="false" >unfocus</thumbAnimation>			 
+        </control>
+</control>
+    </control>
+  </controls>
+  </window>

@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>704</id>
+  <defaultcontrol>24</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:6015</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#selecteditem:6015</define>
+  <define>#defaultcontrol:24</define>
+  <define>#defaultcontrol.onright:9997</define>
+  <controls>
+    
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>350</posX>
+      <posY>150</posY>
+      <width>595</width>
+      <height>500</height>
+      <layout>StackLayout</layout>
+      
+      <control Style="settingsmainbutton">
+        <type>button</type>
+        <id>24</id>
+        <label>6000</label>
+        <onup>17</onup>
+				<height>35</height>
+		<width>280</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+        <onright>#defaultcontrol.onright</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+      </control>
+      <control Style="settingsmainbutton">
+        <type>button</type>
+        <id>25</id>
+        <label>6001</label>
+				<height>35</height>
+		<width>280</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+        <onright>#defaultcontrol.onright</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+      </control>
+      <control Style="settingsmainbutton">
+        <type>button</type>
+        <id>27</id>
+        <label>6002</label>
+				<height>35</height>
+		<width>280</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+        <onright>#defaultcontrol.onright</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+      </control>
+      <control Style="settingsmainbutton">
+        <type>button</type>
+        <id>28</id>
+        <label>6004</label>
+				<height>35</height>
+		<width>280</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+        <onright>#defaultcontrol.onright</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+      </control>
+      <control Style="settingsmainbutton">
+        <type>button</type>
+        <id>29</id>
+        <label>1029</label>
+				<height>35</height>
+		<width>280</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+        <onright>#defaultcontrol.onright</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+      </control>
+      <control Style="settingsmainbutton">
+        <type>button</type>
+        <id>30</id>
+        <label>492</label>
+				<height>35</height>
+		<width>280</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+        <onright>#defaultcontrol.onright</onright>
+		<onleft>#defaultcontrol.onright</onleft>
+        <ondown>24</ondown>
+      </control>
+      
+    </control>
+    
+  </controls>
+</window>

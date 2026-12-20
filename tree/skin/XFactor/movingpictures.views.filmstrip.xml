@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+	<!--  ************************         FILMSTRIP  VIEW *************************-->
+<!--    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movpic_tv_overlay_filmstrip_flip.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+    </control>	-->
+	
+	<control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>601</posY>
+      <width>1280</width>
+      <height>119</height>
+      <texture>horizon_overlay.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+    </control>
+
+	<control>
+      <description>Text Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>503</posX>
+      <posY>635</posY>
+      <width>275</width>
+      <height>58</height>
+      <texture>horizon_text_bg.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+    </control>	
+	
+	
+	
+	<control>
+      <description>Genre Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>650</posY>
+	  <width>1280</width>	  
+	  <align>center</align>
+	  <textcolor>ff303030</textcolor>    
+      <font>fontLowerCase14</font>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.HasFocus(50)</visible>
+    </control>	
+	    <control>
+      <description>Genre Label</description>	  
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>649</posY>
+      <width>1280</width>
+      <textcolor>ff99CCCC</textcolor>
+	  <!--<textcolor>ff99CCCC</textcolor>-->	  
+      <font>fontLowerCase14</font>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+      <align>center</align>	  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.HasFocus(50)</visible>
+    </control>	
+	<control>
+      <description>Title Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>675</posY>
+	  <width>1280</width>	  
+	  <align>center</align>
+	  <textcolor>ff303030</textcolor>    
+      <font>fontLowerCase18</font>
+      <label>#MovingPictures.SelectedMovie.title (#MovingPictures.SelectedMovie.year)</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>facadeview.filmstrip+Control.HasFocus(50)</visible>
+    </control>	
+	    <control>
+      <description>Title Label</description>	  
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>674</posY>
+      <width>1280</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>fontLowerCase18</font>
+      <label>#MovingPictures.SelectedMovie.title (#MovingPictures.SelectedMovie.year)</label>
+      <align>center</align>	  
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.HasFocus(50)</visible>
+    </control>	
+
+	<!-- MediaInfo Logos (Details View)-->
+	<control>
+	  <description>Video Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>523</posX>
+	  <posY>698</posY>
+	  <width>39</width>
+	  <height>22</height>
+	  <texture>Logos\VideoCodecs\#MovingPictures.LocalMedia.videocodec.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+	</control>	
+<control>
+	  <description>Video Resolutions</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>562</posX>
+	  <posY>698</posY>
+	  <width>39</width>
+	  <height>22</height>
+	  <texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoresolution.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+	</control>
+	<control>
+	  <description>Video AspectRatio</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>601</posX>
+	  <posY>698</posY>
+	  <width>39</width>
+	  <height>22</height>
+	  <texture>Logos\VideoAspectRatio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+	</control>	
+	<control>
+	  <description>Audio Codecs</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>640</posX>
+	  <posY>698</posY>
+	  <width>39</width>
+	  <height>22</height>
+	  <texture>Logos\AudioCodecs\#MovingPictures.LocalMedia.audiocodec.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+	</control>
+	<control>
+	  <description>Audio Channels</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>679</posX>
+	  <posY>698</posY>
+	  <width>39</width>
+	  <height>22</height>
+	  <texture>Logos\AudioChannels\#MovingPictures.LocalMedia.audiochannels.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+	</control>	
+	<control>
+	  <description>Subtitles</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>718</posX>
+	  <posY>698</posY>
+	  <width>39</width>
+	  <height>22</height>
+	  <texture>Logos\Misc\#MovingPictures.LocalMedia.Subtitles.png</texture>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+	</control>
+	
+	
+  </controls>
+
+</window>

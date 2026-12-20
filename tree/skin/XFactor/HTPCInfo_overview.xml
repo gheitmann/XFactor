@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+    <controls>
+        <!-- *** HTPC Machine Info labels *** -->
+        <control>
+            <type>group</type>
+            <description>group element</description>
+            <visible>Control.IsVisible(50)</visible>
+            <animation effect="fade" time="500">visiblechange</animation>
+            <control>
+                <description>Machine</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>220</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_computer.png</texture>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <description>Machine</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>60</posX>
+                <posY>220</posY>
+                <label>Machine</label>
+                <font>font16</font>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>60</posX>
+                <posY>250</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Machine Name</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Machine Name:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Model</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Model:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>BIOS</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>BIOS:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Processor</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Processor:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Graphics</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>GFX Card:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            
+                <control>
+                    <description>Sound</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Sound:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>			
+				</control>
+            <!-- *** HTPC Machine Info values *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>230</posX>
+                <posY>250</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Machine Name Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.MachineName</label>
+                    <height>20</height>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Model Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+                    <label>#HTPCInfo.Model (#HTPCInfo.MotherboardManufacturer), #HTPCInfo.SystemType</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>BIOS Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+                    <label>#HTPCInfo.BIOSManufacturer, #HTPCInfo.BIOSDescription</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Processor Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+                    <label>#HTPCInfo.ProcessorCount Processor(s) (#HTPCInfo.ProcessorManufacturer), #HTPCInfo.ProcessorDescription</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Graphics Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+                    <label>#HTPCInfo.DisplayDevice1Description (Driver version #HTPCInfo.DisplayDevice1DriverVersion)</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+				<control>
+                    <description>Sound Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+                    <label>#HTPCInfo.SoundDevice1Name (#HTPCInfo.SoundDevice1Manufacturer)</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+				
+            </control>
+            <!-- *** OS Information labels *** -->
+            <control>
+                <description>OS</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>370</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>#HTPCInfo.OSVersionImage</texture>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <description>OS</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>60</posX>
+                <posY>370</posY>
+                <label>Operating System</label>
+                <font>font16</font>
+                <animation effect="fade" time="2500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>60</posX>
+                <posY>400</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>OS Version</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Version:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** OS Information values*** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>230</posX>
+                <posY>400</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>OS Version Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <height>20</height>
+                    <label>#HTPCInfo.OSDescription</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** System Information labels *** -->
+            <control>
+                <description>OS</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>430</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_system.png</texture>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <description>System</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>60</posX>
+                <posY>430</posY>
+                <label>System Information</label>
+                <font>font16</font>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>60</posX>
+                <posY>460</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Uptime</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Uptime:</label>
+                    <font>font12</font>
+					<width>450</width>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>CPU Usage</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>CPU Usage:</label>
+                    <font>font12</font>
+					<width>450</width>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Memory Usage</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Memory Usage:</label>
+                    <font>font12</font>
+					<width>450</width>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Disk Usage</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Disk Usage:</label>
+                    <font>font12</font>
+					<width>450</width>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** System Information values*** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>230</posX>
+                <posY>460</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Uptime Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.Uptime</label>
+                    <height>20</height>
+					<width>450</width>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>CPU Usage Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+					<width>450</width>
+                    <label>#HTPCInfo.ProcessorUsage%</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Memory Usage Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.MemoryAvailable MBytes / #HTPCInfo.MemoryPhysical MBytes (#HTPCInfo.PagefileUsed% Pagefile Usage)</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Disk Usage Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.Drive1Name #HTPCInfo.Drive1FreeSpace / #HTPCInfo.Drive1Size</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Disk Usage Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.Drive2Name #HTPCInfo.Drive2FreeSpace / #HTPCInfo.Drive2Size</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Disk Usage Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.Drive3Name #HTPCInfo.Drive3FreeSpace / #HTPCInfo.Drive3Size</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>                
+                <control>
+                    <description>Disk Usage Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.DiskRead% read / #HTPCInfo.DiskWrite% write</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** Sensor Informations labels *** -->
+            <control>
+                <description>Sensor</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>20</posX>
+                <posY>610</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_sensor.png</texture>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <description>Sensor</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>60</posX>
+                <posY>610</posY>
+                <label>Sensor Informations</label>
+                <font>font16</font>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>60</posX>
+                <posY>640</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Temperature Sensors</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Temperature:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Fan Sensors</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Fan:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Voltage Sensors</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Voltage:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** Sensor Informations values *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>230</posX>
+                <posY>640</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Temperature Sensors Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <font>fontLowerCase13</font>
+                    <height>20</height>
+                    <label>#HTPCInfo.SensorTemperature0, #HTPCInfo.SensorTemperature1, #HTPCInfo.SensorTemperature2, #HTPCInfo.SensorTemperature3, #HTPCInfo.SensorTemperature4</label>
+					<width>450</width>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Fan Sensors Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.SensorFan0, #HTPCInfo.SensorFan1, #HTPCInfo.SensorFan2</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Voltage Sensors Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+					<width>450</width>
+                    <label>#HTPCInfo.SensorVoltage0, #HTPCInfo.SensorVoltage1, #HTPCInfo.SensorVoltage2</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** Network Information labels *** -->
+            <control>
+                <description>Network</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>700</posX>
+                <posY>400</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_networkcard.png</texture>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <description>Network</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>740</posX>
+                <posY>400</posY>
+                <label>Network</label>
+                <font>font16</font>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>740</posX>
+                <posY>430</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Network</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <label>Domain/Workgroup:</label>
+                    <font>font12</font>
+                    <height>20</height>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Internal/External IP</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Internal/External IP:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Network Traffic</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Traffic:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** Network Information values *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>970</posX>
+                <posY>430</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>Network Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>Server Mode #HTPCInfo.NetworkServerModeIsEnabled, #HTPCInfo.NetworkWorkgroup</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Internal/External Value</description>
+                    <type>fadelabel</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <width>320</width>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkIPv4Address1 / #HTPCInfo.NetworkExternalIPAddress</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>Network Traffic Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.NetworkSent KBytes sent / #HTPCInfo.NetworkReceived KBytes received</label>
+                    <textcolorNoFocus>FFFFFFFF</textcolorNoFocus>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** TV Card Information labels *** -->
+            <control>
+                <description>TV</description>
+                <type>image</type>
+                <id>1</id>
+                <posX>700</posX>
+                <posY>550</posY>
+                <width>32</width>
+                <height>32</height>
+                <keepaspectratio>yes</keepaspectratio>
+                <texture>htpcinfo_tvcard.png</texture>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <description>TV</description>
+                <type>label</type>
+                <id>1</id>
+                <posX>740</posX>
+                <posY>550</posY>
+                <label>TV Card</label>
+                <font>font16</font>
+                <animation effect="fade" time="500">WindowOpen</animation>
+                <animation effect="fade" time="500">WindowClose</animation>
+            </control>
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>740</posX>
+                <posY>580</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>TVCard</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Type:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>TVCard Signal Quality</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Signal Quality:</label>
+                    <font>font12</font>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>TVCard Signal Level</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <label>Signal Level:</label>
+                    <font>font12</font>
+                    <disabledcolor>ff808080</disabledcolor>
+                    <animation effect="fade" time="500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+            <!-- *** TV Card Information values *** -->
+            <control>
+                <type>group</type>
+                <description>group element</description>
+                <posX>940</posX>
+                <posY>580</posY>
+                <layout>StackLayout</layout>
+                <control>
+                    <description>TVCard Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type), #HTPCInfo.TVDevice1Enabled on #HTPCInfo.TVServerIPAddress</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>TVCard Signal Quality Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.TVDevice1SignalQuality</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+                <control>
+                    <description>TVCard Signal Level Value</description>
+                    <type>label</type>
+                    <id>1</id>
+                    <height>20</height>
+                    <font>fontLowerCase13</font>
+                    <label>#HTPCInfo.TVDevice1SignalLevel</label>
+                    <animation effect="fade" time="2500">WindowOpen</animation>
+                    <animation effect="fade" time="500">WindowClose</animation>
+                </control>
+            </control>
+        </control>
+    </controls>
+</window>

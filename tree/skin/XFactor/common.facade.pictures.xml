@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <onleft>7307101</onleft>
+          <onright>7307101</onright>
+          <posY>180</posY>
+		  <posX>470</posX>
+		  <height>530</height>
+		  <width>600</width>		       
+          <textureHeight>30</textureHeight>
+		  <textureWidth>320</textureWidth>
+          <font>fontLowerCase14</font>
+          <font2>fontLowerCase14</font2>	
+		  <font3>fontLowerCase13</font3>			  
+<!--		  <textureFocus>-</textureFocus> 
+          <textureNoFocus>-</textureNoFocus>  		  -->
+          		<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	  
+          <spinPosX>1249</spinPosX>
+          <spinPosY>700</spinPosY>
+		  <textXOff>0</textXOff>
+		  <textYOff>0</textYOff>
+		  <textXOff2>550</textXOff2>
+		  <textYOff2>0</textYOff2>	  
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff000000</spinColor>
+          <spinCanFocus>no</spinCanFocus>			  		  		  
+          <spinColor>ffffffff</spinColor>		  
+		  		  		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>
+		<textcolor>ffffffff</textcolor>
+		<textcolor2>ffffffff</textcolor2>
+		 <colordiffuse>ffffffff</colordiffuse>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <onleft>7307101</onleft>
+          <onright>7307101</onright>		  		  
+        <posX>-13</posX>
+        <posY>19</posY>
+        <width>1320</width>
+        <height>720</height>
+        <spinPosX>1300</spinPosX>
+        <spinPosY>720</spinPosY>
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>		
+		<imageFolder>-</imageFolder> 		
+<!--		<imageFolderFocus>cd_glass_frame.png</imageFolderFocus> 		-->
+<imageFolderFocus>-</imageFolderFocus> 		
+        <textureWidth>130</textureWidth>
+        <textureHeight>130</textureHeight>
+		<itemWidth>100</itemWidth>
+        <itemHeight>100</itemHeight>
+        <thumbWidth>100</thumbWidth>
+        <thumbHeight>100</thumbHeight>
+        <thumbPosX>15</thumbPosX>
+        <thumbPosY>15</thumbPosY>
+        <font>fontLowerCase13</font>
+        <suffix>|</suffix>
+        <textureWidthBig>176</textureWidthBig>
+        <textureHeightBig>170</textureHeightBig>
+        <itemWidthBig>146</itemWidthBig>
+        <itemHeightBig>140</itemHeightBig>
+        <thumbWidthBig>146</thumbWidthBig>
+        <thumbHeightBig>140</thumbHeightBig>
+        <thumbPosXBig>15</thumbPosXBig>
+        <thumbPosYBig>15</thumbPosYBig>
+        <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>yes</enableFocusZoom>
+        <unfocusedAlpha>160</unfocusedAlpha>
+		<scrollOffset>1</scrollOffset>			
+		  <zoomXPixels>30</zoomXPixels>
+	      <zoomYPixels>30</zoomYPixels>	
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <id>50</id>
+                    <onleft>7307101</onleft>
+          <onright>7307101</onright>
+          <onup>7307101</onup>
+          <ondown>7307101</ondown>
+          <posX>26</posX>
+          <posY>513</posY>
+          <width>1280</width>
+          <spinPosY>1300</spinPosY>
+          <spinPosX>1218</spinPosX>
+          <thumbWidth>140</thumbWidth>
+          <thumbHeight>140</thumbHeight>
+          <thumbPosX>7</thumbPosX>
+          <thumbPosY>7</thumbPosY>
+          <itemWidth>179</itemWidth>
+          <itemHeight>154</itemHeight>
+          <textureWidth>154</textureWidth>
+          <textureHeight>154</textureHeight>	  
+		  <imageFolderFocus>picture_frame.png</imageFolderFocus> 
+          <frame>picture_frame.png</frame>
+          <frameFocus>picture_frame.png</frameFocus>
+          <thumbs></thumbs>
+          <InfoImage></InfoImage>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>	
+          <thumbAnimation effect="zoom" start="100,100" end="130,130" time="0">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="130,130" end="100,100" time="0">unfocus</thumbAnimation>
+          <thumbAnimation effect="slide" end="0,-12" time="0">focus</thumbAnimation>
+          <thumbAnimation effect="slide" end="0,0" time="0">unfocus</thumbAnimation>				
+<thumbAnimation effect="rotatex" start="0" end="3" center="720,0" tween="back" ease="easeout" time="0" reversible="false">focus</thumbAnimation>		  
+<thumbAnimation effect="rotatex" start="3" end="0" center="720,0" tween="back" ease="easeout" time="0" reversible="false">unfocus</thumbAnimation>		  
+          <scrollOffset>3</scrollOffset>
+        </control>
+        <control>
+          <description>playlist listcontrol</description>
+          <type>playlistcontrol</type>
+          <id>50</id>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <scrollOffset>3</scrollOffset>
+          <spinPosX>1249</spinPosX>
+          <spinPosY>690</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+        </control>
+      </control>
+    </control>
+    
+   
+    
+  </controls>
+</window>

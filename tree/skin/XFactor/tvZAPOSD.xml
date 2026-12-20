@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+        <id>3007</id>
+        <defaultcontrol>213</defaultcontrol>
+          <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#percentage:#percentage</define>
+	<define>#currentremaining:#currentremaining (#TV.View.stop)</define>
+	<define>#currentplaytime:#TV.View.start</define>
+        <controls>
+                
+                <control>
+                        <description>background</description>
+                        <type>image</type>
+                        <id>300</id>
+      <posX>0</posX>
+      <posY>510</posY>
+      <width>1280</width>
+      <height>210</height>
+      <texture>osdbackground.png</texture>
+<!--<animation effect="fade" time="300" reversible="true">VisibleChange</animation>	  -->
+                </control>
+                <control>
+                        <description>TV Logo</description>
+                        <type>image</type>
+                        <id>10</id>
+						<posX>100</posX>
+						<posY>524</posY>
+                        <width>90</width>
+                        <height>90</height>
+                        <texture flipY="true" diffuse="diffusemirrorwide.png">#TV.View.thumb</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+						<centered>yes</centered>
+<!--                        <animation effect="fade" time="300" reversible="true">VisibleChange</animation>	  -->
+                </control>
+				
+								                <control>
+                        <description>Progress Bar Background</description>
+                        <type>image</type>
+						<posX>99</posX>
+						<posY>652</posY>
+						<width>1080</width>
+						<height>30</height>
+                        <texture>osdprogressback.png</texture>
+                        <keepaspectratio>no</keepaspectratio>
+<!--						<animation effect="fade" time="300" reversible="true">VisibleChange</animation>	-->
+                </control>					
+
+				
+                <control>
+                        <description>TV Progress Bar</description>
+                        <type>tvprogress</type>
+                        <id>1</id>
+						<posX>88</posX>
+						<posY>655</posY>
+						<width>1110</width>
+						<height>25</height>
+                        <!--<toptexture>osd_progress_indicatorTV.png</toptexture>  -->
+                        <TextureOffsetY>16</TextureOffsetY>
+                        <bottomtexture>-</bottomtexture>
+                        <texturetick>-</texturetick>
+                        <lefttexture>-</lefttexture>
+                        <midtexture>-</midtexture>
+                        <righttexture>-</righttexture>
+                        <logotexture>-</logotexture>
+                        <fillbackgroundtexture>-</fillbackgroundtexture>
+                        <fillbgxoff>17</fillbgxoff>
+                        <fillbgyoff>11</fillbgyoff>
+                        <filltexture1>osdprogressmid_high.png</filltexture1>
+                        <filltexture2>osdprogressmid_high.png</filltexture2>
+                        <filltexture3>osdprogressmid_high.png</filltexture3>
+                        <fillheight>13</fillheight>
+                        <label>#TV.Record.percent1</label>
+                        <label1>#TV.Record.percent2</label1>
+                        <label2>#TV.Record.percent3</label2>
+                        <font>font10</font>
+                        <textcolor>ff888888</textcolor>
+                </control>
+				                
+                <control>
+                        <description>Start Time Info</description>
+                        <type>label</type>
+                        <id>101</id>
+						<posX>110</posX>
+						<posY>671</posY>
+                        <label>#currentplaytime</label>
+                        <align>left</align>
+                        <font>font12</font>
+                        <textcolor>ff888888</textcolor>
+                </control>
+                <control>
+                        <description>End Time Info</description>
+                        <type>label</type>
+                        <id>102</id>
+						<posX>1165</posX>
+						<posY>671</posY>
+                        <label>#currentremaining</label>
+                        <align>right</align>
+                        <font>font12</font>
+                        <textcolor>ff888888</textcolor>
+                </control>
+                <control>
+                        <description>Channel Name</description>
+                        <id>35</id>
+                        <type>label</type>
+						<posX>200</posX>
+					    <posY>524</posY>
+					    <width>645</width>
+						<font>font14</font>     
+						<textcolor>ff99CCCC</textcolor>
+                        <label>#TV.View.channel</label>
+                </control>
+               <control>
+                        <description>On tv NOW label</description>
+                        <id>0</id>
+                        <type>label</type>
+                        <width>215</width>
+                        <posX>200</posX>
+                        <posY>544</posY>
+                        <font>font11</font>
+						<label>789</label>
+                        <textcolor>ff99CCCC</textcolor>
+                </control>					
+                <control>
+                        <description>On tv NOW</description>
+                        <id>36</id>
+                        <type>textbox</type>
+                        <width>645</width>
+						<height>20</height>
+                        <posX>420</posX>
+                        <posY>544</posY>
+                        <font>font11</font>
+						<label>#TV.View.title</label>
+                        <textcolor>ffFFFFFF</textcolor>
+                </control>	
+                <control>
+                        <description>On tv Next label</description>
+                        <id>0</id>
+                        <type>label</type>
+                        <width>215</width>
+                        <posX>200</posX>
+                        <posY>560</posY>
+                        <font>font11</font>
+						<label>790</label>
+                        <textcolor>ff99CCCC</textcolor>
+                </control>								
+                <control>
+                        <description>On tv NEXT</description>
+                        <id>37</id>
+                        <type>textbox</type>
+                        <width>645</width>
+						<height>20</height>
+                        <posX>420</posX>
+                        <posY>560</posY>
+                        <font>font11</font>
+						<label>#TV.Next.title</label>
+                        <textcolor>ffffffff</textcolor>
+                </control>	
+                <control>
+                        <description>On tv Zap label</description>
+                        <id>0</id>
+                        <type>label</type>
+                        <width>215</width>
+                        <posX>200</posX>
+                        <posY>576</posY>
+                        <font>font11</font>
+						<label>938</label>
+                        <textcolor>ff99CCCC</textcolor>
+                </control>								
+                <control>
+                        <description>On tv Zap</description>
+                        <id>37</id>
+                        <type>textbox</type>
+                        <width>645</width>
+						<height>20</height>
+                        <posX>420</posX>
+                        <posY>576</posY>
+                        <font>font11</font>
+						<label>#TV.Next.title</label>
+                        <textcolor>ffffffff</textcolor>
+                </control>					
+				
+				
+<!--                <control>
+                        <description>Plot</description>
+                        <type>textboxscrollup</type>
+                        <id>38</id>
+      <posX>200</posX>
+      <posY>590</posY>
+      <width>805</width>
+      <height>62</height>
+	  <textcolor>ffFFFFFF</textcolor>                        
+                        <label>#TV.View.description</label>
+                        <font>fontLowerCase13</font>
+                </control>				-->
+				
+                <control>
+                        <description>rec background</description>
+                        <type>image</type>
+                        <id>0</id>
+					     <posX>80</posX>
+					     <posY>20</posY>
+					      <width>92</width>
+					      <height>33</height>
+                        <texture>diffusemirrorwide.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+						<visible>Control.HasThumb(39)</visible>
+<!--						<animation effect="fade" time="400" reversible="true">VisibleChange</animation>	-->
+                </control>					
+				                <control>
+                        <description>rec logo</description>
+                        <type>image</type>
+                        <id>39</id>
+					     <posX>80</posX>
+					     <posY>20</posY>
+					      <width>92</width>
+					      <height>33</height>
+                        <texture>RecordingIndicator.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                </control>
+				
+		    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>594</posX>
+      <posY>650</posY>
+      <width>93</width>
+      <height>48</height>
+      <texture>xfactor_clock.png</texture>
+<!--	  <animation effect="fade" time="300" reversible="true">VisibleChange</animation>	-->
+    </control>
+		<control>
+            <description>Time</description>
+            <type>label</type>
+            <id>0</id>
+			<posX>0</posX>
+			<posY>671</posY>
+			<width>1280</width>
+			<height>25</height>
+			<align>center</align>
+			<font>xfactorTC12</font>
+			<label>#time</label>			
+<!--			<animation effect="fade" time="300" reversible="true">VisibleChange</animation>	-->
+		</control>					
+        </controls>
+</window>

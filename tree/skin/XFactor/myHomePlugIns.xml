@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>34</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>
+    <control>
+  <description>BACKGROUND 7</description>
+  <id>0</id>
+  <type>multiimage</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <imagepath>pictures</imagepath>
+  <timeperimage>30000</timeperimage>
+  <fadetime>800</fadetime>
+  <loop>yes</loop>
+  <randomize>True</randomize>
+</control>
+
+ 
+    <control>
+      <description>Menu Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>10</posX>
+      <posY>365</posY>
+      <width>450</width>
+      <height>290</height>
+      <texture>dialog_550_247.png</texture>
+    </control>
+	
+    <control>
+      <description>GFX-Heading "menu" text label</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>60</posX>
+      <posY>395</posY>
+      <width>395</width>
+      <label>myPlugins</label>
+      <font>xfactorTC14</font>
+      <textcolor>White</textcolor>
+	  <align>left</align>	  
+    </control>		
+	    
+    <control>
+      <description>Menu</description>
+      <type>menu</type>
+      <id>50</id>
+      <posX>60</posX>
+      <posY>440</posY>
+      <width>350</width>
+      <textcolor>ffffffff</textcolor>
+      <textColorNoFocus>ff505050</textColorNoFocus>
+      <dimColor>ffffffff</dimColor>
+      <buttonTextXOff>0</buttonTextXOff>
+      <buttonTextYOff>0</buttonTextYOff>
+      <buttonOffset>0</buttonOffset>
+      <buttonFont>font18</buttonFont>
+      <buttonHeight>30</buttonHeight>
+      <spaceBetweenButtons>5</spaceBetweenButtons>
+      <numberOfButtons>5</numberOfButtons>
+      <textureButtonFocus>-</textureButtonFocus>
+      <textureButtonNoFocus>-</textureButtonNoFocus>
+      <hoverX>0</hoverX>
+      <hoverY>0</hoverY>
+      <hoverWidth>1280</hoverWidth>
+      <hoverHeight>720</hoverHeight>
+      <hoverKeepAspectratio>yes</hoverKeepAspectratio>
+      <scrollTime>120</scrollTime>
+      <scrollTimeMin>50</scrollTimeMin>
+      <textureBackground>-</textureBackground>
+      <onleft>91111</onleft>
+      <onright>91111</onright>
+    </control>
+    	    
+<control>
+  <description>feed button</description>
+  <type>button</type>
+  <id>91111</id>
+  <width>24</width>
+  <height>24</height>
+  <posY>696</posY>
+  <posX>1</posX>
+  <hyperlink>16001</hyperlink>
+  <textureFocus>rss_image_focus.png</textureFocus>
+  <textureNoFocus>rss_image_nofocus.png</textureNoFocus>
+  <onup>50</onup>
+  <ondown>50</ondown>
+  <onleft>50</onleft>
+  <onright>50</onright>
+  <visible>plugin.isenabled(InfoService)+string.contains(#infoservice.feed.enabled,TRUE)</visible>
+</control>
+ 
+<control>
+  <description>RSS Items</description>
+  <type>fadelabel</type>
+  <id>0</id>
+  <width>1285</width>
+  <height>50</height>
+  <posY>696</posY>
+  <posX>35</posX>	
+  <font>xfactorTC12</font>
+  <textcolor>FFFFFFFF</textcolor>
+  <label>#infoservice.feed.titles</label>
+  <visible>plugin.isenabled(InfoService)+string.contains(#infoservice.feed.enabled,TRUE)</visible>
+</control>
+ 
+<control>
+  <description>RSS Overlay</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>0</posX>
+  <posY>695</posY>
+  <width>1280</width>
+  <height>25</height>
+  <texture>rss_overlay.png</texture>
+  <visible>plugin.isenabled(InfoService)+string.contains(#infoservice.feed.enabled,TRUE)</visible>
+</control>
+
+	
+    <!-- imports -->
+<import>common.time.xml</import>	   
+ 
+ 
+<import>common.overlay.basichome.xml</import>
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

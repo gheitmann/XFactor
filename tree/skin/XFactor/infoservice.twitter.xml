@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>16003</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>    
+
+	
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+    </control>	
+
+    <control>
+      <description>Channel name label</description>
+      <type>label</type>
+      <id>12</id>
+      <posX>700</posX>
+      <posY>90</posY>
+      <label>InfoService - Twitter</label>
+      <font>xfactorTC14</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+    </control>
+	
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+		<posX>470</posX> 
+		<posY>1</posY> 
+		<font>font12</font> 
+		<align>right</align> 
+		<textcolor>ffffffff</textcolor> 
+      <label>#infoservice.twitter.itemcount</label>
+    </control>
+
+		<control>
+			<description>Feed Item Logo</description>
+			<type>image</type>
+			<id>101</id>
+			<posX>31</posX>
+			<posY>171</posY>
+			<width>388</width>
+			<height>223</height>
+			<texture>#infoservice.twitter.selected.userpicture</texture>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+		
+			    <control>
+      <description>Bg Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>170</posY>
+      <width>390</width>
+      <height>225</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">cdframe_rounded.png</texture> 
+    </control>
+	
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>32</posX>
+      <posY>405</posY>
+      <width>650</width>
+      <font>xfactorTC12</font>
+      <label>#infoservice.twitter.selected.username</label>
+      <align>left</align>
+    </control>
+	
+		
+		      <control>
+        <description>Chosen Story description</description>
+        <type>textboxscrollup</type>
+        <id>506</id>
+        <posX>32</posX>
+        <posY>430</posY>
+        <width>650</width>
+        <height>250</height>
+        <label>-</label>
+        <seperator>----------------------------------------------------------------------------------------------</seperator>
+        <font>fontLowerCase13</font>
+        <textcolor>FFFFFFFF</textcolor>
+		<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+		<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>
+      </control>
+		
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>				
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <posX>600</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+        <layout>StackLayout(2,Horizontal)</layout>
+        <control>
+          <description>Refresh Button</description>
+          <type>button</type>
+          <id>2</id>
+          <label>184</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>180</width>
+		  <textYOff>0</textYOff>
+          <onleft>5</onleft>
+		  <onright>4</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>RSS feed select</description>
+          <type>button</type>
+          <id>4</id>
+          <label>706</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>220</width>
+		  <textYOff>0</textYOff>
+          <onleft>2</onleft>
+		  <onright>5</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+		<control>
+          <description>All feeds</description>
+          <type>button</type>
+          <id>5</id>
+          <label>Show all feeds on home</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>4</onleft>
+		  <onright>2</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+      </control>
+    </control>
+
+	
+      <control>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <id>50</id>
+        <posY>120</posY>
+        <posX>700</posX>
+		  <height>600</height>
+		  <width>560</width>	
+          <onleft>2</onleft>
+          <onright>2</onright>
+		  <textureHeight>50</textureHeight>
+		  <font>fontLowerCase13</font>
+          <font2>fontLowerCase13</font2>		  
+		  <font3>fontLowerCase13</font3>	
+    <IconXOff>12</IconXOff>
+    <IconYOff>4</IconYOff>
+	    <itemWidth>44</itemWidth>
+    <itemHeight>44</itemHeight>
+		<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>		  
+          <spinPosX>950</spinPosX>
+          <spinPosY>700</spinPosY>
+		  <textXOff>22</textXOff>
+		  <textYOff>0</textYOff>
+		  <textXOff2>500</textXOff2>
+		  <textYOff2>0</textYOff2>	
+		  <textXOff3>500</textXOff3>
+		  <textYOff3>0</textYOff3>		  
+          <spinAlign>Right</spinAlign>
+		  <spinColor>ffcccccc</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+		  		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>
+      </control>
+
+
+
+	
+	<!--<import>common.overlays.xml</import>-->	
+	<import>common.time.xml</import>
+			    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>570</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

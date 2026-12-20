@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9132</id>
+  <defaultcontrol>50</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:SVT Play</define>
+  <define>#header.hover:hover_my tv series.png</define>
+  <define>#currentmodule:SVT Play</define>
+  <controls>
+
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>tvgemist_bg.png</texture>
+			<visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+		</control>
+		
+	    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+      <visible>facadeview.smallicons|facadeview.largeicons</visible>
+    </control>	
+		
+		
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>10</defaultcontrol>
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>			
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <posX>360</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+        <layout>StackLayout(2,Horizontal)</layout>	
+
+        <control>
+          <description>View-As</description>
+          <type>button</type>
+          <id>10</id>
+          <label>101</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>200</width>
+		  <textYOff>0</textYOff>
+          <onleft>23</onleft>
+		  <onright>20</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+
+        <control>
+          <type>button</type>
+          <id>20</id>
+          <label>Start</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>90</width>
+		  <textYOff>0</textYOff>
+          <onleft>10</onleft>
+		  <onright>21</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Latest news</description>
+          <type>button</type>
+          <id>21</id>
+          <label>Senaste nyheterna</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>240</width>
+		  <textYOff>0</textYOff>
+          <onleft>20</onleft>
+		  <onright>22</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Latest sports</description>
+          <type>button</type>
+          <id>22</id>
+          <label>Senaste sport</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <width>200</width>
+		  <textYOff>0</textYOff>
+          <onleft>21</onleft>
+		  <onright>23</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+        <control>
+          <description>Latest weather</description>
+          <type>button</type>
+          <id>23</id>
+          <label>Senaste väder</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>22</onleft>
+		  <onright>10</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        </control>
+      </control>
+    </control>
+    
+    
+    <!--            :: LIST VIEW ::            -->
+    
+		<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>220</posX>
+	  <posY>260</posY>
+	  <width>415</width>
+	  <height>250</height>
+	  <texture>LCD.png</texture>	  
+	  <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+	</control>	  	
+	
+    <control>
+      <type>image</type>
+      <description>SVT Play logo</description>
+      <id>0</id>
+      <posX>46</posX>
+      <posY>280</posY>
+      <width>141</width>
+      <height>203</height>
+      <texture>svtplay.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>	
+
+    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>240</posX>
+      <posY>280</posY>
+      <width>376</width>
+      <height>211</height>
+	  <keepaspectratio>no</keepaspectratio>
+      <texture>#selectedthumb</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+
+    <control>
+      <description>video preview window</description>
+      <type>videowindow</type>
+      <id>0</id>
+      <posX>240</posX>
+      <posY>280</posY>
+      <width>376</width>
+      <height>211</height>
+	  <keepaspectratio>no</keepaspectratio>
+      <textureFocus>-</textureFocus>	 
+      <visible>![facadeview.smallicons|facadeview.largeicons]+player.hasmedia</visible>
+    </control>	
+	
+    <control>
+      <description>Selected Item Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>220</posX>
+      <posY>520</posY>
+      <width>615</width>
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+
+			<control>
+      <description>White line separator </description>
+      <type>image</type>
+      <id>0</id>
+      <posX>220</posX>
+      <posY>545</posY>
+      <width>615</width>
+      <height>7</height>
+	  <texture>white_separator_line.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>	
+	
+	
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>220</posX>
+      <posY>560</posY>
+      <width>615</width>
+      <height>140</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>fontLowerCase13</font>
+      <label>#plot</label>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+
+
+    <!--            :: ICON VIEWS ::            -->
+    
+		    <control>
+      <description>Selected Item Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>681</posY>
+	  <width>1366</width>
+	  <align>center</align>
+	  <textcolor>ff333333</textcolor>    
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>	
+	    
+	
+
+    <!--            :: FACADE VIEW ::               -->
+
+    <control>
+      <type>facadeview</type>
+      <id>50</id>
+      <control>
+        <description>Movie List</description>
+        <type>listcontrol</type>
+        <id>50</id>
+        <onleft>20</onleft>
+        <onright>20</onright>
+        <posY>220</posY>
+        <posX>859</posX>
+        <height>500</height>
+        <width>390</width>
+          <spinPosX>1249</spinPosX>
+          <spinPosY>690</spinPosY>
+        <textXOff>16</textXOff>
+		<textYOff>0</textYOff>
+<!--		<textureFocus>selected_in_list.png</textureFocus> 
+        <textureNoFocus>unselected_in_list.png</textureNoFocus> -->
+		        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+		<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>
+		<spinCanFocus>no</spinCanFocus>
+		<font>fontLowerCase14</font>	
+	    <textureHeight>30</textureHeight> 	
+		<textcolor>D8D8BF</textcolor>	
+		<textcolor>ffffffff</textcolor>
+		<selectedColor>ffffffff</selectedColor>	
+      </control>
+      <control>
+        <description>Thumbnail Panel</description>
+        <type>thumbnailpanel</type>
+        <id>50</id>
+         <onleft>20</onleft>
+          <onright>20</onright>
+        <posX>-20</posX>
+        <posY>10</posY>
+        <width>1320</width>
+        <height>700</height>
+        <spinPosX>2100</spinPosX>
+        <spinPosY>720</spinPosY>
+<!--        <spinColor>ffcccccc</spinColor>-->
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>		
+		<imageFolder>-</imageFolder> 		
+		<imageFolderFocus>cd_glass_frame.png</imageFolderFocus> 		
+        <textureWidth>130</textureWidth>
+        <textureHeight>130</textureHeight>
+		<itemWidth>100</itemWidth>
+        <itemHeight>100</itemHeight>
+        <thumbWidth>100</thumbWidth>
+        <thumbHeight>100</thumbHeight>
+        <thumbPosX>15</thumbPosX>
+        <thumbPosY>15</thumbPosY>
+        <font>fontLowerCase13</font>
+        <suffix>|</suffix>
+        <textureWidthBig>200</textureWidthBig>
+        <textureHeightBig>200</textureHeightBig>
+        <itemWidthBig>160</itemWidthBig>
+        <itemHeightBig>160</itemHeightBig>
+        <thumbWidthBig>160</thumbWidthBig>
+        <thumbHeightBig>160</thumbHeightBig>
+        <thumbPosXBig>20</thumbPosXBig>
+        <thumbPosYBig>20</thumbPosYBig>
+        <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>yes</enableFocusZoom>
+        <unfocusedAlpha>200</unfocusedAlpha>
+      </control>
+    </control>
+    
+    <control>
+      <description>Media Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1113</posX>
+      <posY>684</posY>
+      <width>159</width>
+      <height>28</height>
+      <texture>mediacountbackground.png</texture>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+    
+    <control>
+      <description>Media Count Label</description>
+      <type>label</type>
+      <label>30009:</label>
+      <id>0</id>
+      <posX>1123</posX>
+      <posY>683</posY>
+      <font>font14</font>
+      <textcolor>ff909090</textcolor>
+      <visible>![facadeview.smallicons|facadeview.largeicons]</visible>
+    </control>
+    
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+	    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>340</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	  <visible>Control.IsVisible(50)</visible>
+    </control>	
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

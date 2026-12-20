@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+  
+		<control>
+			<description>DUMMY CONTROLL FOR FANART HANDLER IS SCRAPING VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919280</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+			<visible>no</visible>
+		</control> 	
+		
+		<control>
+			<description>Scraping Header Shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>541</posX>
+			<posY>189</posY>
+			<width>200</width>
+			<textcolor>90000000</textcolor>
+			<!--<textcolor>ff000000</textcolor>-->
+			<font>fontLowerCase14</font>
+			<label>scraping fanart</label>
+			<align>center</align>
+			<visible>control.isvisible(91919280)</visible>
+		</control>
+		
+		<control>
+			<description>Scraping Header</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>540</posX>
+			<posY>188</posY>
+			<width>200</width>
+			<textcolor>90ffffff</textcolor>
+			<!--<textcolor>ffffffff</textcolor>-->
+			<font>fontLowerCase14</font>
+			<label>scraping fanart</label>
+			<align>center</align>
+			<visible>control.isvisible(91919280)</visible>
+		</control>
+		<control>
+			<description>music background image</description>
+			<id>0</id>
+			<type>multiimage</type>
+			<posX>592</posX>
+			<posY>80</posY>
+			<width>96</width>
+			<height>96</height>
+			<imagepath>../FanartHandler</imagepath>
+			<timeperimage>150</timeperimage>
+			<fadetime>20</fadetime>
+			<loop>yes</loop>
+			<randomize>no</randomize>
+			<visible>control.isvisible(91919280)</visible>
+		</control>				
+	
+		<control>
+			<description>Scraping Percent Complete Shadow</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>593</posX>
+			<posY>129</posY>
+			<width>96</width>
+			<textcolor>90000000</textcolor>
+			<!--<textcolor>ff000000</textcolor>-->
+			<font>font14</font>
+			<label>#fanarthandler.scraper.percent.completed %</label>
+			<align>center</align>
+			<visible>control.isvisible(91919280)</visible>
+		</control>
+		
+		<control>
+			<description>Scraping Percent Complete</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>592</posX>
+			<posY>128</posY>
+			<width>96</width>
+			<textcolor>90ffffff</textcolor>
+			<!--<textcolor>ffffffff</textcolor>-->
+			<font>font14</font>
+			<label>#fanarthandler.scraper.percent.completed %</label>
+			<align>center</align>
+			<visible>control.isvisible(91919280)</visible>
+		</control>
+	
+	</controls>
+	
+</window>

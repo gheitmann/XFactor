@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>8212180</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>   
+
+    <!-- Background image BEGIN -->
+    <control>
+      <description>music background image</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <imagepath>music</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>800</fadetime>
+      <loop>yes</loop>
+      <randomize>True</randomize>   
+      <visible>!control.isvisible(91919294)</visible>
+	  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+	  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+	  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+	  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+    </control>  
+   
+    <!-- Background images END -->
+    
+    <!-- Dialog window background BEGIN -->
+    <control>
+      <description>Login dialog window background</description>
+      <id>1</id>
+      <type>image</type>
+      <posX>390</posX>
+      <posY>160</posY>
+      <width>500</width>
+      <height>400</height>
+      <texture>spotymp/login_bg.png</texture>  
+    </control>
+    <!--  Dialog window background END -->
+    
+    <control>
+      <description>Username label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>440</posX>
+      <posY>230</posY>
+      <label>Username</label>
+      <textcolor>ff99CCCC</textcolor>
+      <font>font12</font>
+    </control>
+
+    <control>
+      <description>Username text button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>440</posX>
+      <posY>260</posY>
+      <width>400</width>
+      <textureFocus>spotymp/text_input_focus.png</textureFocus>
+      <textureNoFocus>spotymp/text_input_no_focus.png</textureNoFocus>
+      <textcolor>ff000000</textcolor>
+      <textcolorNoFocus>ff000000</textcolorNoFocus>
+    </control>
+
+    <control>
+      <description>Password label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>440</posX>
+      <posY>320</posY>
+      <label>Password</label>
+      <textcolor>ff99CCCC</textcolor>
+      <font>font12</font>
+    </control>
+
+    <control>
+      <description>Password text button</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>440</posX>
+      <posY>350</posY>
+      <width>400</width>
+      <textureFocus>spotymp/text_input_focus.png</textureFocus>
+      <textureNoFocus>spotymp/text_input_no_focus.png</textureNoFocus>
+      <textcolor>ff000000</textcolor>
+      <textcolorNoFocus>ff000000</textcolorNoFocus>
+    </control>
+
+    <control>
+      <description>remember me checkbox</description>
+      <type>checkmark</type>
+      <id>12</id>
+      <posX>440</posX>
+      <posY>440</posY>
+      <disabledcolor>ff99CCCC</disabledcolor>
+      <align>right</align>
+      <label>Remember me</label>
+      <ondown>13</ondown>
+      <font>font12</font>
+      <MarkHeight>40</MarkHeight> 
+      <MarkWidth>40</MarkWidth>
+    </control>
+
+    <control>
+      <description>sign in button</description>
+      <type>button</type>
+      <id>13</id>
+      <posX>700</posX> <!-- 840 - w -->
+      <posY>433</posY>
+      <width>140</width>
+      <height>40</height>  
+      <label>Sign in</label>
+      <onup>12</onup>
+      <ondown>10</ondown>
+      <font>font12</font>
+      <textXOff>25</textXOff>
+      <textcolor>ffffffff</textcolor>
+      <textcolorNoFocus>ff99CCCC</textcolorNoFocus>
+    </control>
+
+  </controls>
+  <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

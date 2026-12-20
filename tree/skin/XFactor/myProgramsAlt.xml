@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>63228713</id>
+  <defaultcontrol>2</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>onlinevids_bg.png</texture>
+			<visible>facadeview.list</visible>
+		</control>
+		
+<control>
+  <description>GAMES BACKGROUND</description>
+  <id>1214</id>
+  <type>multiimage</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <imagepath>games</imagepath>
+  <timeperimage>30000</timeperimage>
+  <fadetime>800</fadetime>
+  <loop>yes</loop>
+  <randomize>True</randomize>
+    <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+  </control>		
+		    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movpic_tv_overlay_filmstrip.png</texture>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+    </control>	
+    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>		
+			    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>bottom_overlay.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>	
+
+    <control>
+      <description>Screenshot</description>
+      <type>image</type>
+      <id>6</id>
+      <posX>322</posX>
+      <posY>415</posY>
+      <width>174</width>
+      <height>246</height>
+      <texture />
+      <align>center</align>
+      <keepaspectratio>no</keepaspectratio>
+	  <visible>facadeview.list</visible>
+    </control>
+  
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>297</posX>
+      <posY>407</posY>
+      <width>211</width>
+      <height>266</height>
+      <texture>dvdframe.png</texture>
+	  <visible>facadeview.list</visible>
+    </control>	
+	
+			<control>
+			<description>Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+      <posX>299</posX>
+      <posY>675</posY>
+	  <width>400</width>	  
+	  <align>left</align>
+	  <textcolor>ffffffff</textcolor>    
+      <font>xfactorTC14</font>
+			<label>#selecteditem</label>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>facadeview.list</visible>
+		</control>
+		
+			<control>
+			<description>Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+      <posX>0</posX>
+      <posY>675</posY>
+      <width>1366</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>xfactorTC14</font>
+	  <align>center</align>	 
+			<label>#selecteditem</label>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!facadeview.list</visible>
+		</control>		
+  
+  
+    <control>
+      <description>group element</description>
+      <type>group</type>
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	
+              <posX>400</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+        <layout>StackLayout(2,Horizontal)</layout>
+      <control>
+        <description>View-As</description>
+        <type>button</type>
+        <id>2</id>
+        <label>100</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>4</onleft>
+		  <onright>3</onright>
+          <onup>50</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <description>Sort</description>
+        <type>sortbutton</type>
+        <id>3</id>
+        <label>103</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>2</onleft>
+		  <onright>4</onright>
+        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+       <control>
+        <description>Switch View</description>
+        <type>button</type>
+        <id>4</id>
+        <label>457</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>3</onleft>
+		  <onright>5</onright>
+          <onup>3</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      <control>
+        <description>Reimport</description>
+        <type>button</type>
+        <id>5</id>
+        <label>Reimport</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>4</onleft>
+		  <onright>2</onright>
+          <onup>4</onup>
+		  <ondown>50</ondown>
+		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+    </control>
+
+    <import>common.facade.programs.xml</import>
+    <import>common.time.xml</import>
+	    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>380</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	  <visible>Control.IsVisible(50)</visible>
+    </control>	
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

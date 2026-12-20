@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>730718</id>
+  <defaultcontrol>51</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#usePlayFanart:Yes</define>
+  <controls>
+	
+	<control>
+		<description>DUMMY CONTROLL FOR IS PLAYING CONDITION</description>
+		<type>label</type>
+		<id>100</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1</width>	
+		<visible>no</visible>
+	</control>
+	
+    <control>
+		<description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+		<type>label</type>
+		<id>91919295</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1</width>
+	</control>	
+  
+    <control>
+		<description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+		<type>label</type>
+		<id>91919296</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1</width>
+	</control>
+	
+    <control>
+		<description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+		<type>label</type>
+		<id>91919294</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1</width>
+	</control>	  
+      
+	<control>
+		<description>music background image</description>
+		<id>0</id>
+		<type>multiimage</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<imagepath>music</imagepath>
+		<timeperimage>30000</timeperimage>
+		<fadetime>800</fadetime>
+		<loop>yes</loop>
+		<randomize>True</randomize>		
+		<visible>!control.isvisible(91919294)</visible>
+		<animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+		<animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+		<animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+	</control>	
+	
+	<control>
+		<description>FANART BACKGROUND 1</description>
+		<id>897686</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<zoom>yes</zoom>
+		<texture>#fanarthandler.music.backdrop1.play</texture>  
+		<visible>control.isvisible(91919295)+control.isvisible(91919294)</visible>	
+		<animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>
+	
+	<control>
+		<description>FANART BACKGROUND 2</description>
+		<id>897687</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<zoom>yes</zoom>
+		<texture>#fanarthandler.music.backdrop2.play</texture>  
+		<visible>control.isvisible(91919296)+control.isvisible(91919294)</visible>
+		<animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+		<animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>	
+	
+	<control>
+		<description>Overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>music_now_playing_overlay.png</texture>		
+	</control>  	  
+	 	  
+    <control>
+		<description>Music Thumb Default</description>
+		<id>0</id>
+		<type>image</type>
+		<posX>18</posX>
+		<posY>480</posY>
+		<width>206</width>
+		<height>208</height>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<zoom>yes</zoom>
+		<texture>nothumb.png</texture>      
+		<visible>control.isvisible(100)+!Control.hasthumb(987896)</visible>
+    </control>
+	
+    <control>
+		<description>Music Thumb</description>
+		<id>987896</id>
+		<type>image</type>
+		<posX>18</posX>
+		<posY>480</posY>
+		<width>206</width>
+		<height>208</height>
+		<keepaspectratio>no</keepaspectratio>
+		<centered>yes</centered>
+		<zoom>yes</zoom>
+		<texture flipY="true" diffuse="Thumb_Mask.png">#mpgrooveshark.current.thumb</texture>     
+		<visible>control.isvisible(100)</visible>
+    </control>	
+	
+    <control>
+		<description>Frame Music</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>2</posX>
+		<posY>470</posY>
+		<width>234</width>
+		<height>229</height>
+		<texture>poster_frame_rounder_corners_flip.png</texture>	   
+		<visible>control.isvisible(100)</visible>	  
+    </control>		
+		
+	<control>
+		<type>fadelabel</type>
+		<description>Search Term Shadow</description>
+		<id>0</id>
+		<posX>701</posX>
+		<posY>461</posY>		
+		<width>450</width>
+		<height>26</height>
+		<label>Search Term: #mpgrooveshark.current.search</label>
+		<font>fontLowerCase18</font>	  	  
+		<textcolor>ff000000</textcolor>
+		<visible>Control.HasFocus(50)</visible>
+    </control>	
+		
+	<control>
+		<type>fadelabel</type>
+		<description>Search Term</description>
+		<id>0</id>
+		<posX>700</posX>
+		<posY>460</posY>		
+		<width>450</width>
+		<height>26</height>
+		<label>Search Term: #mpgrooveshark.current.search</label>
+		<font>fontLowerCase18</font>	  	  
+		<textcolor>ff99CCCC</textcolor>
+		<visible>Control.HasFocus(50)</visible>
+    </control>				
+		
+	<control>
+		<type>fadelabel</type>
+		<description>artist label shadow</description>
+		<id>0</id>
+		<posX>246</posX>
+		<posY>561</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#mpgrooveshark.current.artist</label>
+		<font>font32</font>	  
+		<textcolor>ff000000</textcolor>
+		<visible>control.isvisible(100)</visible>
+    </control>
+	
+    <control>
+		<type>fadelabel</type>
+		<description>artist label</description>
+		<id>0</id>
+		<posX>245</posX>
+		<posY>560</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#mpgrooveshark.current.artist</label>
+		<font>font32</font>	  
+		<textcolor>ffffffff</textcolor> 
+		<visible>control.isvisible(100)</visible>
+    </control>
+	
+	<control>
+		<type>fadelabel</type>
+		<description>album label shadow</description>
+		<id>0</id>
+		<posX>246</posX>
+		<posY>618</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#mpgrooveshark.current.album</label>
+		<font>fontLowerCase20</font>
+		<textcolor>ff000000</textcolor>
+		<visible>control.isvisible(100)</visible>
+    </control>	
+	
+    <control>
+		<type>fadelabel</type>
+		<description>album label</description>
+		<id>0</id>
+		<posX>245</posX>
+		<posY>617</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#mpgrooveshark.current.album</label>
+		<font>fontLowerCase20</font>
+		<textcolor>ffffffff</textcolor> 
+		<visible>control.isvisible(100)</visible>
+    </control>
+    
+	<control>
+		<type>fadelabel</type>
+		<description>track label shadow</description>
+		<id>0</id>
+		<posX>246</posX>
+		<posY>651</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#mpgrooveshark.current.title</label>
+		<font>fontLowerCase18</font>
+		<textcolor>ff000000</textcolor>
+		<visible>control.isvisible(100)</visible>
+    </control> 
+	
+	<control>
+		<type>fadelabel</type>
+		<description>track label</description>
+		<id>0</id>
+		<posX>245</posX>
+		<posY>651</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#mpgrooveshark.current.title</label>
+		<font>fontLowerCase18</font>
+		<textcolor>ffffffff</textcolor> 
+		<visible>control.isvisible(100)</visible>
+    </control> 			
+    
+	<control>
+		<type>fadelabel</type>
+		<description>playtime label shadow</description>
+		<id>0</id>
+		<posX>246</posX>
+		<posY>681</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#currentplaytime / #duration</label>
+		<font>fontLowerCase18</font>
+		<textcolor>ff000000</textcolor>
+		<visible>control.isvisible(100)</visible>
+    </control> 		
+	
+	<control>
+		<type>fadelabel</type>
+		<description>playtime label</description>
+		<id>0</id>
+		<posX>245</posX>
+		<posY>681</posY>
+		<width>445</width>
+		<height>26</height>
+		<label>#currentplaytime / #duration</label>
+		<font>fontLowerCase18</font>
+		<textcolor>ffffffff</textcolor> 
+		<visible>control.isvisible(100)</visible>
+    </control> 		
+	
+	<control>
+		<description>playlist label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>701</posX>
+		<posY>461</posY>
+		<width>512</width>
+		<label>136</label>
+		<textcolor>ff000000</textcolor>
+		<font>fontLowerCase18</font>
+		<visible>Control.HasFocus(51)</visible>
+    </control>		
+	
+	<control>
+		<description>playlist label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>700</posX>
+		<posY>460</posY>
+		<width>512</width>
+		<label>136</label>
+		<textcolor>ff99CCCC</textcolor>
+		<font>fontLowerCase18</font>
+		<visible>Control.HasFocus(51)</visible>
+    </control>	
+	
+    <control>
+      <description>dummy video preview window required for the plugin</description>
+      <type>videowindow</type>
+      <id>99</id>
+	  <posX>25</posX>
+	  <posY>17</posY>		
+      <width>2</width>
+      <height>2</height>
+      <textureFocus>-</textureFocus>	 
+	  <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered> 
+    </control>
+
+	<import>MPGrooveshark.facade.xml</import>
+	<import>common.time.xml</import>
+	
+<!--	<control>
+		<description>Menu backgroung</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1000</posX>
+		<posY>-2</posY>
+		<width>944</width>
+		<height>35</height>
+		<texture>clock_menu_bg.png</texture>
+	</control>-->
+		
+  </controls>
+  <animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+  <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+	
+</window>

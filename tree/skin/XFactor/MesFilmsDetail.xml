@@ -1,0 +1,542 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>7987</id>
+  <defaultcontrol>101</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+    
+    <control>
+      <type>image</type>
+      <description>BackGround</description>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      			<width>1280</width>
+      			<height>720</height>
+      <texture>background.png</texture>
+    </control>
+
+                <control>
+                	<description>fanart</description>
+                	<type>image</type>
+                	<id>1000</id>
+                	<posX>0</posX>
+                	<posY>0</posY>
+                	<colordiffuse>66ffffff</colordiffuse>
+                	<texture>#Fanart</texture>
+      			<width>1280</width>
+      			<height>720</height>
+            	</control>
+
+    <control>
+      <description>Movie Backdrop</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>movie_detail_bg.png</texture>
+<!--			<animation effect="fade" start="200" end="0" time="500">WindowClose</animation>
+			<animation effect="fade" start="0" end="100" time="350">VisibleChange</animation>-->
+	  <visible>!Control.IsVisible(50)</visible>
+	</control>	
+	<!--<control>
+		<description>Vignette</description>
+		<type>image</type>
+		<id>5001</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>vignette.png</texture>
+		<visible>!Control.IsVisible(50)</visible>
+	</control>				-->
+
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <id>27</id>
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	
+		        <posX>550</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+        <layout>StackLayout(2,Horizontal)</layout>
+      <control>
+        <type>button</type>
+        <description>Play</description>
+        <id>101</id>
+        <label>208</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>107</onleft>
+		  <onright>102</onright>
+          <onup>107</onup>
+		  <ondown>102</ondown>
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>		
+      </control>
+      <control>
+        <type>button</type>
+        <description>Back</description>
+        <id>102</id>
+        <label>712</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>101</onleft>
+		  <onright>107</onright>
+          <onup>101</onup>
+		  <ondown>107</ondown>
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>			
+      </control>
+      <control>
+        <type>button</type>
+        <description>Update</description>
+        <id>107</id>
+        <label>184</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+          <onleft>102</onleft>
+		  <onright>101</onright>
+          <onup>102</onup>
+		  <ondown>101</ondown>
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>			
+      </control>
+	  </control>
+
+    <control>
+      <type>image</type>
+      <description>thumb Logos ID 2001</description>
+      <id>2001</id>
+      <posX>80</posX>
+      <posY>650</posY>
+      <width>450</width>
+      <height>25</height>
+      <texture>#Logos_ID2001</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>2</spaceBetweenItems>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>thumb Logos ID 2002</description>
+      <id>2002</id>
+      <posX>80</posX>
+      <posY>650</posY>
+      <width>450</width>
+      <height>25</height>
+      <texture>#Logos_ID2002</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>2</spaceBetweenItems>
+      <visible>yes</visible>
+    </control>
+   
+ 
+    <control>
+      <description>MediaType Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>100</posY>
+      <label>#mediatype</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>Resolution Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>115</posY>
+      <label>#resolution</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>	
+    <control>
+      <description>VideoFormat Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>130</posY>
+      <label>#videoformat</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>VideoBitrate Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>145</posY>
+      <label>#videobitrate</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>AudioFormat Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>160</posY>
+      <label>#audioformat</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>AudioBitrate Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>175</posY>
+      <label>#audiobitrate</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>Framerate Value</description>
+      <type>fadelabel</type>
+      <id>2070</id>
+      <posX>1250</posX>
+      <posY>190</posY>
+      <label>#framerate</label>
+      <font>font10</font>
+      <align>right</align>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>	
+ 
+ 	    <control>
+      <description>Title Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>71</posY>
+	  <width>1280</width>
+	  <align>center</align>
+	  <textcolor>ff333333</textcolor>    
+      <font>font22</font>
+      <label>#Title</label>
+    </control>	
+	    <control>
+      <description>Title Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>70</posY>
+	  <width>1280</width>
+	  <align>center</align>
+	  <textcolor>ffFFFFFF</textcolor>      
+      <font>font22</font>
+      <label>#Title</label>
+    </control>	
+
+<control>
+      <description>White line separator video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>100</posX>
+      <posY>85</posY>
+      <width>1080</width>
+      <height>5</height>
+      <texture>white_line_fading.png</texture>
+    </control>
+	
+	
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>RELEASE DATE</label>
+      <id>0</id>
+      <posX>362</posX>
+      <posY>493</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>
+    </control>
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>#year</label>
+      <id>0</id>
+      <posX>520</posX>
+      <posY>493</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+<control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>runtime</label>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>493</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>
+    </control>
+    
+    <control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>#length</label>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>493</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>	
+    <control>
+      <description>genre title</description>
+      <type>label</type>
+      <label>GENRE</label>
+      <id>0</id>
+      <posX>362</posX>
+      <posY>513</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>
+    </control>
+    <control>
+      <description>genre below the movie title</description>
+      <type>label</type>
+      <label>#category</label>
+      <id>0</id>
+      <posX>520</posX>
+      <posY>513</posY>
+      <width>270</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+    <control>
+      <description>country title</description>
+      <type>label</type>
+      <label>country</label>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>513</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>
+    </control>
+    
+    <control>
+      <description>country value</description>
+      <type>label</type>
+      <label>#country</label>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>513</posY>
+      <width>310</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+
+    <control>
+      <description>director title</description>
+      <type>label</type> 
+      <label>director</label>
+      <id>0</id>
+      <posX>363</posX>
+      <posY>533</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>
+    </control>
+    
+    <control>
+      <description>director value</description>
+      <type>label</type>
+      <label>#director</label>
+      <id>0</id>
+      <posX>520</posX>
+      <posY>533</posY>
+      <width>270</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+	
+	    <control>
+      <description>actor title</description>
+      <type>label</type>
+      <label>actors</label>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>533</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>
+    </control>
+    
+    <control>
+      <description>actor value</description>
+      <type>label</type>
+      <label>#actors</label>
+      <id>0</id>
+      <posX>920</posX>
+      <posY>533</posY>
+      <width>310</width>
+      <font>font12</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+    <control>
+      <description>White line separator video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>363</posX>
+      <posY>558</posY>
+      <width>870</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+    </control>
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>363</posX>
+      <posY>570</posY>
+      <width>840</width>
+      <height>142</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>fontLowerCase13</font>
+      <label>#description</label>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>
+ 
+    <control>
+      <type>button</type>
+      <description>Image button</description>
+      <id>2000</id>
+      <posX>100</posX>
+      <posY>300</posY>
+      <width>190</width>
+      <height>100</height>
+      <onleft>1234</onleft>
+      <onright>1234</onright>
+      <texture>-</texture>
+    </control>
+
+	
+    <control>
+      <description>Default Cover Art</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>61</posX>
+      <posY>272</posY>
+      <width>269</width>
+      <height>383</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">defaultposter.png</texture>
+    </control>    
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>2024</id>
+      <posX>61</posX>
+      <posY>272</posY>
+      <width>269</width>
+      <height>383</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#picture</texture>
+    </control>
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>2023</id>
+      <posX>61</posX>
+      <posY>272</posY>
+      <width>269</width>
+      <height>383</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#picture</texture>
+    </control>	
+		<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>20</posX>
+      <posY>260</posY>
+      <width>328</width>
+      <height>413</height>
+      <texture>dvdframe.png</texture>	  
+    </control>	
+	
+	
+    <control>
+      <description>Video/Audio Format</description>
+      <type>fadelabel</type>
+      <id>2069</id>
+      <posX>155</posX>
+      <posY>630</posY>
+      <label>#format</label>
+      <font>font10</font>
+      <width>200</width>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>Video/Audio Format with video playing</description>
+      <type>fadelabel</type>
+      <id>1034</id>
+      <posX>100</posX>
+      <posY>680</posY>
+      <label>#item3</label>
+      <font>font10</font>
+      <width>200</width>
+      <textcolor>ffc0c0c0</textcolor>
+      <disabledcolor>ffc0c0c0</disabledcolor>
+    </control>
+    <control>
+      <description>Selection text</description>
+      <type>fadelabel</type>
+      <id>12</id>
+      <posX>480</posX>
+      <posY>50</posY>
+      <label>#select</label>
+      <width>280</width>
+      <font>font14</font>
+      <align>left</align>
+      <textcolor>ffa9d0f7</textcolor>
+    </control>
+    <control>
+      <type>image</type>
+      <id>2072</id>
+      <posX>1170</posX>
+      <posY>160</posY>
+      <width>35</width>
+      <height>35</height>
+      <align>right</align>
+      <texture>Films_DD.png</texture>
+      <colordiffuse>7fffffff</colordiffuse>
+    </control>
+    <control>
+      <type>animation</type>
+      <id>2080</id>
+      <posX>120</posX>
+      <posY>290</posY>
+      <width>64</width>
+      <height>64</height>
+      <textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+      <Duration>0:0:01.5</Duration>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+	<import>common.time.xml</import>
+  </controls>
+</window>

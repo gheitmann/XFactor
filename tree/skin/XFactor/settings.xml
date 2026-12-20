@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:5</define>
+  <define>#selecteditem:#highlightedbutton</define>
+  <define>#header.image:settings_logo.png</define>
+  <define>#header.hover:hover_settings.png</define>  
+    <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <controls>
+    
+	<import>common.settings1.xml</import>    
+	<import>common.time.xml</import>
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

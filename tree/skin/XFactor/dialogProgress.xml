@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>101</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+    
+    <import>common.dialog.xml</import>
+    
+<!--    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>228</posY>
+      <width>532</width>
+      <height>23</height>
+      <texture>dialogtop.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>251</posY>
+      <width>532</width>
+      <height>180</height>
+      <texture>dialogmiddle.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>430</posY>
+      <width>532</width>
+      <height>23</height>
+      <texture>dialogbottom.png</texture>
+      <colordiffuse>eeffffff</colordiffuse>
+    </control>-->
+	<control>
+      <type>image</type>
+      <id>100</id>
+      <posX>405</posX>
+      <posY>350</posY>
+      <width>472</width>
+      <height>12</height>
+      <texture>osdprogressback.png</texture>
+    </control>	
+    <control>
+      <description>progress control</description>
+      <type>progress</type>
+      <id>20</id>
+      <posX>390</posX>
+      <posY>350</posY>
+      <width>490</width>
+      <height>12</height>
+      <texturebg>-</texturebg>
+      <lefttexture>osdprogressleft.png</lefttexture>
+      <midtexture>osdprogressmid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+    </control>
+    
+    <control>
+      <description>OK button</description>
+      <type>button</type>
+      <id>10</id>
+      <font>xfactorTC11</font>
+      <textureFocus>dialogbigbuttonfo.png</textureFocus>
+      <textureNoFocus>dialogbigbuttonnf.png</textureNoFocus>
+      <width>128</width>
+      <posX>574</posX>
+      <posY>390</posY>
+      <textXOff>1</textXOff>
+      <textYOff>1</textYOff>
+      <textalign>center</textalign>
+      <label>510</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+    </control>
+    
+  </controls>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,400" time="550">WindowOpen</animation>  
+</window>

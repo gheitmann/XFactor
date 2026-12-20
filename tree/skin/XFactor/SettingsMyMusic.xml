@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>14</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:2</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9998</define>
+  <controls>
+    
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+	  <posX>350</posX>
+      <posY>157</posY>
+	  		<height>35</height>
+		<width>400</width>
+		<texture>list_background_focus.png</texture>		
+      <visible>control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>157</posY>
+	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>400</width>
+		<texture>list_background_nofocus.png</texture>
+      <visible>!control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>192</posY>
+	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>400</width>
+		<texture>list_background_focus.png</texture>
+      <visible>control.hasfocus(6)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>192</posY>
+	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>400</width>
+		<texture>list_background_nofocus.png</texture>
+      <visible>!control.hasfocus(6)</visible>
+    </control>
+    
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>350</posX>
+      <posY>159</posY>
+      <width>595</width>
+      <height>500</height>
+      <layout>StackLayout</layout>
+      
+      <control Style="settingsmaincheckmark">
+        <description>Shuffle Playlist on load</description>
+        <type>checkmark</type>
+        <id>2</id>
+        <label>228</label>
+        <onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>17</onup>
+        <ondown>6</ondown>
+				<height>35</height>
+		<width>400</width>
+		<textXOff>10</textXOff>
+		<textYOff>0</textYOff>	
+      </control>
+      <control Style="settingsmaincheckmark">
+        <description>Enable ID3  other tagformats</description>
+        <type>checkmark</type>
+        <id>6</id>
+        <label>258</label>
+        <onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>2</onup>
+        <ondown>8</ondown>
+				<height>35</height>
+		<width>400</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+      </control>
+        
+      <control Style="settingsmainbutton">
+        <description>Reorganize My Music Database button</description>
+        <type>button</type>
+        <id>8</id>
+        <label>334</label>
+        <onup>6</onup>
+        <ondown>13</ondown>
+				<height>35</height>
+		<width>400</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+        <onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+      </control>
+      <control Style="settingsmainbutton">
+        <description>delete album button</description>
+        <type>button</type>
+        <id>13</id>
+        <label>485</label>
+        <onup>8</onup>
+        <ondown>10</ondown>
+				<height>35</height>
+		<width>400</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+        <onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+      </control>
+      <control Style="settingsmainbutton">
+        <description>Delete Album Info</description>
+        <type>button</type>
+        <id>10</id>
+        <label>422</label>
+        <onup>13</onup>
+        <ondown>2</ondown>
+				<height>35</height>
+		<width>400</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>	
+        <onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+      </control>
+      
+    </control>
+    
+  </controls>
+</window>

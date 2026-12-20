@@ -1,0 +1,71 @@
+<window>
+<id>10234</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<disabletopbar>yes</disabletopbar>
+<controls>
+
+<control>
+	<type>image</type>
+	<id>25</id>
+	<posX>12</posX>
+	<posY>12</posY>
+	<width>1252</width>
+	<height>60</height>
+	<texture>osd_bg_top.png</texture>
+</control>
+
+<control>
+	<description>Longitude</description>
+	<type>label</type>
+	<id>3</id>
+	<posX>100</posX>
+	<posY>16</posY>
+	<label>Longitude</label>
+	<align>left</align>
+</control>
+
+<control>
+	<description>Latitude</description>
+	<type>label</type>
+	<id>4</id>
+	<posX>100</posX>
+	<posY>40</posY>
+	<label>Latitude</label>
+	<align>left</align>
+</control>
+
+<control>
+	<description>MapType</description>
+	<type>label</type>
+	<id>2</id>
+	<posX>1180</posX>
+	<posY>16</posY>
+	<width>200</width>
+	<label>Map type</label>
+	<align>right</align>
+</control>
+
+<control>
+	<description>Zoom Mode</description>
+	<type>label</type>
+	<id>5</id>
+	<posX>1180</posX>
+	<posY>40</posY>
+	<label>Zoom Mode</label>
+	<align>right</align>
+</control>
+
+<control>
+	<description>Progressbar Placeholder (gives skinners the chance to define the position of the progressbar)</description>
+	<type>image</type>
+	<id>99</id>
+	<posX>400</posX>
+	<posY>20</posY>
+	<width>24</width>
+	<height>24</height>
+	<texture>WMprogressDummy.png</texture>
+</control>
+
+</controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

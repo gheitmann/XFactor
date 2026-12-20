@@ -1,0 +1,148 @@
+<window>
+  <id>6799</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>	  
+      <texture>tvgemist_bg.png</texture>
+    </control>
+
+    <control>
+      <description>NLgemist</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>610</posX>
+      <posY>150</posY>
+      <width>77</width>
+      <height>49</height>	  
+      <textureNoFocus>TVgemist/nlgemist.png</textureNoFocus>
+      <textureFocus>TVgemist/nlgemist_hover.png</textureFocus>	  
+      <onup>17</onup>
+    </control>
+    <control>
+      <description>RTLgemist</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>725</posX>
+      <posY>150</posY>
+      <width>79</width>
+      <height>49</height>		  
+      <textureNoFocus>TVgemist/rtlgemist.png</textureNoFocus>
+      <textureFocus>TVgemist/rtlgemist_hover.png</textureFocus>	  
+    </control>
+    <control>
+      <description>SBSgemist</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>840</posX>
+      <posY>150</posY>
+      <width>78</width>
+      <height>49</height>		  
+      <textureNoFocus>TVgemist/sbsgemist.png</textureNoFocus>
+      <textureFocus>TVgemist/sbsgemist_hover.png</textureFocus>	  
+    </control>
+    <control>
+      <description>LIVETV</description>
+      <type>button</type>
+      <id>5</id>
+      <posX>955</posX>
+      <posY>150</posY>
+      <width>79</width>
+      <height>49</height>		  
+      <textureNoFocus>TVgemist/livetv.png</textureNoFocus>
+      <textureFocus>TVgemist/livetv_hover.png</textureFocus>	    
+    </control>
+    <control>
+      <description>Favorieten</description>
+      <type>button</type>
+      <id>6</id>
+      <posX>1080</posX>
+      <posY>150</posY>
+      <width>79</width>
+      <height>49</height>		  
+      <textureNoFocus>TVgemist/fav.png</textureNoFocus>
+      <textureFocus>TVgemist/fav_hover.png</textureFocus>	    
+      <ondown>99</ondown>
+    </control>
+		<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>60</posX>
+	  <posY>260</posY>
+	  <width>415</width>
+	  <height>250</height>
+	  <texture>LCD.png</texture>	  
+	</control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>280</posY>
+      <width>376</width>
+      <height>211</height>  
+      <texture>#thumb</texture>
+    </control>	
+    <control>
+      <description>video preview window</description>
+      <type>videowindow</type>
+      <id>0</id>
+      <posX>80</posX>
+      <posY>280</posY>
+      <width>376</width>
+      <height>211</height>
+	  <keepaspectratio>no</keepaspectratio>
+      <textureFocus>-</textureFocus>	 
+	  <visible>player.hasmedia</visible>
+    </control>
+	
+    <control>
+      <description>zendernaam</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>525</posY>
+      <label>Zender     : #zender</label>
+      <align>left</align>		
+      <font>xfactorTC14</font>
+      <textcolor>ffffffff</textcolor>     
+    </control>			
+	
+	<control>
+      <description>White line separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>547</posY>
+      <width>490</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+    </control>		
+	
+    <control>
+      <type>textboxscrollup</type>
+      <description>Programma-info</description>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>555</posY>
+      <width>490</width>
+      <height>160</height>
+      <label>#description</label>
+      <seperator>----------------------------------------------------------------</seperator>
+      <font>fontLowerCase13</font>
+      <textcolor>ffffffff</textcolor>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>	
+    <import>tvgemist_facade.xml</import>	 
+    <import>common.time.xml</import>
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

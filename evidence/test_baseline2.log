@@ -1,0 +1,9 @@
+SHOT C:\OpenCode\XFactor\evidence\x64-XFactor-Skin_default.png 262729 rc 0
+SKIN [2026-12-20 23:14:38,329] [Log    ] [MPMain   ] [INFO ] - Main: Skin is XFactor using theme Skin default
+ERRORS 1 MISSING 5 LOG_LINES 1334
+ERR [2026-12-20 23:14:46,623] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 23:14:47,324] [Log    ] [7        ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 23:14:54,909] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 23:14:54,954] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:15:00,017] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 23:15:09,275] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012

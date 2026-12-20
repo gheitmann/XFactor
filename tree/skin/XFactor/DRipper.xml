@@ -1,0 +1,275 @@
+<window>
+<id>2209</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#currentmodule:DRipper</define>
+<disabletopbar>yes</disabletopbar>
+<controls>
+	
+		
+		
+		<control>
+   		<description>Overlay Bg</description>
+   		<type>image</type>
+   		<id>0</id>
+   		<posX>0</posX>
+   		<posY>0</posY>
+   		<width>1280</width>
+   		<height>720</height>
+   		<texture>dripper_bg.png</texture>
+  	 	<visible>Control.IsVisible(50)</visible>
+		</control>
+	  
+		<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>112</posX>
+	  <posY>95</posY>
+	  <width>630</width>
+	  <height>379</height>
+	  <texture>LCD.png</texture>	  
+	</control>	  
+	  
+		<control>
+			<type>image</type>
+			<description>Show Thumb</description>
+			<id>6</id>
+      <posX>146</posX>
+      <posY>129</posY>
+      <width>564</width>
+      <height>313</height>
+			<visible>yes</visible>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>SpinnMovieSingel.png</texture>
+			<visible>!player.hasmedia</visible>
+		</control>
+	    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>146</posX>
+      <posY>129</posY>
+      <width>564</width>
+      <height>313</height>
+      <onup>50</onup>
+      <ondown>50</ondown>
+      <action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+	  <visible>player.hasmedia</visible>
+    </control>		
+ 
+		
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+			<dimColor>0x99ffffff</dimColor>				
+    <control>
+	    <type>group</type>
+	    <description>group element</description>
+	    <posX>800</posX>
+	    <posY>1</posY>
+			<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+      <layout>StackLayout(2,Horizontal)</layout>		
+    <control>
+      <description>DR1-Live</description>
+      <type>button</type>
+      <id>2</id>
+      <label>DR1-Live</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+      <onleft>50</onleft>
+		  <onright>3</onright>
+      <onup>60</onup>
+		  <ondown>60</ondown>
+		  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      </control>
+    <control>
+      <description>DR2-Live</description>
+      <type>button</type>
+      <id>3</id>
+      <label>DR2-Live</label>
+		  <font>font12</font>
+		  <height>10</height>
+		  <textYOff>0</textYOff>
+      <onleft>2</onleft>
+		  <onright>60</onright>
+      <onup>60</onup>
+		  <ondown>60</ondown>
+		  <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+    </control>
+    </control>	  
+	    <visible>Control.IsVisible(50)</visible>
+    </control>      	  
+	
+  	<control>
+      <description>wholeprograms</description>
+      <type>listcontrol</type>
+      <id>60</id>		         
+      <posX>857</posX>
+      <posY>45</posY>
+      <onleft>3</onleft>
+      <onright>50</onright>
+		<ondown>50</ondown>
+      <spinPosX>1109</spinPosX>
+      <spinPosY>1600</spinPosY>
+      <width>380</width>
+      <height>530</height>
+      <textXOff>-55</textXOff>
+      <textYOff>0</textYOff>		  
+      <textXOff2>200</textXOff2>
+      <textXOff3>305</textXOff3>		  
+      <textYOff3>8</textYOff3>
+      <IconYOff>12</IconYOff>
+      <IconXOff>283</IconXOff>
+      <font>fontLowerCase14</font>
+		  <font2>fontLowerCase14</font2>
+      <font3>font11</font3>
+      <textcolor3>D8D8BF</textcolor3>          
+		  <textureFocus>selected_in_list.png</textureFocus> 
+		  <textureNoFocus>unselected_in_list.png</textureNoFocus> 	
+		  <textureHeight>30</textureHeight> 
+		  <textureWidth>280</textureWidth> 
+      <downloadColor>#default.color</downloadColor>
+      <remoteColor>#watched.color</remoteColor>
+      <spinCanFocus>no</spinCanFocus>
+      <itemHeight>18</itemHeight>
+		  <itemWidth>72</itemWidth>	
+		  <spinColor>ffcccccc</spinColor>
+		  <shadedColor>000000</shadedColor> 
+		  <selectedColor>ffFFFFFF</selectedColor>  
+		  <textcolor>D8D8BF</textcolor>	
+      <textcolor2>D8D8BF</textcolor2>		  
+    </control>
+        
+    <control>
+      <description>subprograms</description>
+      <type>listcontrol</type>
+      <id>50</id>		         
+      <posX>857</posX>
+      <posY>560</posY>
+      <onleft>60</onleft>
+      <onright>2</onright>
+      <spinPosX>1109</spinPosX>
+      <spinPosY>1600</spinPosY>
+      <width>380</width>
+      <height>180</height>
+      <textXOff>-55</textXOff>
+      <textYOff>0</textYOff>		  
+      <textXOff2>200</textXOff2>
+      <textXOff3>305</textXOff3>		  
+      <textYOff3>8</textYOff3>
+      <IconYOff>12</IconYOff>
+      <IconXOff>283</IconXOff>
+      <font>fontLowerCase14</font>
+		  <font2>fontLowerCase14</font2>
+      <font3>font11</font3>
+      <textcolor3>D8D8BF</textcolor3>          
+		  <textureFocus>selected_in_list.png</textureFocus> 
+		  <textureNoFocus>unselected_in_list.png</textureNoFocus> 	
+		  <textureHeight>30</textureHeight> 
+		  <textureWidth>280</textureWidth> 
+      <downloadColor>#default.color</downloadColor>
+      <remoteColor>#watched.color</remoteColor>
+      <spinCanFocus>no</spinCanFocus>
+      <itemHeight>18</itemHeight>
+		  <itemWidth>72</itemWidth>	
+		  <spinColor>ffcccccc</spinColor>
+		  <shadedColor>000000</shadedColor> 
+		  <selectedColor>ffFFFFFF</selectedColor>  
+		  <textcolor>D8D8BF</textcolor>	
+      <textcolor2>D8D8BF</textcolor2>		  
+    </control>
+  
+  
+       <control>
+         <type>label</type>
+         <description>program name</description>
+         <id>10</id>
+         <posX>2000</posX>
+         <posY>8</posY>
+         <visible>true</visible>
+         <label>DRipper</label>
+         <font>xfactorTC14</font>
+         <textcolor>ffffffff</textcolor>
+      </control>
+      <control>
+         <type>label</type>
+         <description>Title label</description>
+         <id>11</id>
+         <posX>2000</posX>
+         <posY>8</posY>
+         <visible>true</visible>
+         <label>Title label</label>
+         <font>xfactorTC14</font>
+         <textcolor>ffffffff</textcolor>
+      </control>
+		<control>
+			<type>label</type>
+			<description>Subtitle label</description>
+			<id>12</id>
+			<posX>150</posX>
+			<posY>480</posY>
+			<width>550</width>
+			<font>xfactorTC14</font>
+			<visible>true</visible>
+			<label>Show Title</label>
+		</control>
+
+  
+		
+	    <control>
+      <description>Header Separator Line</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>150</posX>
+      <posY>505</posY>
+      <width>550</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+    </control>			  
+			<control>
+			<type>textbox</type>
+			<description>Description field</description>
+			<id>21</id>
+			<posX>150</posX>
+			<posY>515</posY>
+			<width>550</width>
+			<height>144</height>
+			<visible>true</visible>
+			<onleft>2</onleft>
+			<onright>2</onright>
+			<onup>2</onup>
+			<ondown>2</ondown>
+			<text>desc</text>
+			<font>font13</font>
+<!--			<SpinPosX>456</SpinPosX>
+			<SpinPosY>650</SpinPosY>-->
+			<!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+		</control>  
+
+		
+
+	  	
+	  <import>common.time.xml</import>	
+
+    <control>
+      <description>Menu background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>-2</posY>
+	    <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	    <visible>Control.IsVisible(50)</visible>
+    </control>
+<!--    <import>common.overlay.xml</import>-->
+    </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+	<!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

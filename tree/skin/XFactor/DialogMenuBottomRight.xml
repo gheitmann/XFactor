@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>2015</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+   
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>368</posX>
+      <posY>83</posY>
+      <width>546</width>
+      <height>509</height>
+      <texture>dialog_546_509.png</texture>
+    </control>
+	
+	    <control>
+      <description>GFX-Heading "menu" text label</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>425</posX>
+      <posY>110</posY>
+      <width>490</width>
+      <label>181</label>
+      <font>xfactorTC12</font>
+      <textcolor>White</textcolor>
+	  <align>left</align>	  
+    </control>
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>395</posX>
+      <posY>143</posY>
+      <width>480</width>
+      <label>-</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff99CCCC</textcolor>
+    </control>
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>6</id>
+      <posX>395</posX>
+      <posY>168</posY>
+      <width>480</width>
+      <label>-</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ff99CCCC</textcolor>
+    </control>	
+	
+   
+      <control>
+        <description>Exit button</description>
+        <type>button</type>
+        <id>2</id>
+        <posX>1020</posX>
+        <posY>230</posY>
+        <width>73</width>
+        <height>63</height>
+        <textureFocus>dialogue_shutdown_focus.png</textureFocus>
+        <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+        <label>-</label>
+        <onleft>3</onleft>
+        <onright>3</onright>
+        <onup>3</onup>
+        <ondown>3</ondown>
+		<visible>no</visible>
+      </control>
+	  
+      <control>
+        <description>options listcontrol</description>
+        <type>listcontrol</type>
+        <id>3</id>
+		<posX>386</posX>
+      <posY>200</posY>
+      <width>508</width>
+      <height>420</height>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <font2>font12</font2>
+      <textXOff2>500</textXOff2>
+      <spinPosX>2873</spinPosX>
+      <spinPosY>2495</spinPosY>
+      <textXOff>30</textXOff>
+      <textYOff>5</textYOff>
+      <PinIconXOff>2245</PinIconXOff>
+      <PinIconYOff>2227</PinIconYOff>
+      <textureFocus>list_background_focus.png</textureFocus>
+      <textureNoFocus>list_background_nofocus.png</textureNoFocus>
+    <textureHeight>40</textureHeight>
+    <spaceBetweenItems>-1</spaceBetweenItems>
+		<spinPosX>830</spinPosX>
+          <spinPosY>135</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>	
+		<spinCanFocus>yes</spinCanFocus>
+
+      </control>
+    
+  </controls>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,400" time="550">WindowOpen</animation>  
+  
+</window>

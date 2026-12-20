@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9005</id>
+  <defaultcontrol>60</defaultcontrol>
+    	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:109005</define>
+  <define>#header.image:settings_logo.png</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol.onright:99910</define>
+  <!-- cheat a little, we don't use two of the items in the imported file to blank their labels -->
+  <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <controls>
+     <import>common.settings.xml</import>	
+    <control>
+      <description>buttons</description>
+      <type>group</type>
+      <posX>350</posX>
+      <posY>145</posY>
+      <width>360</width>
+      <height>500</height>
+      <layout>StackLayout</layout>
+      <control>
+        <description>NO KEYPAD OPTIONS</description>
+        <type>label</type>
+        <id>50</id>
+        <width>300</width>
+        <label>9140</label>
+        <onup>17</onup>
+      </control>
+      <control>
+        <description>Enable Keypad</description>
+        <type>togglebutton</type>
+        <id>60</id>
+        <width>300</width>
+        <label>9141</label>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control>
+        <description>Custom Mapping</description>
+        <type>togglebutton</type>
+        <id>61</id>
+        <width>300</width>
+        <label>9142</label>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+     <control Style="settingsmainbutton">
+			    <textXOff>10</textXOff>
+		        <textYOff>2</textYOff>			
+		        <onleft>#defaultcontrol.onright</onleft>
+			    <onright>#defaultcontrol.onright</onright>
+				<description>Keypad Options</description>
+        <description>KeyPad Mapping</description>
+        <type>button</type>
+        <id>62</id>
+        <width>300</width>
+        <label>9143</label>
+      </control>
+    </control>
+	<import>common.time.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>5900</id>
+  <defaultcontrol>50</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+
+  <controls>
+    
+	
+	    <control>
+      <description>tv background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>trailers_bg.png</texture>      
+    </control>
+	
+	<control>
+      <description>tv background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>      
+	  <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(4)</visible>
+    </control>
+		
+    
+
+<!--    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>125</posX>
+      <posY>350</posY>
+      <width>261</width>
+      <height>385</height>
+      <texture>#MyTrailers.List.Thumb</texture>
+    </control>-->
+    <import>mytrailers.index.xml</import>
+    <import>mytrailers.details.xml</import>
+	<import>common.time.xml</import>
+			    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>780</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	  <visible>Control.IsVisible(50)</visible>
+    </control>
+				    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>bottom_overlay.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(4)</visible>
+    </control>  
+	    <control>
+      <description>Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>681</posY>
+	  <width>1366</width>
+	  <align>center</align>
+	  <textcolor>ff333333</textcolor>    
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(4)</visible>
+    </control>	
+	    <control>
+      <description>Tagline Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>680</posY>
+	  <width>1366</width>
+	  <align>center</align>
+	  <textcolor>ffFFFFFF</textcolor>      
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(4)</visible>
+    </control>	
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

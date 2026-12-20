@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+<!--    <control>
+      <type>image</type>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black.png</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <animation effect="fade" time="200">windowopen</animation>
+      <animation effect="fade" time="200">windowclose</animation>
+    </control>-->
+
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>228</posY>
+      <width>550</width>
+      <height>247</height>
+      <texture>dialog_550_247.png</texture>
+    </control>		
+	
+	<!--
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>228</posY>
+      <width>550</width>
+      <height>55</height>
+      <texture>dialog_top.png</texture>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>283</posY>
+      <width>550</width>
+      <height>170</height>
+      <texture>dialog_middle.png</texture>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>453</posY>
+      <width>550</width>
+      <height>22</height>
+      <texture>dialog_bottom.png</texture>	  
+    </control>-->
+    
+    <control>
+      <description>dialog Heading</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>435</posX>
+      <posY>255</posY>
+      <width>480</width>
+      <label>-</label>
+      <font>xfactorTC12</font>
+      <textcolor>White</textcolor>
+	  <align>left</align>	  
+    </control>	
+    
+    <control>
+      <description>dialog line 1</description>
+      <type>fadelabel</type>
+      <id>2</id>
+      <posX>405</posX>
+      <posY>285</posY>
+      <label>-</label>
+      <width>460</width>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+    </control>
+    <control>
+      <description>dialog line 2</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>405</posX>
+      <posY>305</posY>
+      <label>-</label>
+      <width>460</width>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+    </control>
+    <control>
+      <description>dialog line 3</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>405</posX>
+      <posY>325</posY>
+      <label>-</label>
+      <width>460</width>
+      <font>font12</font>
+      <textcolor>White</textcolor>
+    </control>
+	<control>
+      <description>dialog line 4</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>405</posX>
+      <posY>345</posY>
+      <label>-</label>
+      <width>460</width>
+      <font>font11</font>
+      <textcolor>White</textcolor>      
+    </control>
+  </controls>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,400" time="550">WindowOpen</animation>  
+</window>

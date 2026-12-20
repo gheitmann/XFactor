@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view
+-->
+<window>
+  <allowoverlay>no</allowoverlay>
+  <defaultcontrol>50</defaultcontrol>  
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+    <control>
+      <type>group</type>
+      <id>28</id>
+      <layout>StackLayout</layout>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>graphical list (old)</description>
+          <type>listcontrol</type>
+          <subtype>album</subtype>
+          <id>50</id>
+        </control>
+         <control>
+          <description>graphical thumbpanel (series and/or seasons if set)</description>
+          <type>thumbnailpanel</type>
+           <id>50</id>
+          <onleft>7307101</onleft>
+          <onright>7307101</onright>
+		  <posX>1015</posX>
+          <posY>427</posY>
+		  <width>310</width>
+		  <height>340</height>
+          <spinPosX>1300</spinPosX>
+          <spinPosY>720</spinPosY>
+          <imageFolder>wide_banner_frame.png</imageFolder>
+          <imageFolderFocus>wide_banner_frame_focus.png</imageFolderFocus>
+          <downloadColor>#default.color</downloadColor>
+          <!-- not watched color (normal) -->
+          <remoteColor>#watched.color</remoteColor>
+          <!-- watched color -->
+          <textcolor>#notpresent.color</textcolor>
+          <!-- local file not present color -->
+          <textcolor2>#default.color</textcolor2>
+          <!-- local file not present color column 2-->
+          <textcolor3>#default.color</textcolor3>
+          <!-- local file not present color column 3-->
+          <keepaspectratio>no</keepaspectratio>
+          <enableFocusZoom>no</enableFocusZoom>
+          <scrollOffset>2</scrollOffset>
+          <itemWidthBig>265</itemWidthBig>
+          <itemHeightBig>63</itemHeightBig>
+          <textureWidthBig>265</textureWidthBig>
+          <textureHeightBig>63</textureHeightBig>
+          <thumbWidthBig>248</thumbWidthBig>
+          <thumbHeightBig>46</thumbHeightBig>
+          <thumbPosXBig>8</thumbPosXBig>
+          <thumbPosYBig>8</thumbPosYBig>
+          <thumbZoom>yes</thumbZoom>
+          <textXOff>60</textXOff>
+          <textYOff>25</textYOff>
+          <spinCanFocus>no</spinCanFocus>  		
+		  <unfocusedAlpha>120</unfocusedAlpha>
+        </control>
+	          <control>
+          <description>Filmstrip view</description>		 
+          <type>filmstrip</type>
+          <id>50</id>
+          <onup>7307101</onup>
+          <ondown>7307101</ondown>
+		  <dimColor>90ffffff</dimColor>		  
+          <posX>106</posX>
+          <posY>415</posY>
+          <spinPosX>1400</spinPosX>
+          <spinPosY>680</spinPosY>
+          <scrollOffset>3</scrollOffset>
+		<width>1200</width>					
+          <height>576</height>
+          <thumbWidth>144</thumbWidth>
+          <thumbHeight>211</thumbHeight>
+          <thumbPosX>12</thumbPosX>
+          <thumbPosY>10</thumbPosY>        
+		  <itemWidth>159</itemWidth>
+          <itemHeight>230</itemHeight>
+          <textureWidth>165</textureWidth>
+          <textureHeight>230</textureHeight>		  
+		  <imageFolderFocus flipY="true" diffuse="diffusemirrorwide.png">poster_frame_rounder_corners_flip_small.png</imageFolderFocus> 
+          <frame flipY="true" diffuse="diffusemirrorwide.png">poster_frame_rounder_corners_flip_small.png</frame>
+          <frameFocus flipY="true" diffuse="diffusemirrorwide.png">poster_frame_rounder_corners_flip_small_focus.png</frameFocus>
+          <thumbs flipY="true" diffuse="diffusemirrorwide.png"></thumbs>
+          <InfoImage flipY="true" diffuse="diffusemirrorwide.png"></InfoImage>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>		  		  
+		  <unfocusedAlpha>200</unfocusedAlpha>
+	      <animation effect="rotatey" start="0" end="-5" center="480,10" tween="back" ease="easeout" time="0" reversible="false" >focus</animation>		  		  
+		  <animation effect="slide" end="-30,0" time="10" reversible="false">unfocus</animation>
+		  <animation effect="rotatex" start="0" end="-1" center="480,0" tween="back" ease="easeout" time="0" reversible="false">focus</animation>		  
+		  <animation effect="rotatex" start="1" end="0" center="480,0" tween="back" ease="easeout" time="0" reversible="false">unfocus</animation>				  
+		  <thumbAnimation effect="zoom" tween="back" easing="out" start="100,100" reversible="false" end="138,138" center="0,570" time="400">focus</thumbAnimation>
+		  <thumbAnimation effect="zoom" start="138,138" reversible="false" end="100,100" center="0,570" time="100">unfocus</thumbAnimation>
+		  <thumbAnimation effect="slide" start="0,0" end="-20,-13" time="0" reversible="false">focus</thumbAnimation>                    
+		  <thumbAnimation effect="rotatey" start="0" end="5" center="480,10" time="0" reversible="false" >focus</thumbAnimation>		
+		  <thumbAnimation effect="rotatey" start="5" end="0" center="480,10" time="0" reversible="false" >unfocus</thumbAnimation>		
+		  <thumbAnimation effect="rotatex" start="0" end="3" center="480,0" time="0" reversible="false" >focus</thumbAnimation>		  
+		  <thumbAnimation effect="rotatex" start="3" end="0" center="480,0" time="0" reversible="false" >unfocus</thumbAnimation>		  
+        </control>		
+        <control>
+          <description>Textlist (series and/or seasons if set and Episodes)</description>
+          <type>listcontrol</type>
+          <id>50</id>		         
+          <posX>435</posX>
+          <posY>45</posY>
+          <onleft>7307101</onleft>
+          <onright>7307101</onright>
+		            <spinPosX>1109</spinPosX>
+          <spinPosY>1600</spinPosY>
+          <width>320</width>
+          <height>690</height>
+          <textXOff>-55</textXOff>
+		  <textYOff>0</textYOff>		  
+          <textXOff2>200</textXOff2>
+          <textXOff3>345</textXOff3>		  
+          <textYOff3>8</textYOff3>
+          <IconYOff>12</IconYOff>
+          <IconXOff>323</IconXOff>
+          <font>fontLowerCase16</font>
+		  <font2>fontLowerCase16</font2>
+          <font3>font11</font3>
+<!--          <textcolor3>D8D8BF</textcolor3>          -->
+		  <textureFocus>playlist_sub_focus.png</textureFocus> 
+		  <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus> 	
+		  <textureHeight>30</textureHeight> 
+		  <textureWidth>280</textureWidth> 
+<!--          <downloadColor>#default.color</downloadColor>
+          <remoteColor>#watched.color</remoteColor>-->
+          <spinCanFocus>no</spinCanFocus>
+          <itemHeight>18</itemHeight>
+		  <itemWidth>72</itemWidth>	
+		  <spinColor>ffcccccc</spinColor>
+		  <shadedColor>000000</shadedColor> 
+		  <selectedColor>ffFFFFFF</selectedColor>  
+		  <spaceBetweenItems>5</spaceBetweenItems>
+		  <unfocusedAlpha>250</unfocusedAlpha>
+<!--		  <textcolor>D8D8BF</textcolor>	
+          <textcolor2>D8D8BF</textcolor2>		  		  -->
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>23376</id>
+  <defaultcontrol>11</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <type>image</type>
+      <description>BG</description>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>367</posX>
+      <posY>157</posY>
+      <width>546</width>
+      <height>406</height>
+      <texture>dialogmiddle.png</texture>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Heading Logo</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>406</posX>
+      <posY>157</posY>
+      <width>95</width>
+      <height>83</height>
+      <texture>-</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>511</posX>
+      <posY>183</posY>
+      <label>Film bestellen</label>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>textarea</description>
+      <type>textboxscrollup</type>
+      <id>3</id>
+      <posX>406</posX>
+      <posY>243</posY>
+      <width>450</width>
+      <height>250</height>
+      <onleft>2</onleft>
+      <onright>2</onright>
+      <onup>2</onup>
+      <ondown>2</ondown>
+      <spinPosX>500</spinPosX>
+      <spinPosY>370</spinPosY>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>
+    <control>
+      <description>No button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>386</posX>
+      <posY>508</posY>
+      <textXOff></textXOff>
+      <textYOff></textYOff>
+      <width>200</width>
+      <height>38</height>
+      <textureFocus>small_button_focus.png</textureFocus>
+      <textureNoFocus>small_button_nofocus.png</textureNoFocus>
+      <textalign>center</textalign>
+      <label>Abbrechen</label>
+      <onleft>11</onleft>
+      <onright>11</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Yes button</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>636</posX>
+      <posY>508</posY>
+      <textXOff></textXOff>
+      <textYOff></textYOff>
+      <width>200</width>
+      <height>38</height>
+      <textureFocus>small_button_focus.png</textureFocus>
+      <textureNoFocus>small_button_nofocus.png</textureNoFocus>
+      <textalign>center</textalign>
+      <label>Pin eingeben</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>11</onup>
+      <ondown>11</ondown>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

@@ -1,0 +1,427 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>604</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>
+  
+	    <control>
+      <description>Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>      	    	  
+    </control>	
+	
+		    <control>
+      <description>Header</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>112</posX>
+      <posY>60</posY>
+      <width>280</width>
+      <label>Search</label>
+      <font>font32</font>
+      <align>left</align>
+    </control>	
+	
+	    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>550</posX>
+      <posY>60</posY>
+      <width>645</width>
+      <label>#selecteditem</label>
+	  <font>font22</font>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>12</id>
+      <posX>2462</posX>
+      <posY>512</posY>
+      <label>#itemcount</label>	    	 
+    </control>
+	
+	
+  <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+<!--      <onexit>10</onexit>-->
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>				
+      <control>
+        <id>7307101</id>
+        <label>924</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>870</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307101</onleft>
+		  <onright>7307101</onright>
+          <onup>2</onup>
+		  <ondown>2</ondown>		
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>	
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>860</posX>
+      <posY>37</posY>
+      <width>370</width>
+      <height>250</height>
+      <texture>drop_down_menu_bg.png</texture>	
+	  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1045,37" time="550" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(19)|Control.HasFocus(8)|Control.HasFocus(9)</visible>
+    </control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(4)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(19)|Control.HasFocus(8)|Control.HasFocus(9)</visible>
+        <posX>880</posX>
+        <posY>40</posY>
+		<layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>
+      <control>
+        <type>sortbutton</type>
+        <id>2</id>
+        <label>620</label>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+        <onleft>10</onleft>
+        <onright>10</onright>
+        <onup>17</onup>
+        <ondown>4</ondown>
+      </control>
+      <control>
+        <description>Search by Genres</description>
+        <type>togglebutton</type>
+        <id>4</id>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+        <label>725</label>
+        <onleft>10</onleft>
+        <onright>10</onright>
+        <onup>2</onup>
+        <ondown>5</ondown>
+				 <textureFocus>dropdown_togglebutton_on.png</textureFocus>
+    <textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+    <AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
+    <AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
+      </control>
+      <control>
+        <description>Search by Title</description>
+        <type>togglebutton</type>
+        <id>5</id>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+        <label>726</label>
+        <onleft>5</onleft>
+        <onright>10</onright>
+        <onup>4</onup>
+        <ondown>6</ondown>
+				 <textureFocus>dropdown_togglebutton_on.png</textureFocus>
+    <textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+    <AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
+    <AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
+      </control>
+      <control>
+        <description>Search by Description</description>
+        <type>togglebutton</type>
+        <id>6</id>
+        <label>922</label>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+        <onleft>6</onleft>
+        <onright>10</onright>
+        <onup>5</onup>
+        <ondown>7</ondown>
+				 <textureFocus>dropdown_togglebutton_on.png</textureFocus>
+    <textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+    <AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
+    <AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
+      </control>
+      <control>
+        <description>Letter button</description>
+        <type>selectbutton</type>
+        <id>7</id>
+        <label>872</label>
+        <onleft>7</onleft>
+        <onright>10</onright>
+        <onup>6</onup>
+        <ondown>19</ondown>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+      </control>	  	  
+      <control>
+        <description>sms input</description>
+        <type>button</type>
+        <id>19</id>
+        <label>137</label>
+        <onup>7</onup>
+        <ondown>8</ondown>
+        <onleft>19</onleft>
+        <onright>10</onright>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+      </control>
+      <control>
+        <description>Title button</description>
+        <type>selectbutton</type>
+        <id>8</id>
+        <label>873</label>
+        <onleft>19</onleft>
+        <onright>10</onright>
+        <onup>19</onup>
+        <ondown>9</ondown>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+      </control>
+      <control>
+        <description>Episode button</description>
+        <type>selectbutton</type>
+        <id>9</id>
+        <label>874</label>
+        <onleft>19</onleft>
+        <onright>10</onright>
+        <onup>8</onup>
+        <ondown>10</ondown>
+	    <font>font12</font>
+		<textYOff>0</textYOff>
+		<width>338</width>		
+		<textXOff>0</textXOff>
+      </control>
+    </control>
+	</control>
+
+   
+    
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="350" reversible="true">VisibleChange</animation>  	  
+      <control>
+        <description>listcontrol</description>
+        <type>listcontrol</type>
+        <id>10</id>
+        <height>380</height>
+        <posX>550</posX>
+        <posY>377</posY>
+        <width>645</width>
+        <onleft>7307101</onleft>
+        <onright>7307101</onright>
+        <font>fontLowerCase13</font>
+		<font2>font10</font2>
+		<font3>font11</font3>
+        <textXOff>10</textXOff>
+        <textYOff>5</textYOff>		
+        <textXOff2>640</textXOff2>
+        <textYOff2>37</textYOff2>	
+		<textXOff3>70</textXOff3>		
+		<textYOff3>37</textYOff3>
+        <spinColor>FFFFFFFF</spinColor>
+        <PinIconXOff>20</PinIconXOff>
+        <PinIconYOff>10</PinIconYOff>
+        <PinIconWidth>10</PinIconWidth>
+        <PinIconHeight>10</PinIconHeight>
+        <IconXOff>8</IconXOff>
+        <IconYOff>8</IconYOff>
+        <itemWidth>30</itemWidth>
+        <itemHeight>30</itemHeight>
+		<keepaspectratio>no</keepaspectratio>
+		<textureHeight>66</textureHeight>
+		        <spinPosX>1150</spinPosX>
+        <spinPosY>690</spinPosY>
+      </control>
+      <control>
+        <description>scheduler recordings listcontrol</description>
+        <type>listcontrol</type>
+        <id>11</id>
+        <height>380</height>
+        <posX>550</posX>
+        <posY>377</posY>
+        <width>645</width>
+        <onleft>7307101</onleft>
+        <onright>7307101</onright>
+        <font>fontLowerCase13</font>
+		<font2>font10</font2>
+		<font3>font11</font3>
+        <textXOff>10</textXOff>
+        <textYOff>5</textYOff>		
+        <textXOff2>640</textXOff2>
+        <textYOff2>37</textYOff2>	
+		<textXOff3>70</textXOff3>		
+		<textYOff3>37</textYOff3>
+        <spinColor>FFFFFFFF</spinColor>
+        <PinIconXOff>20</PinIconXOff>
+        <PinIconYOff>10</PinIconYOff>
+        <PinIconWidth>10</PinIconWidth>
+        <PinIconHeight>10</PinIconHeight>
+        <IconXOff>8</IconXOff>
+        <IconYOff>8</IconYOff>
+        <itemWidth>30</itemWidth>
+        <itemHeight>30</itemHeight>
+		<keepaspectratio>no</keepaspectratio>
+		<textureHeight>66</textureHeight>
+		        <spinPosX>1150</spinPosX>
+        <spinPosY>690</spinPosY>
+      </control>
+    </control>
+    <control>
+      <id>500</id>
+      <type>image</type>
+	  <posX>115</posX>
+	  <posY>150</posY>
+	  <width>319</width>
+	  <height>185</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>	    	 
+      <visible>[facadeview.list|facadeview.album]+!control.hastext(3337)</visible>
+    </control>	
+	<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>75</posX>
+	  <posY>120</posY>
+	  <width>410</width>
+	  <height>266</height>
+	  <texture>thumb_rounded_flip.png</texture> 	  	  
+	</control>	
+    <control>
+      <description>Current Channel Thumb</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>550</posX>
+      <posY>98</posY>
+      <width>50</width>
+      <height>50</height>
+	  <keepaspectratio>yes</keepaspectratio>  
+      <texture>#TV.Search.thumb</texture>
+    </control>		
+	
+    <control>
+      <description>Current Time</description>
+      <type>label</type>
+      <id>14</id>
+      <posX>620</posX>
+      <posY>98</posY>
+      <width>600</width>
+      <label>#TV.Search.Time</label>
+      <font>font12</font>
+      <align>left</align>
+    </control>	
+    <control>
+      <description>Current Genre</description>
+      <type>label</type>
+      <id>17</id>
+      <posX>620</posX>
+      <posY>117</posY>
+      <width>600</width>
+      <label>#TV.Search.Genre</label>
+      <font>font12</font>
+      <align>left</align>
+    </control>	
+    <control>
+      <description>Current channel</description>
+      <type>label</type>
+      <id>16</id>
+      <posX>2000</posX>
+      <label>#TV.Search.Channel</label>
+           <posY>535</posY>
+      <width>620</width>
+      <height>180</height>
+        <font>font12</font>
+    </control>	
+    <control>
+      <description>Current program title</description>
+      <type>fadelabel</type>
+      <id>13</id>
+      <posX>550</posX>
+      <posY>60</posY>
+      <width>645</width>
+      <label>#TV.Search.Title</label>
+      <font>font22</font>
+	  <align>left</align>
+    </control>
+		
+    <control>
+      <description>Description1</description>
+      <type>textboxscrollup</type>
+      <id>15</id>
+      <posX>550</posX>
+      <posY>153</posY>
+      <width>645</width>
+      <height>180</height>
+      <seperator>_______________________________________________________________________________________________________________</seperator>
+      <label>#TV.Search.Description</label>
+      <font>fontLowerCase13</font>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+    </control>
+	    <control>
+      <description>Recordings</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>550</posX>
+      <posY>345</posY>
+      <width>645</width>
+      <label>Results</label>
+      <font>font16</font>
+	  <align>left</align>
+    </control>
+	<control>
+      <description>Header Separator Line</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>372</posY>
+      <width>645</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+    </control>	
+	
+	    <import>common.time.xml</import>
+		    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>850</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+	
+  </controls>
+    	    <animation effect="fade" start="100" end="0" time="600">WindowClose</animation>
+</window>

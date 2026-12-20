@@ -1,0 +1,386 @@
+﻿<window>
+   <id>510</id>
+   <defaultcontrol>11</defaultcontrol>
+   <allowoverlay>yes</allowoverlay>
+   <define>#header.label:Global Search</define>   
+   <disabletopbar>yes</disabletopbar>  
+   <controls>
+    
+
+ 	<control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>9789671</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+    </control>	
+	
+		 <control>
+	  <description>Music Thumb Default</description>
+      <id>32</id>
+      <type>image</type>
+      <posX>101</posX>
+      <posY>181</posY>
+      <width>288</width>
+      <height>288</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">nothumb.png</texture>   
+	  <visible>!Control.hasthumb(7)</visible>	  
+    </control>	
+
+	
+	      <control>
+         <type>image</type>
+         <description>album art image</description>
+         <id>7</id>
+      <posX>101</posX>
+      <posY>181</posY>
+      <width>288</width>
+      <height>288</height>
+         <texture flipY="true" diffuse="diffusemirrorwide.png"></texture>    
+         <keepaspectratio>no</keepaspectratio>
+         <centered>yes</centered>
+      </control>
+	  
+
+	    <control>
+	  <description>Music Thumb Frame</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>100</posX>
+      <posY>180</posY>
+      <width>290</width>
+      <height>290</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">cdframe_rounded.png</texture> 
+    </control>	
+          
+	    	
+			    <control>
+      <description>Header</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>450</posX>
+      <posY>45</posY>
+      <label>SEARCH</label>
+      <font>xfactorTC50</font>
+      <align>left</align>
+	  <animation effect="fade" start="0" end="20" time="10" reversible="false">WindowOpen</animation>
+    </control>		  
+		  
+      <control>
+         <type>label</type>
+         <id>24</id>
+         <posX>450</posX>
+         <posY>150</posY>
+         <label>Album information</label>
+         <font>font32</font>
+         <align>left</align>
+      </control>
+	  <control>
+      <description>White line separator</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>450</posX>
+      <posY>208</posY>
+      <width>350</width>
+      <height>7</height>
+      <texture>white_separator_line.png</texture>
+    </control>
+    
+
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <posX>920</posX>
+      <posY>235</posY>
+		<align>left</align>	  
+        <layout>StackLayout</layout>
+      <control>
+         <type>button</type>
+         <description>Play now</description>
+         <id>11</id>
+		 <label>4552</label>
+		  <font>font16</font>
+        <height>35</height>
+		<width>350</width>
+        <textYOff>2</textYOff>
+        <textXOff>5</textXOff>		  
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+		<textureFocus>listbg_fo.png</textureFocus>	
+      </control>
+      <control>
+         <type>button</type>
+         <description>Add to favorites</description>
+         <id>15</id>
+		<label>930</label>
+ <font>font16</font>
+        <height>35</height>
+		<width>350</width>
+        <textYOff>2</textYOff>
+        <textXOff>5</textXOff>		  
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+		<textureFocus>listbg_fo.png</textureFocus>	
+      </control>
+      <control>
+         <type>button</type>
+         <description>Add album to playlist</description>
+         <id>14</id>
+		 <label>33041</label>
+ <font>font16</font>
+        <height>35</height>
+		<width>350</width>
+        <textYOff>2</textYOff>
+        <textXOff>5</textXOff>		  
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+		<textureFocus>listbg_fo.png</textureFocus>	
+      </control>
+      <control>
+         <type>button</type>
+         <description>Add to playlist</description>
+         <id>13</id>
+		 <label>926</label>
+ <font>font16</font>
+        <height>35</height>
+		<width>350</width>
+        <textYOff>2</textYOff>
+        <textXOff>5</textXOff>		  
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+		<textureFocus>listbg_fo.png</textureFocus>	
+      </control>
+      <control>
+         <type>button</type>
+         <description>Play next</description>
+         <id>12</id>
+		 <label>4551</label>
+ <font>font16</font>
+        <height>35</height>
+		<width>350</width>
+        <textYOff>2</textYOff>
+        <textXOff>5</textXOff>		  
+		<textureNoFocus>listbg_nf.png</textureNoFocus>	
+		<textureFocus>listbg_fo.png</textureFocus>	
+      </control>
+	  </control>
+
+
+
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>25</id>
+         <posX>450</posX>
+         <posY>215</posY>
+         <label>Artist</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+		 <visible>no</visible>
+      </control>
+	  
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>1</id>
+         <posX>450</posX>
+         <posY>215</posY>
+         <label>#artist</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font14</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>26</id>
+         <posX>450</posX>
+         <posY>240</posY>
+         <label>Album</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+		 <visible>no</visible>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>2</id>
+         <posX>450</posX>
+         <posY>240</posY>
+         <label>#album</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font14</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>27</id>
+         <posX>450</posX>
+         <posY>265</posY>
+         <label>Songname</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>3</id>
+         <posX>590</posX>
+         <posY>265</posY>
+         <label>#songname</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>0</id>
+         <posX>450</posX>
+         <posY>290</posY>
+         <label>Duration</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>9</id>
+         <posX>590</posX>
+         <posY>290</posY>
+         <label>#duration</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>28</id>
+         <posX>450</posX>
+         <posY>315</posY>
+         <label>Genre</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>4</id>
+         <posX>590</posX>
+         <posY>315</posY>
+         <label>#genre</label>
+		 <width>500</width>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>29</id>
+         <posX>450</posX>
+         <posY>340</posY>
+         <label>Year</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>5</id>
+         <posX>590</posX>
+         <posY>340</posY>
+         <label>#year</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>30</id>
+         <posX>450</posX>
+         <posY>365</posY>
+         <label>Filename</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>6</id>
+         <posX>590</posX>
+         <posY>365</posY>
+		 <width>500</width>
+         <label>#filename</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>31</id>
+         <posX>450</posX>
+         <posY>390</posY>
+         <label>Rating</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control>
+         <type>imagelist</type>
+         <description>-</description>
+         <id>1337</id>
+         <posX>590</posX>
+         <posY>390</posY>
+      <textureWidth>28</textureWidth>
+      <textureHeight>28</textureHeight>
+		          <colordiffuse>ffffffff</colordiffuse>
+         <percentage>#Play.Current.Rating</percentage>
+         <orientation>horizontal</orientation>
+	 <subitems>
+	    <subitem>-.png</subitem>
+	    <subitem>starwhite.png</subitem>
+	 </subitems>		 
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>37</id>
+         <posX>450</posX>
+         <posY>415</posY>
+         <label>Last played</label>
+		 <textcolor>ff909090</textcolor>
+		 <font>font12</font>
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>10</id>
+         <posX>590</posX>
+         <posY>415</posY>
+         <label>#last_played</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+      
+      <control Style="smallTitleB">
+         <type>label</type>
+         <id>35</id>
+         <posX>450</posX>
+         <posY>440</posY>
+         <label>Playcount</label>
+		 <textcolor>ff909090</textcolor>	
+		<font>font12</font>		 
+      </control>
+      <control Style="smallTitle">
+         <type>fadelabel</type>
+         <id>8</id>
+         <posX>590</posX>
+         <posY>440</posY>
+         <label>#tp</label>
+         <textcolor>ffffffff</textcolor>
+         <disabledcolor>ff808080</disabledcolor>
+		 <font>font12</font>
+      </control>
+    
+<!--<import>common.overlays.xml</import>-->    
+        <import>common.time.xml</import>
+    
+	
+   </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

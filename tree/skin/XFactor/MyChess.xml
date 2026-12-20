@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>36453969</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+    <disabletopbar>yes</disabletopbar>
+	<controls>
+	
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>background_default.png</texture>
+		</control>
+		
+		<control>
+			<description>level label</description>
+			<type>label</type>
+			<id>5</id>
+			<posX>30</posX>
+			<posY>515</posY>
+			<width>560</width>
+			<font>font22</font>
+			<label>#level</label>
+		</control>
+
+		<control>
+			<description>text label</description>
+			<type>label</type>
+			<id>21</id>
+			<posX>30</posX>
+			<posY>565</posY>
+			<label>#m1</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+
+		<control>
+			<description>text label</description>
+			<type>label</type>
+			<id>22</id>
+			<posX>30</posX>
+			<posY>600</posY>
+			<label>#m2</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+			
+		<control>
+			<description>text label</description>
+			<type>label</type>
+			<id>23</id>
+			<posX>30</posX>
+			<posY>635</posY>
+			<label>#m3</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+
+		<control>
+			<description>text label</description>
+			<type>label</type>
+			<id>24</id>
+			<posX>30</posX>
+			<posY>670</posY>
+			<label>#m4</label>
+			<textcolor>90ffffff</textcolor>
+		</control>
+
+		<control>
+			<description>text label</description>
+			<type>label</type>
+			<id>7</id>
+			<posX>370</posX>
+			<posY>565</posY>
+			<label>#Player</label>
+		</control>
+		
+		<control>
+			<description>time label</description>
+			<type>label</type>
+			<id>9</id>
+			<posX>370</posX>
+			<posY>600</posY>
+			<label>#chess_time</label>
+		</control>
+		
+		<control>
+			<description>time label</description>
+			<type>label</type>
+			<id>10</id>
+			<posX>370</posX>
+			<posY>635</posY>
+			<label>#chess_move</label>
+		</control>
+		
+		<control>
+			<type>image</type>
+			<id>25</id>
+			<posX>370</posX>
+			<posY>673</posY>
+			<height>40</height>
+			<width>90</width>
+			<texture>#engine</texture>
+			<visible>no</visible>
+		</control>
+		
+		<control>
+			<description>background</description>
+			<type>image</type>
+			<id>1200</id>
+			<posX>650</posX>
+			<posY>80</posY>
+			<width>600</width>
+			<height>600</height>
+			<texture>#board</texture>
+		</control>
+
+		<control>
+			<id>0</id>
+			<type>label</type>
+			<posX>415</posX>
+			<posY>80</posY>
+			<width>300</width>
+			<label>924</label>
+			<font>font32</font>
+			<align>right</align>
+			<textcolor>ffffffff</textcolor>
+		</control>
+
+		<control>
+			<type>group</type>
+			<layout>StackLayout</layout>
+			<posX>25</posX>
+			<posY>150</posY>	  
+			<align>left</align>	
+			<control>
+				<description>Start</description>
+				<type>button</type>
+				<id>2</id>
+				<label>Start</label>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>		
+				<onleft>2</onleft>
+				<onright>500</onright>
+				<onup>17</onup>
+				<ondown>3</ondown>
+			</control>
+			<control>
+				<description>Undo</description>
+				<type>button</type>
+				<id>3</id>
+				<label>Undo</label>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>	
+				<onleft>3</onleft>
+				<onright>500</onright>
+				<onup>2</onup>
+				<ondown>15</ondown>
+			</control>
+			<control>
+				<description>Undo</description>
+				<type>button</type>
+				<id>15</id>
+				<label>Load</label>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>	
+				<onleft>3</onleft>
+				<onright>500</onright>
+				<onup>3</onup>
+				<ondown>16</ondown>
+			</control>
+			<control>
+				<description>Undo</description>
+				<type>button</type>
+				<id>16</id>
+				<label>Save</label>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>	
+				<onleft>3</onleft>
+				<onright>500</onright>
+				<onup>15</onup>
+				<ondown>6</ondown>
+			</control>
+			<control>
+				<type>button</type>
+				<description>first</description>
+				<id>6</id>
+				<onleft>6</onleft>
+				<onright>500</onright>
+				<onup>16</onup>
+				<ondown>4</ondown>
+				<label>Decrease Depth Level</label>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>	
+			</control>
+			<control>
+				<type>button</type>
+				<description>last</description>
+				<id>4</id>
+				<onleft>6</onleft>
+				<onright>500</onright>
+				<onup>6</onup>
+				<ondown>8</ondown>
+				<label>Increase Depth Level</label>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>	
+			</control>
+			<control>
+				<description>Whatsthis</description>
+				<type>button</type>
+				<id>8</id>
+				<posX>40</posX>
+				<posY>560</posY>
+				<label>What's this?</label>
+				<onleft>8</onleft>
+				<onright>500</onright>
+				<onup>4</onup>
+				<ondown>2</ondown>
+				<font>font18</font>
+				<textalign>right</textalign>
+				<align>left</align>
+				<textcolor>ffffff</textcolor>
+				<disabledcolor>ffffff</disabledcolor>	
+				<textureNoFocus>listbg_nf.png</textureNoFocus>	
+				<height>45</height>
+				<width>390</width>
+				<textYOff>4</textYOff>
+				<textXOff>5</textXOff>	
+			</control>
+		</control>
+		
+		<import>common.time.xml</import>
+	</controls>
+	<animation effect="fade" start="0" end="100" time="350">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

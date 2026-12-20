@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+        <id>2345</id>
+        <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+        <define>#header.label:260</define>
+        <define>#header.BG.colordiffuse:ffffffff</define>
+        <controls>
+		
+    <control>
+      <description>music background image</description>
+      <animation effect="fade" start="100" end="0" time="250">WindowClose</animation>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>radiotime_bg.png</texture>
+    </control>		
+               
+
+                <control>
+                        <description>Media Count Label</description>
+                        <type>label</type>
+                        <label>30009:</label>
+                        <id>1</id>
+                        <posX>1123</posX>
+                        <posY>688</posY>
+                        <font>xfactorTC10</font>
+                        <textcolor>ff909090</textcolor>
+                </control>
+                <control>
+                        <type>group</type>
+                        <description>group element</description>
+	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	
+		<posX>340</posX>
+        <posY>1</posY>
+		<textcolorNoFocus>fcfcfcfc</textcolorNoFocus>		
+        <layout>StackLayout(2,Horizontal)</layout>	
+                        <control>
+                                <description>Sort Button</description>
+                                <type>sortbutton</type>
+                                <id>2</id>
+                                <label></label>
+		 <font>font12</font>
+		 <height>10</height>
+		 <width>230</width>
+		 <textYOff>0</textYOff>
+         <onleft>6</onleft>
+		 <onright>5</onright>
+         <onup>50</onup>
+		 <ondown>50</ondown>
+		 <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                        </control>
+<control>
+                                <description>Search Button</description>
+                                <type>button</type>
+                                <id>5</id>
+                                <label></label>
+		 <font>font12</font>
+		 <height>10</height>
+		 <width>200</width>
+		 <textYOff>0</textYOff>
+         <onleft>2</onleft>
+		 <onright>6</onright>
+         <onup>50</onup>
+		 <ondown>50</ondown>
+		 <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                        </control>
+                        <control>
+                                <description>Favorites Button</description>
+                                <type>button</type>
+                                <id>6</id>
+                                <label></label>
+		 <font>font12</font>
+		 <height>10</height>
+		 <width>130</width>
+		 <textYOff>0</textYOff>
+         <onleft>5</onleft>
+		 <onright>3</onright>
+         <onup>50</onup>
+		 <ondown>50</ondown>
+		 <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                        </control>						
+                        <control>
+                                <description>Starts with Button</description>
+                                <type>selectbutton</type>
+                                <id>3</id>
+                                <label></label>
+		 <font>font12</font>
+		 <height>10</height>
+		 <width>150</width>
+		 <textYOff>0</textYOff>
+         <onleft>6</onleft>
+		 <onright>4</onright>
+         <onup>6</onup>
+		 <ondown>4</ondown>
+		 <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                        </control>
+                        <control>
+                                <description>Bitrate Button</description>
+                                <type>selectbutton</type>
+                                <id>4</id>
+                                <label></label>
+		 <font>font12</font>
+		 <height>10</height>
+<!--		 <width>200</width>-->
+		 <textYOff>0</textYOff>
+         <onleft>3</onleft>
+		 <onright>2</onright>
+         <onup>3</onup>
+		 <ondown>2</ondown>
+		 <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+                        </control>
+                        
+                </control>
+                <control>
+                        <description>genre label</description>
+                        <type>label</type>
+                        <id>47</id>
+                        <posX>20</posX>
+                        <posY>250</posY>
+                        <label>#genre</label>
+                        <font>font12</font>
+                        <align>left</align>
+                        <textcolor>ffffffff</textcolor>
+                </control>
+                <control>
+                        <description>meta label</description>
+                        <type>label</type>
+                        <id>48</id>
+                        <posX>20</posX>
+                        <posY>280</posY>
+                        <label>#meta</label>
+                        <font>font12</font>
+                        <align>left</align>
+                        <textcolor>ffffffff</textcolor>
+                </control>
+                <control>
+                        <description>listeners label</description>
+                        <type>label</type>
+                        <id>48</id>
+                        <posX>20</posX>
+                        <posY>310</posY>
+                        <label>#listeners</label>
+                        <font>font12</font>
+                        <align>left</align>
+                        <textcolor>ffffffff</textcolor>
+                </control>
+                <control>
+                        <description>track label</description>
+                        <type>textboxscrollup</type>
+                        <id>49</id>
+                        <posX>20</posX>
+                        <posY>340</posY>
+                        <width>465</width>
+                        <height>80</height>
+                        <label>#track</label>
+                        <font>font12</font>
+                        <align>left</align>
+                        <textcolor>ffffffff</textcolor>
+						<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+                </control>
+                <control>
+                        <description>listcontrol</description>
+                        <type>listcontrol</type>
+                        <id>50</id>
+          <posX>670</posX>
+          <posY>230</posY>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <height>510</height>
+          <width>800</width>
+          <textureHeight>55</textureHeight>
+          <scrollOffset>2</scrollOffset>
+          <font>fontLowerCase13</font>
+          <font2>fontLowerCase13</font2>
+          <IconXOff>5</IconXOff>
+          <IconYOff>5</IconYOff>
+          <textXOff>25</textXOff>
+          <itemWidth>65</itemWidth>
+          <itemHeight>65</itemHeight>
+          <keepaspectratio>yes</keepaspectratio>
+          <unfocusedAlpha>100</unfocusedAlpha>
+          <spinPosX>1249</spinPosX>
+          <spinPosY>690</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+                </control>
+                <import>common.window.xml</import>
+				<!--<import>common.overlays.xml</import>-->
+                <import>common.time.xml</import> 
+				    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>320</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	  <visible>Control.IsVisible(50)</visible>
+    </control>	
+        </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

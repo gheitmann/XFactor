@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>23371</id>
+  <defaultcontrol>51</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>yes</disabletopbar> 
+  <define>#header.hover:maxdome_background.png</define>
+  <controls>
+      
+    <control>
+      <type>image</type>
+      <description>BG</description>
+      <id>0</id>
+      <width>1280</width>
+      <height>720</height>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>movies background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#header.hover</texture>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>Top Title Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>77</posX>
+      <posY>11</posY>
+      <width>437</width>
+      <height>35</height>
+      <texture>tvtitlebg.png</texture>
+      <animation effect="slide" start="-514,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <type>fadelabel</type>
+      <description>Headline</description>
+      <id>1002</id>
+      <posX>200</posX>
+      <posY>3</posY>
+      <width>350</width>
+      <font>font12</font>
+      <align>left</align>
+      <visible>yes</visible>
+      <label>#maxheader.label</label>
+      <animation effect="slide" start="-514,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+         <type>image</type>
+         <description>login image</description>
+         <id>1200</id>
+         <posX>560</posX>
+         <posY>18</posY>
+         <width>15</width>
+         <height>15</height>
+         <texture>-</texture>   
+    </control>
+           
+    <control>
+      <description>Movielabel</description>
+      <type>fadelabel</type>
+      <id>1004</id>
+      <posX>750</posX>
+      <posY>240</posY>
+      <width>500</width>
+      <label>#max.selecteditem</label>
+      <align>left</align>
+      <font>xfactorTC14</font>
+      <textcolor>ffFFFFFF</textcolor>
+    </control>
+    <control>
+      <description>Price</description>
+      <type>label</type>
+      <id>1005</id>
+      <posX>750</posX>
+      <posY>362</posY>
+      <width>150</width>
+      <label>#max.price</label>
+      <align>center</align>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    
+    <control>
+         <description>Stars</description>
+         <type>image</type>
+         <id>1003</id>
+         <posX>750</posX>
+         <posY>300</posY>
+         <width>150</width>
+         <height>33</height>
+         <texture>#moviestars.image</texture>
+    </control>
+    
+    <control>
+      <description>Top</description>
+      <type>label</type>
+      <id>1006</id>
+      <posX>750</posX>
+      <posY>305</posY>
+      <width>150</width>
+      <height>38</height>
+      <label></label>
+      <align>left</align>
+      <font>xfactorTC11</font>
+      <textcolor>FFB2D4F5</textcolor>
+    </control>
+       
+    <control>
+         <description>Selected Cover</description>
+         <type>image</type>
+         <id>1010</id>
+         <posX>750</posX>
+         <posY>420</posY>
+         <width>170</width>
+         <height>245</height>
+         <texture>#selectedthumb</texture>
+    </control>
+
+<!--            :: Farbsondertasten ::            -->
+     
+    <control>
+      <description>Maxdome Red Button</description>
+      <type>button</type>
+      <id>1101</id>
+      <textureNoFocus>max_button_red.png</textureNoFocus>
+      <textureFocus>max_button_red_focus.png</textureFocus>
+      <posX>25</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height> 
+      <label>Gehe zu</label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font> 
+      <onleft>52</onleft>
+      <onright>1102</onright>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <action>9975</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Maxdome Green Button</description>
+      <type>button</type>
+      <id>1102</id>
+      <textureNoFocus>max_button_green.png</textureNoFocus>
+      <textureFocus>max_button_green_focus.png</textureFocus>
+      <posX>115</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label>Merkzettel</label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>1101</onleft>
+      <onright>1103</onright>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <action>9976</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Maxdome Yellow Button</description>
+      <type>button</type>
+      <id>1103</id>
+      <textureNoFocus>max_button_yellow.png</textureNoFocus>
+      <textureFocus>max_button_yellow_focus.png</textureFocus>
+      <posX>205</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label></label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>1102</onleft>
+      <onright>1104</onright>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <action>9977</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Maxdome Blue Button</description>
+      <type>button</type>
+      <id>1104</id>
+      <textureNoFocus>max_button_blue.png</textureNoFocus>
+      <textureFocus>max_button_blue_focus.png</textureFocus>
+      <posX>295</posX>
+      <posY>650</posY>
+      <width>88</width>
+      <height>22</height>
+      <label></label>
+      <textXOff></textXOff>
+      <textalign>center</textalign>
+      <textYOff></textYOff>
+      <font>font10</font>
+      <onleft>1103</onleft>
+      <onright>52</onright>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <action>9978</action>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control> 
+    
+
+    <!--            :: Covers + Filtermenu ::            -->
+    
+    <control>
+        <description>Menu_Filter</description>
+        <type>listcontrol</type>
+        <id>52</id>
+        <posX>1000</posX>
+        <posY>300</posY>
+        <width>250</width> 
+        <height>380</height> 
+        <!--   <textXOff>-10</textXOff> --> 
+        <onright>1101</onright>
+        <onleft>51</onleft>  
+	    <font>fontLowerCase13</font> 
+	    <font2>font10</font2> 
+	    <font3>font11</font3> 
+	    <textXOff>-20</textXOff> 
+	    <textYOff>5</textYOff> 
+	    <textXOff2>640</textXOff2> 
+	    <textYOff2>37</textYOff2> 
+	    <textXOff3>70</textXOff3> 
+	    <textYOff3>37</textYOff3> 
+	    <spinColor>FFFFFFFF</spinColor> 
+	    <itemWidth>30</itemWidth> 
+	    <itemHeight>30</itemHeight> 
+        <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <type>facadeview</type>
+      <id>51</id>
+      <control>
+        <description>Movie List</description>
+        <type>listcontrol</type>
+        <id>51</id>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <posX>756</posX>
+        <posY>317</posY>
+        <height>360</height>
+        <textXOff2>500</textXOff2>
+        <spinPosX>1249</spinPosX>
+        <spinPosY>690</spinPosY>
+        <spinAlign>Right</spinAlign>
+        <spinColor>ff006698</spinColor>
+        <spinCanFocus>no</spinCanFocus>
+      </control>
+      <control>
+        <description>Filmstrip view</description>
+        <type>filmstrip</type>
+        <id>51</id>
+        <onup>2</onup>
+        <onleft>50</onleft>
+        <posX>12</posX>
+        <posY>512</posY>
+        <width>1280</width>
+        <scrollOffset>4</scrollOffset>
+        <spinPosX>1300</spinPosX>
+        <spinPosY>720</spinPosY>
+        <spinWidth>24</spinWidth>
+        <spinHeight>24</spinHeight>
+        <spinColor>ffcccccc</spinColor>
+        <itemWidth>142</itemWidth>
+        <itemHeight>156</itemHeight>
+        <textureWidth>120</textureWidth>
+        <textureHeight>170</textureHeight>
+        <thumbWidth>106</thumbWidth>
+        <thumbHeight>156</thumbHeight>
+        <thumbPosX>7</thumbPosX>
+        <thumbPosY>7</thumbPosY>
+        <thumbs flipY="true" diffuse="diffusemirrorwide.png" />
+        <InfoImage></InfoImage>
+        <imageFolder>-</imageFolder>
+        <imageFolderFocus>thumbborder.png</imageFolderFocus>
+        <frame>-</frame>
+        <frameFocus>-</frameFocus>
+        <showFrame>no</showFrame>
+        <showFolder>yes</showFolder>
+        <showBackGround>no</showBackGround>
+        <showInfoImage>no</showInfoImage>
+        <thumbAnimation effect="zoom" start="100,100" end="120,120" time="110">focus</thumbAnimation>
+        <thumbAnimation effect="zoom" start="120,120" end="100,100" time="110">unfocus</thumbAnimation>
+      </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>51</id>
+          <posX>30</posX>
+          <posY>245</posY>
+          <unfocusedAlpha>190</unfocusedAlpha>
+          <width>700</width>
+          <height>420</height>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>thumbborder.png</imageFolderFocus>
+            <!-- smallicons -->
+            <itemWidth>135</itemWidth>
+            <itemHeight>200</itemHeight>
+            <textureWidth>120</textureWidth>
+            <textureHeight>170</textureHeight>
+            <thumbWidth>106</thumbWidth>
+            <thumbHeight>156</thumbHeight>
+            <thumbPosX>7</thumbPosX>
+            <thumbPosY>7</thumbPosY>
+            <!-- largeicons -->
+            <itemWidthBig>135</itemWidthBig>
+            <itemHeightBig>200</itemHeightBig>
+            <textureWidthBig>120</textureWidthBig>
+            <textureHeightBig>170</textureHeightBig>
+            <thumbWidthBig>106</thumbWidthBig>
+            <thumbHeightBig>156</thumbHeightBig>
+            <thumbPosXBig>7</thumbPosXBig>
+            <thumbPosYBig>7</thumbPosYBig>
+            <thumbZoom>yes</thumbZoom>
+            <enableFocusZoom>no</enableFocusZoom>
+          <onleft>1101</onleft>
+          <onright>52</onright>
+        </control>
+        <control>
+          <description>playlist listcontrol</description>
+          <type>playlistcontrol</type>
+          <id>51</id>
+          <scrollOffset>2</scrollOffset>
+          <spinPosX>1249</spinPosX>
+          <spinPosY>690</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <spinCanFocus>no</spinCanFocus>
+          <onleft>2</onleft>
+          <onright>2</onright>
+        </control>
+    </control>
+  
+    <!--<import>common.overlays.xml</import>-->
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    
+  </controls>
+</window>

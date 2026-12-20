@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>31</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:673</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9993</define>
+  <controls>
+    
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>150</posY>
+	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>550</width>		
+		<keepaspectratio>no</keepaspectratio>
+        <texture>list_background_focus.png</texture>  
+      <visible>control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>150</posY>
+	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>550</width>		
+		<keepaspectratio>no</keepaspectratio>
+        <texture>list_background_nofocus.png</texture> 	  
+      <visible>!control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>192</posY>
+	  	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>550</width>		
+		<keepaspectratio>no</keepaspectratio>
+        <texture>list_background_focus.png</texture> 
+      <visible>control.hasfocus(4)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>192</posY>
+	  	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>550</width>		
+		<keepaspectratio>no</keepaspectratio>
+        <texture>list_background_nofocus.png</texture> 
+      <visible>!control.hasfocus(4)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>234</posY>
+	  	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>550</width>		
+		<keepaspectratio>no</keepaspectratio>
+        <texture>list_background_focus.png</texture> 
+      <visible>control.hasfocus(3)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>234</posY>
+	  	  <posX>350</posX>
+	  	  		<height>35</height>
+		<width>550</width>		
+		<keepaspectratio>no</keepaspectratio>
+        <texture>list_background_nofocus.png</texture> 
+      <visible>!control.hasfocus(3)</visible>
+    </control>
+    
+    <control>
+      <description>Scroll Speed label horizontal</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>159</posY>
+      <label>1442</label>
+      <font>font12</font>
+      <textcolor>FFFFFFFF</textcolor>
+	  		<height>35</height>
+		<width>360</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Speedselect Horizontal</description>
+      <type>spincontrol</type>
+      <id>2</id>
+      <posX>814</posX>
+      <posY>164</posY>
+      <onup>17</onup>
+      <ondown>4</ondown>
+      <onleft>2</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>font12</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Scroll Speed label vertical</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>201</posY>
+      <label>1443</label>
+      <font>font12</font>
+      <textcolor>FFFFFFFF</textcolor>
+	  		<height>35</height>
+		<width>360</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Speedselect Vertical</description>
+      <type>spincontrol</type>
+      <id>4</id>
+      <posX>814</posX>
+      <posY>206</posY>
+      <onup>2</onup>
+      <ondown>3</ondown>
+      <onleft>4</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>font12</font>
+	  
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>FPS label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>243</posY>
+      <label>973</label>
+      <font>font12</font>
+      <textcolor>FFFFFFFF</textcolor>
+	  		<height>35</height>
+		<width>360</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>FPS select</description>
+      <type>spincontrol</type>
+      <id>3</id>
+      <posX>814</posX>
+      <posY>248</posY>
+      <onup>4</onup>
+      <ondown>2</ondown>
+      <onleft>3</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>font12</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>currentFPS count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>844</posX>
+      <posY>285</posY>
+      <label>(#fps)</label>
+      <font>font12</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    
+    
+    <control>
+      <description>Example value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>350</posX>
+      <posY>367</posY>
+      <width>533</width>
+      <label>675</label>
+      <font>font12</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>TagLine value</description>
+      <type>fadelabel</type>
+      <id>25</id>
+      <posX>350</posX>
+      <posY>404</posY>
+      <width>800</width>
+      <label>-</label>
+      <font>fontLowerCase13</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Description1</description>
+      <type>textboxscrollup</type>
+      <id>26</id>
+      <posX>350</posX>
+      <posY>451</posY>
+      <width>800</width>
+      <height>180</height>
+      <label>-</label>
+      <font>fontLowerCase13</font>
+      <textcolor>ffFFFFFF</textcolor>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>

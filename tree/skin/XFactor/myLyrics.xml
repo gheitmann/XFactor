@@ -1,0 +1,1619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <id>90478</id>
+  <defaultcontrol>20</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Lyrics</define>
+  <define>#header.BG.colordiffuse:70ffffff</define>
+  <disabletopbar>yes</disabletopbar>
+  <define>#usePlayFanart:Yes</define>
+  <!--Default ffffffff-->
+  <!--Default tvguidebg.png-->
+  <controls>
+    
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919295</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919296</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+	
+    <control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919294</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>		
+	
+		  <control>
+		<description>music background image</description>
+		<id>0</id>
+		<type>multiimage</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<imagepath>music</imagepath>
+		<timeperimage>30000</timeperimage>
+		<fadetime>800</fadetime>
+		<loop>yes</loop>
+		<randomize>True</randomize>		
+  <visible>!control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 1</description>
+	  <id>897689</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop1.play</texture>  
+	  <visible>control.isvisible(91919295)+control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>897688</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop2.play</texture>  
+	  <visible>control.isvisible(91919296)+control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+	</control>
+		
+	
+<!--BACKGROUND OVERLAY START 
+<control>
+  <description>Background Overlay</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_overlay.png</texture>
+</control>
+BACKGROUND OVERLAY END-->	
+	
+	<control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black_transp_overlay2.png</texture>
+    </control>			
+
+		<control>
+		<description>Overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>music_now_playing_overlay.png</texture>		
+	</control>  	
+
+	
+    <control>
+      <type>label</type>
+      <description>LrcPick status</description>
+      <id>1011</id>
+  <posX>470</posX> 
+  <posY>1</posY> 
+  <font>font12</font> 
+  <align>right</align> 
+  <textcolor>ffffffff</textcolor> 
+      <label></label>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Top Title Extension</description>
+      <id>2</id>
+      <posX>15</posX>
+      <posY>46</posY>
+      <font>font12</font>
+      <align>left</align>
+      <label>Titel</label>
+	  <visible>no</visible>
+    </control>
+    <control>
+      <description>Status</description>
+      <type>label</type>
+      <id>11</id>
+      <posX>20</posX>
+      <posY>60</posY>
+	  <width>1280</width>
+	  <align>center</align>
+      <font>fontLowerCase14</font>
+	  <textcolor>ff99CCCC</textcolor>
+      <label>No media playing</label>
+    </control>
+    <control>
+      <description>menu background image</description>
+      <type>image</type>
+      <id>34</id>
+      <posX>0</posX>
+      <posY>566</posY>
+      <width>1280</width>
+      <height>158</height>
+      <texture>-</texture>
+      <visible>no</visible>
+    </control>
+
+    <control>
+      <description>The Lyric area basic</description>
+      <type>textbox</type>
+      <id>20</id>
+          <posY>57</posY>
+		  <posX>270</posX>
+		  <height>400</height>
+		  <width>780</width>
+      <onleft>7307101</onleft>
+      <onright>7307101</onright>
+      <onup>7307101</onup>
+      <ondown>7307101</ondown>
+      <label>-</label>
+      <seperator>----------------------------------------------------------------------------------------------</seperator>
+      <text>6</text>
+      <font>fontLowerCase14</font>
+      <spinPosX>1100</spinPosX>
+      <spinPosY>690</spinPosY>
+      <spinColor>ff909090</spinColor>
+	  <spinAlign>Left</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>		
+	  <!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <description>The Lyric area</description>
+      <id>1020</id>
+          <posY>57</posY>
+		  <posX>270</posX>
+		  <height>400</height>
+		  <width>780</width>
+      <onleft>7307101</onleft>
+      <onright>7307101</onright>
+      <onup>7307101</onup>
+      <ondown>7307101</ondown>
+      <seperator>----------------------------------------------------------------------------------------------</seperator>
+      <text>6</text>
+      <font>fontLowerCase14</font>
+      <spinPosX>1100</spinPosX>
+      <spinPosY>690</spinPosY>
+      <spinColor>ff909090</spinColor>
+	  <spinAlign>Left</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+				<textureUp>arrow_round_right_nofocus.png</textureUp>
+		<textureDown>arrow_round_left_nofocus.png</textureDown>
+		<textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+		<textureDownFocus>arrow_round_left_focus.png</textureDownFocus>		
+		<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+	  <!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+    </control>
+
+	
+    <control>
+      <type>image</type>
+      <description>title image</description>
+      <id>35</id>
+      <posX>113</posX>
+      <posY>26</posY>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>nowplaying background</description>
+      <type>image</type>
+      <id>31</id>
+      <posX>898</posX>
+      <posY>112</posY>
+      <width>360</width>
+      <height>360</height>
+      <texture>-</texture>
+    </control>
+
+	    <control>
+	  <description>Music Thumb Default</description>
+      <id>78</id>
+      <type>image</type>
+      <posX>18</posX>
+      <posY>480</posY>
+      <width>206</width>
+      <height>208</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>      
+	  <visible>!Control.hasthumb(112)</visible>
+    </control>
+    <control>
+	  <description>Music Thumb</description>
+      <id>112</id>
+      <type>image</type>
+      <posX>18</posX>
+      <posY>480</posY>
+      <width>206</width>
+      <height>208</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture flipY="true" diffuse="Thumb_Mask.png">selectedthumb</texture>      
+    </control>	
+    	    <control>
+      <description>Frame Music</description>
+      <type>image</type>
+      <id>78</id>
+      <posX>2</posX>
+      <posY>470</posY>
+      <width>235</width>
+      <height>229</height>
+      <texture>poster_frame_rounder_corners_flip.png</texture>	    
+    </control>
+
+	
+	
+    <control>
+      <description>Now playing</description>
+      <type>fadelabel</type>
+      <id>30</id>
+      <posX>2450</posX>
+      <posY>50</posY>
+      <width>580</width>
+      <height>26</height>
+      <label>4540</label>
+      <font>xfactorTC14</font>
+<!--	  <visible>no</visible>-->
+    </control>
+	
+	<control>
+      <type>fadelabel</type>
+      <description>artist label shadow</description>
+      <id>0</id>
+      <posX>271</posX>
+      <posY>466</posY>
+      <width>1000</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>font32</font>	  
+	  <textcolor>ff000000</textcolor>
+    </control>
+	
+	<control>
+      <type>fadelabel</type>
+      <description>artist label shadow</description>
+      <id>32</id>
+      <posX>270</posX>
+      <posY>465</posY>
+      <width>1000</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>font32</font>	  
+    </control>
+	
+	
+    <control>
+      <type>fadelabel</type>
+      <description>album label shadow</description>
+      <id>0</id>
+      <posX>271</posX>
+      <posY>526</posY>
+      <width>530</width>
+      <height>26</height>
+      <label>#Play.Current.Album | #Play.Current.Year</label>
+      <font>fontLowerCase18</font>
+	  <textcolor>ff000000</textcolor>
+	  <animation effect="fade" start="0" end="90" time="10" reversible="false">WindowOpen</animation>
+    </control>	
+    <control>
+      <type>fadelabel</type>
+      <description>album label</description>
+      <id>26</id>
+      <posX>270</posX>
+      <posY>525</posY>
+      <width>530</width>
+      <height>26</height>
+      <label>#Play.Current.Album | #Play.Current.Year</label>
+      <font>fontLowerCase18</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" start="0" end="80" time="10" reversible="false">WindowOpen</animation>
+    </control>	
+    
+		<control>
+      <type>fadelabel</type>
+      <description>track label shadow</description>
+      <id>0</id>
+      <posX>271</posX>
+      <posY>562</posY>
+      <width>1000</width>
+      <height>26</height>
+      <label>#Play.Current.Title [#duration]</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ff000000</textcolor>
+	  <animation effect="fade" start="0" end="90" time="10" reversible="false">WindowOpen</animation>
+    </control> 		
+		<control>
+      <type>fadelabel</type>
+      <description>track label</description>
+      <id>30</id>
+      <posX>270</posX>
+      <posY>561</posY>
+      <width>1000</width>
+      <height>26</height>
+      <label>#Play.Current.Title [#duration]</label>
+      <font>fontLowerCase16</font>
+	  <textcolor>ffffffff</textcolor> 
+	  <animation effect="fade" start="0" end="80" time="10" reversible="false">WindowOpen</animation>
+    </control> 	
+
+	
+	 		<control>
+      <type>imagelist</type>
+      <id>1337</id>
+      <posX>267</posX>
+      <posY>597</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>star_empty.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Play.Current.Rating</percentage>      
+    </control>
+	
+	<control>
+	  <description>Star Rating Value</description>
+	  <id>0</id>
+	  <type>label</type>
+	  <label>(#Play.Current.Rating / 10)</label>
+	  <posX>396</posX>
+	  <posY>596</posY>
+	  <width>200</width>
+	  <align>left</align>
+	  <font>fontLowerCase13</font>
+	  <textcolor>ff000000</textcolor>	  
+	</control>	
+	
+	<control>
+	  <description>Star Rating Value</description>
+	  <id>0</id>
+	  <type>label</type>
+	  <label>(#Play.Current.Rating / 10)</label>
+	  <posX>395</posX>
+	  <posY>595</posY>
+	  <width>200</width>
+	  <align>left</align>
+	  <font>fontLowerCase13</font>
+	  <textcolor>ff99CCCC</textcolor> 
+	</control>	
+	  		
+	  	
+	<control>
+      <description>play time shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <width>270</width>
+      <height>40</height>
+      <posX>601</posX>
+      <posY>636</posY>
+      <align>left</align>
+      <label>#currentplaytime</label>
+      <textcolor>ff000000</textcolor>
+      <font>xfactorTC30</font>	  
+	  <animation effect="fade" start="0" end="20" time="10" reversible="false">WindowOpen</animation>
+    </control>		
+	<control>
+      <description>play time</description>
+      <type>label</type>
+      <id>24</id>
+      <width>270</width>
+      <height>40</height>
+      <posX>600</posX>
+      <posY>635</posY>
+      <align>left</align>
+      <label>#currentplaytime</label>
+      <textcolor>FFFFFFFF</textcolor>
+      <font>xfactorTC30</font>	
+	  <animation effect="fade" start="0" end="10" time="10" reversible="false">WindowOpen</animation>	  
+    </control>	
+
+    
+	
+    <control>
+      <type>label</type>
+      <description>up next label shadow</description>
+      <id>0</id>
+      <posX>271</posX>
+      <posY>641</posY>
+      <label>4541</label>
+      <font>font14</font>   
+	<textcolor>ff000000</textcolor>
+    </control>	
+    <control>
+      <type>label</type>
+      <description>up next label</description>
+      <id>0</id>
+      <posX>270</posX>
+      <posY>640</posY>
+      <label>4541</label>
+      <font>font14</font>   
+	<textcolor>ff99CCCC</textcolor> 
+    </control>	
+    
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label shadow</description>
+      <id>0</id>
+      <posX>321</posX>
+      <posY>667</posY>
+      <width>220</width>
+      <label>#Play.Next.Artist</label>
+      <font>font12</font>     
+		<textcolor>ff000000</textcolor>	  
+    </control>		
+	
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>123</id>
+      <posX>320</posX>
+      <posY>666</posY>
+      <width>220</width>
+      <label>#Play.Next.Artist</label>
+      <font>font12</font>      
+    </control>	
+    
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label shadow</description>
+      <id>0</id>
+      <posX>321</posX>
+      <posY>687</posY>
+      <width>220</width>
+      <label>#Play.Next.Title</label>
+      <font>font12</font>      
+	  <textcolor>ff000000</textcolor>
+    </control>		
+	
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>121</id>
+      <posX>320</posX>
+      <posY>686</posY>
+      <width>220</width>
+      <label>#Play.Next.Title</label>
+      <font>font12</font>      
+    </control>				  
+    
+	<control>
+      <type>label</type>
+      <description>dummy label</description>
+      <id>9867891</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <label></label>
+	  <visible>Control.HasText(123)</visible>	
+    </control>
+	
+	    <control>
+	  <description>Music Next Thumb Default</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>271</posX>
+      <posY>668</posY>
+      <width>45</width>
+      <height>45</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>      
+	  <visible>Control.IsVisible(9867891)+!Control.hasthumb(987893)</visible>
+    </control>	
+    <control>
+	  <description>Music Next Thumb</description>
+      <id>987893</id>
+      <type>image</type>
+      <posX>271</posX>
+      <posY>668</posY>
+      <width>45</width>
+      <height>45</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#Play.Next.Thumb</texture>      
+    </control>	
+    	    <control>
+      <description>Frame Next Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>268</posX>
+      <posY>666</posY>
+      <width>50</width>
+      <height>49</height>
+      <texture>poster_frame_rounder_corners_flip.png</texture>
+	  <visible>Control.IsVisible(9867891)</visible>	
+    </control>		
+	
+	
+    <control>
+      <description>year label</description>
+      <type>fadelabel</type>
+      <id>27</id>
+      <posX>2450</posX>
+      <posY>120</posY>
+      <width>580</width>
+      <label>#Play.Current.Year</label>
+      <font>font12</font>
+	  <visible>no</visible>
+    </control>
+    <control>
+      <description>titel info label</description>
+      <type>fadelabel</type>
+      <id>30</id>
+      <posX>2450</posX>
+      <posY>140</posY>
+      <width>580</width>
+      <label>#Play.Current.Title</label>
+      <font>font12</font>
+      <visible>no</visible>
+    </control>
+
+    <control>
+      <description>track nr info label</description>
+      <type>fadelabel</type>
+      <id>33</id>
+      <posX>2912</posX>
+      <posY>570</posY>
+      <width>600</width>
+      <height>28</height>
+      <label>#Play.Current.Track</label>
+      <textcolor>ffffffff</textcolor>
+      <font>font12</font>
+	  <visible>no</visible>
+    </control>
+
+		<control>
+			<type>image</type>
+			<id>117</id>
+			<posX>2223</posX>
+			<posY>679</posY>
+			<width>231</width>
+			<height>12</height>
+			<texture>osdprogressback.png</texture>
+			<!--	  <visible>no</visible>-->
+		</control>
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>118</id>
+			<posX>2213</posX>
+			<posY>675</posY>
+			<width>260</width>
+			<label>#percentage</label>
+			<texturebg>-</texturebg>
+			<lefttexture>osdprogressleft.png</lefttexture>
+			<midtexture>osdprogressmid.png</midtexture>
+			<righttexture>osdprogressright.png</righttexture>
+			          <!--<visible>player.hasmedia</visible>-->
+					  <!--	  <visible>no</visible>-->
+		</control>
+
+    <control>
+      <description>track duration label</description>
+      <type>label</type>
+      <id>25</id>
+      <posX>2434</posX>
+      <posY>255</posY>
+      <label>#duration</label>
+      <font>fontLowerCase14</font>
+      <align>right</align>
+      <textcolor>80ffffff</textcolor>
+	  <!--	  <visible>no</visible>-->
+    </control>
+
+
+		<control>
+      <description>Lyrics Label</description>
+      <type>label</type>
+      <id>13</id>
+      <posX>2250</posX>
+      <posY>275</posY>
+      <width>865</width>
+      <label>Lyrics</label>
+      <font>font18</font>
+	  <textcolor>ff99CCCC</textcolor>
+	  <align>left</align>
+	  <!--	  <visible>no</visible>-->
+    </control>
+	
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>400</id>
+          <posY>57</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <colordiffuse>80ffffff</colordiffuse>
+      <label>line 0</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>500</id>
+          <posY>57</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 0</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>401</id>
+          <posY>87</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 1</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>501</id>
+          <posY>87</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 1</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>402</id>
+          <posY>117</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 2</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>502</id>
+          <posY>117</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 2</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>403</id>
+          <posY>147</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 3</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>503</id>
+          <posY>147</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 3</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>404</id>
+          <posY>177</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 4</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>504</id>
+          <posY>177</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 4</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>405</id>
+          <posY>207</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 5</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>505</id>
+          <posY>207</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 5</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>406</id>
+          <posY>237</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 6</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>506</id>
+          <posY>237</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 6</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>407</id>
+          <posY>267</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 7</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>507</id>
+          <posY>267</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 7</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>408</id>
+          <posY>297</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 8</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>508</id>
+          <posY>297</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 8</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>409</id>
+          <posY>327</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 9</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>509</id>
+          <posY>327</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 9</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>410</id>
+          <posY>357</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 10</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>510</id>
+          <posY>357</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 10</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>411</id>
+          <posY>387</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 11</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>511</id>
+          <posY>387</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 11</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>412</id>
+          <posY>417</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 12</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>512</id>
+          <posY>417</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 12</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+
+
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>300</id>
+          <posY>57</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <colordiffuse>80ffffff</colordiffuse>
+      <label>line 0</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 0</description>
+      <id>200</id>
+          <posY>57</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 0</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+      <disabledcolor>ffffffff</disabledcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>301</id>
+          <posY>87</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 1</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 1</description>
+      <id>201</id>
+          <posY>87</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 1</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>302</id>
+          <posY>117</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 2</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 2</description>
+      <id>202</id>
+          <posY>117</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 2</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>303</id>
+          <posY>147</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 3</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 3</description>
+      <id>203</id>
+          <posY>147</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 3</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>304</id>
+          <posY>177</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 4</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 4</description>
+      <id>204</id>
+          <posY>177</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 4</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>305</id>
+          <posY>207</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 5</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 5</description>
+      <id>205</id>
+          <posY>207</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 5</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>306</id>
+          <posY>237</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 6</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 6</description>
+      <id>206</id>
+          <posY>237</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 6</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>307</id>
+          <posY>267</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 7</label>
+
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 7</description>
+      <id>207</id>
+          <posY>267</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 7</label>
+
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>308</id>
+          <posY>297</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 8</label>
+
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 8</description>
+      <id>208</id>
+          <posY>297</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 8</label>
+
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>309</id>
+          <posY>327</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 9</label>
+
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 9</description>
+      <id>209</id>
+          <posY>327</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 9</label>
+
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>310</id>
+          <posY>357</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 10</label>
+
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 10</description>
+      <id>210</id>
+          <posY>357</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 10</label>
+
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>311</id>
+          <posY>387</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 11</label>
+
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 11</description>
+      <id>211</id>
+          <posY>387</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 11</label>
+
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>312</id>
+          <posY>417</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <font>fontLowerCase14</font>
+      <label>line 12</label>
+
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>line 12</description>
+      <id>212</id>
+          <posY>417</posY>
+		  <posX>270</posX>
+		  <width>780</width>
+      <label>line 12</label>
+      <font>fontLowerCase14</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+
+
+    <control>
+      <type>label</type>
+      <description>time 0</description>
+      <id>600</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>124</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 1</description>
+      <id>601</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>156</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 2</description>
+      <id>602</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>188</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 3</description>
+      <id>603</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>220</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 4</description>
+      <id>604</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>252</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 5</description>
+      <id>605</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>284</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 6</description>
+      <id>606</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>316</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 7</description>
+      <id>607</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>348</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 8</description>
+      <id>608</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>380</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 9</description>
+      <id>609</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>412</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 10</description>
+      <id>610</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>444</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 11</description>
+      <id>611</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>476</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>time 12</description>
+      <id>612</id>
+      <width>100</width>
+      <posX>16</posX>
+      <posY>508</posY>
+      <label>(xx:xx:xx)</label>
+      <font>fontLowerCase14</font>
+      <textcolor>80ffffff</textcolor>
+    </control>
+	
+	
+         <control>
+      <type>group</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>20</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>				
+      <control>
+        <id>7307101</id>
+        <label>924</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>870</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>20</onleft>
+		  <onright>20</onright>
+          <onup>950</onup>
+		  <ondown>950</ondown>		
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus></textureNoFocus>
+      </control>	
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>870</posX>
+      <posY>37</posY>
+      <width>360</width>
+      <height>245</height>
+      <texture>drop_down_menu_bg.png</texture>	
+	  <animation effect="fade" start="0" end ="100" time=" 250" acceleration=" -0.4" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(950)|Control.HasFocus(951)|Control.HasFocus(952)|Control.HasFocus(953)|Control.HasFocus(954)|Control.HasFocus(955)|Control.HasFocus(956)|Control.HasFocus(957)|Control.HasFocus(958)</visible>
+    </control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+		<visible>Control.HasFocus(7307101)|Control.HasFocus(950)|Control.HasFocus(951)|Control.HasFocus(952)|Control.HasFocus(953)|Control.HasFocus(954)|Control.HasFocus(955)|Control.HasFocus(956)|Control.HasFocus(957)|Control.HasFocus(958)</visible>
+        <posX>880</posX>
+        <posY>40</posY>
+<!--		<id>24</id>-->
+		<layout>StackLayout</layout>
+    
+
+	<control>
+            <id>950</id>
+            <!--<visible>player.playing</visible>-->
+            <description>Find LRC</description>
+            <type>button</type>
+			<width>337</width>
+			<onup>20</onup>
+            <onleft>20</onleft>
+			<onright>20</onright>
+            <ondown>951</ondown>
+            <label>Find LRC</label>     
+          </control>
+	
+          <control>
+            <id>951</id>
+            <!--<visible>!Control.IsVisible(200)</visible>-->
+            <description>Find lyric</description>
+            <type>button</type>
+            <onleft>20</onleft>
+			<onright>20</onright>
+            <onup>950</onup>
+            <ondown>952</ondown>
+            <label>Find lyric</label>
+          </control>
+          <control>
+            <id>952</id>
+            <!--<visible>!Control.IsVisible(50)</visible>-->
+            <description>Make LRC</description>
+            <type>button</type>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>951</onup>
+            <ondown>953</ondown>
+            <label>Make LRC</label>
+          </control>
+          <control>
+            <id>953</id>
+            <!--<visible>!Control.IsVisible(50)</visible>-->
+            <description>Translate</description>
+            <type>button</type>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>952</onup>
+            <ondown>954</ondown>
+            <label>Translate</label>
+          </control>
+
+          <control>
+            <id>954</id>
+            <!--<visible>!Control.IsVisible(50)</visible>-->
+            <description>LRC pick</description>
+            <type>button</type>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>953</onup>
+            <ondown>955</ondown>
+            <label>Pick LRC</label>
+          </control>
+
+          <control>
+            <id>955</id>
+            <!--<visible>!Control.IsVisible(50)</visible>-->
+            <description>LRC pick</description>
+            <type>togglebutton</type>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>954</onup>
+            <ondown>956</ondown>
+            <label>Scroll lyric</label>
+					 <textureFocus>dropdown_togglebutton_on.png</textureFocus>
+    <textureNoFocus>dropdown_togglebutton_nof_on.png</textureNoFocus>
+    <AltTextureFocus>dropdown_togglebutton_off.png</AltTextureFocus>
+    <AltTextureNoFocus>dropdown_togglebutton_nof_off.png</AltTextureNoFocus>
+          </control>
+
+          <control>
+            <id>956</id>
+            <!--<visible>!Control.IsVisible(50)</visible>-->
+            <description>Scroll lyric</description>
+            <type>label</type>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>955</onup>
+            <ondown>957</ondown>
+            <label></label>
+          </control>
+          
+          <control>
+            <description>Current Playlist</description>
+            <type>button</type>
+            <id>957</id>
+            <label>4555</label>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>956</onup>
+            <ondown>958</ondown>
+            <hyperlink>500</hyperlink>
+          </control>
+          <control>
+            <description>Now playing</description>
+            <type>button</type>
+            <id>958</id>
+            <label>4540</label>
+			<onleft>20</onleft>
+			<onright>20</onright>
+            <onup>957</onup>
+            <ondown>20</ondown>
+            <hyperlink>510</hyperlink>
+          </control>
+      </control>
+    </control>
+	
+	<control>
+      <id>50</id>
+      <!--<visible>yes</visible>-->
+      <description>Find LRC</description>
+      <type>button</type>
+      <onleft>950</onleft>
+      <onright>950</onright>
+      <posX>100</posX>
+      <posY>125</posY>
+      <label>Tag</label>
+      <width>75</width>
+	  <visible>yes</visible>
+    </control>
+	
+    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+      <posX>1</posX>
+      <posY>1</posY>
+      <visible>no</visible>
+    </control>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+			<control>
+			<description>Menu backgroung</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>-2</posY>
+			<width>944</width>
+			<height>35</height>
+			<texture>clock_menu_bg.png</texture>
+		</control>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  <!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

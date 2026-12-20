@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>dummy (visible when music is playing)</description>
+      <type>label</type>
+      <id>3337</id>
+      <posX>2000</posX>
+      <label>#Play.Current.Album</label>
+      <visible>player.hasmedia+control.hastext(3337)</visible>
+    </control>
+    <control>
+      <description>dummy (visible when there is a next track)</description>
+      <type>label</type>
+      <id>3338</id>
+      <posX>2000</posX>
+      <label>#Play.Next.Title</label>
+      <visible>player.hasmedia+control.hastext(3338)</visible>
+    </control>    
+
+
+    <control>
+      <description>dummy artist info label</description>
+      <type>label</type>
+      <id>898978</id>
+      <posX>2000</posX>
+      <posY>195</posY>
+      <width>265</width>
+      <height>40</height>
+      <label>#Play.Current.Title</label>
+      <textcolor>ffffffff</textcolor>
+	  <align>left</align>
+      <font>xfactorTC10</font>
+      <visible>!control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>		
+	
+		<control>
+      <description>Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>280</posX>
+      <posY>-2</posY>
+	  <width>1000</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	  <visible>player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+    
+
+    <!--                                    :: MUSIC OVERLAY IN BASIC HOME ::                                    -->
+	
+
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <id>981452</id>
+	  <posX>1116</posX>
+	  <posY>52</posY>
+	  <width>150</width>
+	  <height>150</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#Play.Current.Thumb</texture>
+      <visible>control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+	
+	    <control>
+      <description>Bg Now Playing Music</description>
+      <type>image</type>
+      <id>0</id>
+	  <posX>1105</posX>
+	  <posY>45</posY>
+	  <width>172</width>
+	  <height>164</height>
+      <texture>poster_frame_rounder_corners_small.png</texture>
+      <visible>control.hasthumb(981452)+control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+	
+		    <control>
+      <description>Now Playing Music Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>302</posX>
+      <posY>3</posY>
+      <width>23</width>
+      <height>23</height>
+      <texture>now_playing_button.png</texture>
+      <visible>control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+	
+    <control>
+      <description>Now Playing Info label Music 1</description>
+      <type>label</type>
+      <id>0</id>
+      <width>940</width>
+      <height>40</height>
+      <posX>335</posX>
+      <posY>2</posY>
+      <label>4540</label>
+      <textcolor>ff909090</textcolor>
+	  <align>left</align>
+      <font>font12</font>
+      <visible>control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>	
+	
+	<control>
+      <description>Now Playing Info label Music 2</description>
+      <type>label</type>
+      <id>0</id>
+      <width>795</width>
+      <height>40</height>
+      <posX>480</posX>
+      <posY>2</posY>
+      <label>#Play.Current.Artist  +++  #Play.Current.Album  +++  #Play.Current.Title  +++  #currentplaytime / #duration</label>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+      <font>font12</font>
+      <visible>control.isvisible(3337)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>	
+    
+    
+    <!--                                    :: VIDEO OVERLAY IN BASIC HOME ::                                    -->
+
+
+	
+			<control>
+      <description>BG focus video</description>
+      <type>image</type>
+      <id>0</id>
+	  <posX>1020</posX>
+	  <posY>40</posY>
+	  <width>260</width>
+	  <height>167</height>
+      <texture>cd_glass_frame.png</texture>
+	  <visible>control.hasfocus(17)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>      
+    </control>	
+	
+				<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>1025</posX>
+	  <posY>45</posY>
+	  <width>250</width>
+	  <height>157</height>
+	  <texture>lcd_flat.png</texture>	  
+	  <visible>!control.isvisible(3337)+control.hastext(898978)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+	</control>
+	
+	    <control>
+      <description>video preview window BACKGROUND</description>
+      <type>button</type>
+      <id>17</id>
+	  <posX>1042</posX>
+	  <posY>58</posY>
+	  <width>215</width>
+	  <height>128</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <action>18</action>
+      <ondown>77032</ondown>
+	  <onup>77032</onup>
+      <onright>77032</onright>
+      <onleft>77032</onleft>
+      <visible>!control.isvisible(3337)+control.hastext(898978)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+	
+    <control>
+      <description>video preview window</description>
+      <type>videowindow</type>
+      <id>0</id>
+	  <posX>1042</posX>
+	  <posY>58</posY>
+	  <width>215</width>
+	  <height>128</height>
+      <textureFocus>-</textureFocus>
+	  <keepaspectratio>false</keepaspectratio>	  
+      <visible>!control.isvisible(3337)+control.hastext(898978)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>
+
+
+	
+  <control>
+      <description>Now Playing Video Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>302</posX>
+      <posY>3</posY>
+      <width>23</width>
+      <height>23</height>
+      <texture>now_playing_button.png</texture>
+      <visible>!control.isvisible(3337)+control.hastext(898978)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>	
+	
+    <control>
+      <description>Now Playing Info label Video 1</description>
+      <type>label</type>
+      <id>0</id>
+      <width>940</width>
+      <height>40</height>
+      <posX>335</posX>
+      <posY>2</posY>
+      <label>4540</label>
+      <textcolor>ff909090</textcolor>
+	  <align>left</align>
+      <font>font12</font>
+      <visible>!control.isvisible(3337)+control.hastext(898978)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>		
+
+    <control>
+      <description>Now Playing Info label Video 2</description>
+      <type>label</type>
+      <id>0</id>
+      <width>795</width>
+      <height>40</height>
+      <posX>480</posX>
+      <posY>2</posY>
+      <label>#Play.Current.Title   +++   #Play.Current.Genre   +++   #currentplaytime / #duration</label>
+      <textcolor>ffffffff</textcolor>
+	  <align>left</align>
+      <font>font12</font>
+      <visible>!control.isvisible(3337)+control.hastext(898978)+player.hasmedia+![window.istopmost(0)|window.istopmost(34)]</visible>
+    </control>	              
+	
+	
+  </controls>
+</window>

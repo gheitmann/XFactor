@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>25651</id>
+  <defaultcontrol>35</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar> 
+  <controls>
+       <control>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>270</posX>
+                        <posY>215</posY>
+                        <width>743</width>
+                        <height>507</height>
+                        <texture>dialog_743_507.png</texture>
+                </control>	
+			
+
+                <control>
+                        <description>exit button</description>
+                        <type>button</type>
+                        <id>34</id>
+                        <posX>951</posX>
+                        <posY>244</posY>
+                        <width>25</width>
+                        <height>25</height>
+                        <textureFocus>button_close_focus.png</textureFocus>
+                        <textureNoFocus>button_close_nofocus.png</textureNoFocus>
+                        <label>-</label>
+                        <onleft>36</onleft>
+                        <onright>34</onright>
+                        <ondown>35</ondown>
+                        <onup>34</onup>
+                </control>
+				
+    <control>
+                        <description>list to show channels</description>
+                        <type>listcontrol</type>
+                        <id>35</id>
+                        <posX>293</posX>
+                        <posY>305</posY>
+                        <width>695</width>
+                        <height>420</height>
+                        <spinPosY>285</spinPosY>
+                        <spinPosX>970</spinPosX>
+                        <font>font11</font>
+                        <font2>font11</font2>
+                        <font3>fontLowerCase14</font3>
+                        <textcolor>ffffffff</textcolor>
+                        <textcolor2>ffffffff</textcolor2>
+                        <textcolor3>ffffffff</textcolor3>
+                        <remoteColor>ff99CCCC</remoteColor>
+                        <unfocusedAlpha>200</unfocusedAlpha>
+                        <textXOff>30</textXOff>
+                        <textYOff>30</textYOff>
+                        <textXOff2>681</textXOff2>
+                        <textYOff2>30</textYOff2>
+                        <textXOff3>70</textXOff3>
+                        <textYOff3>5</textYOff3>
+                        <IconXOff>5</IconXOff>
+                        <IconYOff>5</IconYOff>
+                        <itemWidth>25</itemWidth>
+                        <itemHeight>25</itemHeight>
+                        <spaceBetweenItems>0</spaceBetweenItems>
+                        <textureHeight>56</textureHeight>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <onleft>36</onleft>
+                        <onright>34</onright>
+                </control>
+                <control>
+                        <description>list to show channels with logos</description>
+                        <type>listcontrol</type>
+                        <id>37</id>
+                        <posX>293</posX>
+                        <posY>305</posY>
+                        <width>695</width>
+                        <height>420</height>
+                        <spinPosY>285</spinPosY>
+                        <spinPosX>970</spinPosX>
+                        <font>font11</font>
+                        <font2>font11</font2>
+                        <font3>fontLowerCase14</font3>
+                        <textcolor>ffffffff</textcolor>
+                        <textcolor2>ffffffff</textcolor2>
+                        <textcolor3>ffffffff</textcolor3>
+                        <remoteColor>ff99CCCC</remoteColor>
+                        <unfocusedAlpha>200</unfocusedAlpha>
+                        <textXOff>30</textXOff>
+                        <textYOff>30</textYOff>
+                        <textXOff2>681</textXOff2>
+                        <textYOff2>30</textYOff2>
+                        <textXOff3>70</textXOff3>
+                        <textYOff3>2</textYOff3>
+                        <IconXOff>5</IconXOff>
+                        <IconYOff>5</IconYOff>
+                        <PinIconXOff>656</PinIconXOff>
+                        <PinIconYOff>5</PinIconYOff>
+                        <PinIconWidth>25</PinIconWidth>
+                        <PinIconHeight>25</PinIconHeight>
+                        <itemWidth>49</itemWidth>
+                        <itemHeight>49</itemHeight>
+                        <spaceBetweenItems>0</spaceBetweenItems>
+                        <textureHeight>56</textureHeight>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <onleft>36</onleft>
+                        <onright>34</onright>
+                </control>
+
+                <control>
+                        <description>groups spin control</description>
+                        <type>spincontrol</type>
+                        <id>36</id>
+						<posX>367</posX>
+                        <posY>287</posY>
+                        <showrange>no</showrange>
+                        <orientation>horizontal</orientation>
+                        <font>font12</font>
+						<textcolor>ff99CCCC</textcolor> 
+                        <textureUp>arrow_round_right_nofocus.png</textureUp>
+                        <textureDown>arrow_round_left_nofocus.png</textureDown>
+                        <textureUpFocus>arrow_round_right_focus.png</textureUpFocus>
+                        <textureDownFocus>arrow_round_left_focus.png</textureDownFocus>
+                        <ondown>35</ondown>
+                        <onup>36</onup>
+                        <onright>34</onright>
+                        <onleft>36</onleft>
+                        <align>left</align>
+                </control>	
+   
+			<control>
+                        <description>Heading</description>
+                        <type>label</type>
+                        <id>4</id>
+                        <posX>363</posX>
+                        <posY>236</posY>
+                        <width>700</width>
+                        <label>10105</label>
+                        <font>font22</font>
+                        <textcolor>ffffffff</textcolor>
+                        <align>left</align>
+                </control>
+                <control>
+                        <description>time label</description>
+                        <id>0</id>
+                        <type>label</type>
+                        <posX>941</posX>
+                        <posY>246</posY>
+                        <align>right</align>
+                        <font>font12</font>
+                        <label>#time</label>
+                </control>
+   
+  </controls>
+</window>

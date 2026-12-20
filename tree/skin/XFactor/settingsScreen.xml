@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:6023</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9993</define>
+  <controls>
+    
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>350</posX>
+      <posY>159</posY>
+      <width>595</width>
+      <height>500</height>
+      <layout>StackLayout</layout>
+      
+      <control Style="settingsmainbutton">
+        <description>UI Calibration button</description>
+        <type>button</type>
+        <id>2</id>
+        <label>213</label>
+        <hyperlink>10</hyperlink>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>17</onup>
+		<onleft>#defaultcontrol.onright</onleft>
+				<height>35</height>
+		<width>240</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+      </control>
+      
+      <control Style="settingsmainbutton">
+        <description>Screen Calibration button</description>
+        <type>button</type>
+        <id>3</id>
+        <label>214</label>
+        <hyperlink>11</hyperlink>
+				<height>35</height>
+		<width>240</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+      </control>
+      
+      <control Style="settingsmainbutton">
+        <description>Scroll speed button</description>
+        <type>button</type>
+        <id>4</id>
+        <label>673</label>
+        <hyperlink>31</hyperlink>
+				<height>35</height>
+		<width>240</width>
+		<textXOff>10</textXOff>
+		<textYOff>2</textYOff>
+		<onleft>#defaultcontrol.onright</onleft>
+        <onright>#defaultcontrol.onright</onright>
+		<textureFocus>list_background_focus.png</textureFocus>
+		<textureNoFocus>list_background_nofocus.png</textureNoFocus>
+      </control>
+      
+    </control>
+  </controls>
+</window>

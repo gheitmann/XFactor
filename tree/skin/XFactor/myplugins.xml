@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>34</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <controls>
+    <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>	 
+    </control>
+    <control>
+      <description>template for panel in which all buttons should b fitted</description>
+      <type>image</type>
+      <id>1002</id>
+      <posX>711</posX>
+      <posY>213</posY>
+      <width>400</width>
+      <height>366</height>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>template for hover image</description>
+      <type>image</type>
+      <id>1000</id>
+      <posX>2161</posX>
+      <posY>266</posY>
+      <align>center</align>
+      <texture>-</texture>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>template for button</description>
+      <type>button</type>
+      <id>1001</id>
+      <posX>758</posX>
+      <posY>213</posY>
+      <width>300</width>
+      <textYOff>10</textYOff>
+      <height>65</height>
+      <label>605</label>
+      <font>font16</font>
+      <texture>hp_selectionbar.png</texture>
+      <textureFocus>hp_selectionbar.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <visible>no</visible>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>template label for small font</description>
+      <type>label</type>
+      <id>1003</id>
+      <posX>1005</posX>
+      <posY>653</posY>
+      <align>left</align>
+      <font>font16</font>
+      <visible>no</visible>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>Date</description>
+      <type>label</type>
+      <id>200</id>
+      <posX>436</posX>
+      <posY>226</posY>
+      <label>#date</label>
+      <align>right</align>
+      <font>font13</font>
+      <textcolor>ffa9d0f7</textcolor>
+    </control>
+    <control>
+      <description>Time</description>
+      <type>label</type>
+      <id>201</id>
+      <posX>455</posX>
+      <posY>226</posY>
+      <label>#time</label>
+      <align>left</align>
+      <font>font13</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>29052</id>
+  <defaultcontrol>50</defaultcontrol>
+      <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#useSelectedFanart:Yes</define>
+	<define>#useRandomMusicFanart:Yes</define>
+  <controls>
+	
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919291</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919292</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+	
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919297</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919298</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	</control>
+		
+	
+	<control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>	
+	  <visible>no</visible>
+	</control>	
+
+ 	<control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>9789671</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+      <visible>!control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+    </control>	
+	
+	<control>
+	  <description>FANART BACKGROUND 1</description>
+	  <id>897688</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop1.any</texture>  
+	  <visible>control.isvisible(91919297)+![control.hasthumb(95)|control.hasthumb(897686)|control.hasthumb(897687)]</visible>	
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="150,150" time="15000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-13,-10" end="30,25" time="7000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-3" end="3" time="11000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->  
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>897689</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop2.any</texture>  
+	  <visible>control.isvisible(91919298)+![control.hasthumb(95)|control.hasthumb(897686)|control.hasthumb(897687)]</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+	</control>	
+	
+	<control>
+	  <description>FANART BACKGROUND 1</description>
+	  <id>897686</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop1.selected</texture>  
+	  <visible>control.isvisible(91919291)+control.isvisible(91919293)+!control.hasthumb(95)</visible>	
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>
+	
+	<control>
+	  <description>FANART BACKGROUND 2</description>
+	  <id>897687</id>
+	  <type>image</type>
+	  <posX>0</posX>
+	  <posY>0</posY>
+	  <width>1280</width>
+	  <height>720</height>
+	  <keepaspectratio>no</keepaspectratio>
+	  <centered>yes</centered>
+	  <zoom>yes</zoom>
+	  <texture>#fanarthandler.music.backdrop2.selected</texture>  
+	  <visible>control.isvisible(91919292)+control.isvisible(91919293)+!control.hasthumb(95)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>	
+		
+    <control>
+      <description>Fan Art</description>
+      <type>image</type>
+      <id>95</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#Youtube.fm.NowPlaying.Video.FanArt</texture>
+      <animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+    </control>
+  
+      <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>music_filmstrip_overlay.png</texture>
+    </control>		
+
+
+	<control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>573</posY>
+      <width>1280</width>
+      <height>50</height>
+      <texture>imagestreamtitle.png</texture>
+    </control>
+
+	
+    <control>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>1032</posX>
+      <posY>200</posY>
+      <textureWidth>28</textureWidth>
+      <textureHeight>28</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>starbest.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Youtube.fm.NowPlaying.Video.Rating</percentage>
+    </control>
+
+	
+			<control>
+      <description>BG focus video</description>
+      <type>image</type>
+      <id>0</id>
+	  <posX>1020</posX>
+	  <posY>40</posY>
+	  <width>260</width>
+	  <height>167</height>
+      <texture>cd_glass_frame.png</texture>
+	  <visible>control.hasfocus(17)+player.hasmedia</visible>      
+    </control>	
+	
+				<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>1025</posX>
+	  <posY>45</posY>
+	  <width>250</width>
+	  <height>157</height>
+	  <texture>lcd_flat.png</texture>	  
+	  <visible>player.hasmedia</visible>
+	</control>
+	
+	    <control>
+      <description>video preview window BACKGROUND</description>
+      <type>button</type>
+      <id>17</id>
+	  <posX>1042</posX>
+	  <posY>58</posY>
+	  <width>215</width>
+	  <height>128</height>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <action>18</action>
+      <ondown>77032</ondown>
+	  <onup>77032</onup>
+      <onright>77032</onright>
+      <onleft>77032</onleft>
+      <visible>player.hasmedia</visible>
+    </control>
+	
+    <control>
+      <description>video preview window</description>
+      <type>videowindow</type>
+      <id>0</id>
+	  <posX>1042</posX>
+	  <posY>58</posY>
+	  <width>215</width>
+	  <height>128</height>
+      <textureFocus>-</textureFocus>
+	  <keepaspectratio>false</keepaspectratio>	  
+      <visible>player.hasmedia</visible>
+    </control>
+
+
+    <control>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>101</id>
+      <posX>0</posX>
+      <posY>600</posY>
+      <width>1280</width>
+      <font>font16</font>
+      <label>#selecteditem</label>      
+      <align>center</align>
+      <textcolor>White</textcolor>
+	  <visible>no</visible>
+    </control>
+	
+
+    <control>
+      <description>meta label</description>
+      <type>label</type>
+      <id>47</id>
+      <posX>0</posX>
+      <posY>600</posY>
+      <width>1280</width>
+      <font>font16</font>
+      <label>#Youtube.fm.NowPlaying.Artist.Name - #Youtube.fm.NowPlaying.Video.Title</label>
+      <align>center</align>
+      <textcolor>ffffffff</textcolor>
+    </control>
+
+<!--    <control>
+      <description>meta label</description>
+      <type>label</type>
+      <id>47</id>
+      <posX>110</posX>
+      <posY>640</posY>
+      <label>#Youtube.fm.NowPlaying.Artist.Name</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+    </control>-->
+
+	
+    <control>
+        <description>similar videos</description>
+        <type>thumbnailpanel</type>
+        <id>50</id>
+          <posX>10</posX>
+          <posY>350</posY>
+          <spinPosX>1200</spinPosX>
+          <spinPosY>580</spinPosY>	
+        <width>1300</width>
+        <height>300</height>
+        <spinWidth>24</spinWidth>
+        <spinHeight>24</spinHeight>
+        <spinAlign>Right</spinAlign>
+        <scrollOffset>1</scrollOffset>
+        <onright>1</onright>
+		 <frameNoFocus>cdframe_rounded.png</frameNoFocus> 
+		<frameFocus>cdframe_rounded_focus.png</frameFocus>
+
+
+		
+		            <!-- smallicons -->
+            <itemWidth>180</itemWidth>
+            <itemHeight>200</itemHeight>
+            <textureWidth>170</textureWidth>
+            <textureHeight>170</textureHeight>
+            <thumbWidth>170</thumbWidth>
+            <thumbHeight>170</thumbHeight>
+            <thumbPosX>0</thumbPosX>
+            <thumbPosY>0</thumbPosY>
+            <!-- largeicons -->
+            <itemWidthBig>180</itemWidthBig>
+            <itemHeightBig>200</itemHeightBig>
+            <textureWidthBig>170</textureWidthBig>
+            <textureHeightBig>170</textureHeightBig>
+            <thumbWidthBig>170</thumbWidthBig>
+            <thumbHeightBig>170</thumbHeightBig>
+            <thumbPosXBig>0</thumbPosXBig>
+            <thumbPosYBig>0</thumbPosYBig>
+            <thumbZoom>yes</thumbZoom>
+            <enableFocusZoom>no</enableFocusZoom>
+			
+	<onleft>1</onleft>
+	<unfocusedAlpha>180</unfocusedAlpha>		
+          <zoomXPixels>50</zoomXPixels>
+	      <zoomYPixels>50</zoomYPixels>	
+	<textureUp>page_up_nofocus.png</textureUp>
+    <textureDown>page_down_nofocus.png</textureDown>
+    <textureUpFocus>page_up_focus.png</textureUpFocus>
+    <textureDownFocus>page_down_focus.png</textureDownFocus>
+	<spinAlign>Right</spinAlign>
+          <spinColor>ffffffff</spinColor>	
+	  		<spinWidth>30</spinWidth>
+        <spinHeight>30</spinHeight>
+		<spinCanFocus>yes</spinCanFocus>
+	
+<!--     <itemWidth>400</itemWidth>
+    <itemHeight>200</itemHeight>
+    <textureWidth>350</textureWidth>
+    <textureHeight>172</textureHeight>	
+    <thumbWidth>300</thumbWidth>
+    <thumbHeight>150</thumbHeight>
+    <thumbPosX>15</thumbPosX>
+    <thumbPosY>15</thumbPosY> -->
+	
+	
+    </control>
+
+
+    <import>common.time.xml</import>
+  </controls>
+</window>

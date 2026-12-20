@@ -1,0 +1,310 @@
+<window>
+	<id>10099</id>
+	<defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+	<controls>
+		<control>
+			<description>Movie Title</description>
+			<type>fadelabel</type>
+			<id>60</id>
+		    <posX>123</posX>
+		    <posY>388</posY>
+		    <font>xfactorTC14</font>
+			<width>460</width>
+			<visible>!Control.IsVisible(63)</visible>
+			<textcolor>ffFFFFFF</textcolor>
+			<label>#detailtitle</label>
+		</control>
+		<control>
+			<description>Year</description>
+			<type>label</type>
+			<id>61</id>
+		    <posX>23</posX>
+		    <posY>388</posY>
+		    <font>xfactorTC14</font>
+			<width>460</width>
+			<visible>!Control.IsVisible(63)</visible>
+			<textcolor>ffFFFFFF</textcolor>
+			<label>#detailyear</label>
+		</control>
+		
+    <control>
+      <description>White line separator video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>23</posX>
+      <posY>561</posY>
+      <width>870</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+      <visible>!Control.IsVisible(63)</visible>
+    </control>
+	
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>62</id>
+      <posX>23</posX>
+      <posY>573</posY>
+      <width>460</width>
+      <height>142</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>fontLowerCase13</font>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detailsummary</label>
+			<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+			<!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+		</control>
+
+		<control>
+			<description>DVD Logo</description>
+			<type>image</type>
+			<id>64</id>
+			<posX>2240</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<height>50</height>
+			<texture>#detaildvd</texture>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Blu-ray</description>
+			<type>image</type>
+			<id>65</id>
+			<posX>2292</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<height>50</height>
+			<texture>#detailbluray</texture>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Instant</description>
+			<type>image</type>
+			<id>66</id>
+			<posX>2144</posX>
+			<posY>505</posY>
+			<width>50</width>
+			<height>50</height>
+			<texture>#detailinstant</texture>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Runtime</description>
+			<type>label</type>
+			<label>Runtime</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>408</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Runtime</description>
+			<type>label</type>
+			<id>67</id>
+			<posX>181</posX>
+			<posY>408</posY>
+			<width>300</width>
+			<font>font12</font>
+			<visible>!Control.IsVisible(63)</visible>
+			<textcolor>ffFFFFFF</textcolor>
+			<label>#detailruntime</label>
+		</control>
+
+		<control>
+			<description>Genres</description>
+			<type>label</type>
+			<label>Genre</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>428</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Genres</description>
+			<type>fadelabel</type>
+			<id>68</id>
+			<posX>181</posX>
+			<posY>428</posY>
+			<width>400</width>
+			<font>font12</font>
+			<visible>!Control.IsVisible(63)</visible>
+			<textcolor>ffFFFFFF</textcolor>
+			<label>#detailgenres</label>
+		</control>
+
+		<control>
+			<description>Rated</description>
+			<type>label</type>
+			<label>Rated</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>448</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Rated</description>
+			<type>label</type>
+			<id>69</id>
+			<posX>181</posX>
+			<posY>448</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detailrated</label>
+		</control>
+
+		<control>
+			<description>DVD Available</description>
+			<type>label</type>
+			<label>On DVD</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>468</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>DVD Available</description>
+			<type>label</type>
+			<id>70</id>
+			<posX>181</posX>
+			<posY>468</posY>
+			<width>810</width>
+			<font>font12</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detaildvdavail</label>
+		</control>
+
+		<control>
+			<description>Bluray Available</description>
+			<type>label</type>
+			<label>On Bluray</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>488</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Bluray Available</description>
+			<type>label</type>
+			<id>71</id>
+			<posX>181</posX>
+			<posY>488</posY>
+			<width>810</width>
+			<font>font12</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detailblurayavailable</label>
+		</control>
+
+		<control>
+			<description>Instant Available</description>
+			<type>label</type>
+			<label>On Instant</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>508</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Instant Available</description>
+			<type>label</type>
+			<id>72</id>
+			<posX>181</posX>
+			<posY>508</posY>
+			<width>810</width>
+			<font>font12</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detailinstavailablefrom</label>
+		</control>
+
+		<control>
+			<description>Instant Available</description>
+			<type>label</type>
+			<label>To</label>
+			<id>0</id>
+			<posX>320</posX>
+			<posY>508</posY>
+			<width>840</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+
+		<control>
+			<description>Instant Available</description>
+			<type>label</type>
+			<id>73</id>
+			<posX>450</posX>
+			<posY>508</posY>
+			<width>810</width>
+			<font>font12</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detailinstavailableto</label>
+		</control>
+
+
+		<control>
+			<description>Cast</description>
+			<type>label</type>
+			<label>Cast</label>
+			<id>0</id>
+			<posX>23</posX>
+			<posY>528</posY>
+			<width>460</width>
+			<font>font12</font>
+			<textcolor>ff909090</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+		</control>
+
+		<control>
+			<description>Cast</description>
+			<type>fadelabel</type>
+			<id>71</id>
+			<posX>181</posX>
+			<posY>528</posY>
+			<width>460</width>
+			<font>font12</font>
+			<textcolor>ffFFFFFF</textcolor>
+			<visible>!Control.IsVisible(63)</visible>
+			<label>#detailcast</label>
+		</control>
+
+		
+		
+	</controls>
+</window>

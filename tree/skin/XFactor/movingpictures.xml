@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the facade view and all gui
+elements that should remain on screen during all or
+multiple view modes. 
+-->
+<window>
+  <id>96742</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <!-- 
+  This set of defines are read by the plug-in and used to determine aspects of it's behavior. These
+  are parameters to give the skinner a tiny bit more control over the presentation.
+  -->
+  <define>#largeicons.available:true</define>
+  <!-- true if this skin implements the largeicons view -->
+  <define>#largeicons.backdrop.used:true</define>
+  <!-- true if backdrop (fanart) should be displayed in this view -->
+  <define>#smallicons.available:true</define>
+  <!-- Set to true if this skin implements the smallicons view -->
+  <define>#smallicons.backdrop.used:true</define>
+  <!-- true if backdrop (fanart) should be displayed in this view -->
+  <define>#list.available:true</define>
+  <!-- Set to true if this skin implements the list view -->
+  <define>#list.backdrop.used:true</define>
+  <!-- true if backdrop (fanart) should be displayed in this view -->
+  <define>#filmstrip.available:true</define>
+  <!-- Set to true if this skin implements the filmstrip view -->
+  <define>#filmstrip.backdrop.used:true</define>
+  <!-- true if backdrop (fanart) should be displayed in this view -->
+  <define>#smalltitle.color:FF909090</define>
+  
+  <!--DUMMY CONTROLL FOR WINDOW VISIBILITY CONDITION-->
+	
+  <control>
+      <description>DUMMY CONTROLL FbOR WINDOW VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>967421</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+  </control>
+  <controls>
+  
+    <control>
+      <description>Visibile when filtering by watched flag. Only unwatched movies are listed.</description>
+      <type>label</type>
+      <id>8</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>0</width>
+    </control>
+    <control>
+      <description>Visibile when the currently selected movie has been watched</description>
+      <type>label</type>
+      <id>9</id>
+      <posX>-50</posX>			
+      <posY>-50</posY>
+      <width>0</width>
+    </control>
+    <control>
+      <description>Visibile when filtering by remote control searching.</description>
+      <type>label</type>
+      <id>10</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>0</width>
+    </control>
+	
+<!--	<control>
+      <description>Visibile when Parental Controls are enabled</description>
+      <type>image</type>
+      <id>16</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>0</width>
+    </control>-->
+	
+	<control>
+      <description>Visibile when Filtering is enabled</description>
+      <type>image</type>
+      <id>17</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>0</width>
+    </control>
+
+	<!-- Some properties are still unitialised when intially loading a large collection -->
+	<control>
+      <description>Visibile when MovingPictures Initalising</description>
+      <type>label</type>
+      <id>9001</id>
+      <posX>-50</posX>
+      <posY>-50</posY>
+      <width>0</width>
+	  <visible>string.starts(#MovingPictures.CurrentNode.name,#MovingPictures.)</visible>
+    </control>	
+	
+    <control>
+      <description>Background to be displayed when there is no Movie Backdrop</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+	        <width>1280</width>
+      <height>720</height>
+      <texture>background.png</texture>
+    </control>
+    <control>
+      <description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#MovingPictures.Backdrop</texture>	  
+      <animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>  
+	  <animation effect="fade" start="0" end="100" time="300" delay="80" reversible="false">Visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+      <!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above
+           defines for conditional visibility if you dont want to use fan-art only specific views. -->
+    </control>
+    <control>
+      <description>Alternate Movie Backdrop - Toggles Load with Component 1 for animations on visibiltiy</description>
+      <type>image</type>
+      <id>11</id>
+      <posX>0</posX>
+      <posY>0</posY>
+	  <width>1280</width>
+      <height>720</height>
+      <texture>#MovingPictures.Backdrop2</texture>
+	  <animation effect="fade" start="0" end="100" time="300" delay="80" reversible="false">Visible</animation>
+      <animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+      <!-- Do not modify the visibility for this component. It is handled by the plug-in. Use the above
+           defines for conditional visibility if you dont want to use fan-art only specific views. -->
+    </control>
+	
+
+  
+<!--BACKGROUND OVERLAY START 
+<control>
+  <description>Background Overlay</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_overlay.png</texture>
+</control>
+BACKGROUND OVERLAY END-->
+  
+    <control>
+      <description>Dummy Label for fanart</description>
+      <type>label</type>
+      <id>100</id>
+      <posX>-600</posX>
+      <posY>0</posY>
+      <width>10</width>
+      <height>10</height>
+      <visible>Control.IsVisible(1)</visible>
+    </control>
+    <control>
+      <description>Dummy Label for Cover</description>
+      <type>button</type>
+      <id>69</id>
+      <posX>-600</posX>
+      <posY>0</posY>
+      <ondown>50</ondown>
+      <onleft>50</onleft>
+      <onright>50</onright>
+      <onup>50</onup>
+      <width>10</width>
+      <height>10</height>
+      <visible>facadeview.list+Control.IsVisible(50)</visible>
+    </control>
+
+		<control>
+      <description>Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_wall.png</texture>      
+	  <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>	
+	
+	<control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <width>1280</width>
+      <height>770</height>
+      <texture>bottom_overlay.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+    </control>
+	
+
+	
+	    <!--Imported Facades-->
+    <import>movingpictures.details.xml</import>	
+    <import>movingpictures.views.list.xml</import>				    
+    <import>movingpictures.views.filmstrip.xml</import>    
+	<import>movingpictures.views.bigthumbs.xml</import>				
+	<import>movingpictures.view.smallicons.xml</import>
+	<import>movingpictures.common.facade.xml</import>	
+	<import>movingpictures.watched.list.xml</import>				  	
+	<import>movingpictures.watched.largeicons.xml</import>	
+	
+	<control>
+      <description>Horizon Bg - Filmstrip</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>598</posY>
+      <width>1280</width>
+      <height>10</height>
+      <texture>horizon.png</texture>
+	  <animation effect="fade" time="850" reversible="true">VisibleChange</animation>
+	  <visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+    </control>	
+	
+<!--	<control>
+		  <description>Parental Controls Lock Indicator</description>
+		  <type>image</type>
+		  <id>16</id>
+		  <posX>3</posX>
+		  <posY>2</posY>
+		  <width>48</width>
+		  <height>48</height>
+		  <texture>lock.png</texture>
+	</control>-->
+	
+       <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>50</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>				
+      <control>
+        <id>7307101</id>
+        <label>924</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>990</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>2</onup>
+		  <ondown>2</ondown>		
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+		<visible>Control.IsVisible(50)</visible>
+      </control>	
+
+	
+	<control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>37</posY>
+      <width>250</width>
+      <height>180</height>
+      <texture>drop_down_menu_bg.png</texture>	
+	  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1115,37" time="550" reversible="false">visiblechange</animation>
+	  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+    </control>
+	  
+    <control>
+      <type>group</type>
+      <description>group element</description>	  
+	    <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        <posX>1000</posX>
+        <posY>40</posY>
+		<id>24</id>		
+		<layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>
+		<!--<animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1125,40" time="550" reversible="false">visiblechange</animation>-->
+        <control>
+          <description>Toggle View</description>
+          <type>button</type>
+          <id>2</id>
+		  <width>229</width>
+          <label>#MovingPictures.Translation.CycleView.Label</label>
+		  <font>font12</font>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>50</onup>
+		  <ondown>3</ondown>
+		  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        </control>
+        <control>
+          <description>Switch View</description>
+          <type>button</type>
+          <id>3</id>
+          <label>#MovingPictures.Translation.ChangeView.Label ...</label>
+		  <font>font12</font>
+		  <width>229</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>2</onup>
+		  <ondown>4</ondown>
+		  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        </control>
+        <control>
+          <description>Filter</description>
+          <type>button</type>
+          <id>4</id>
+          <label>#MovingPictures.Translation.FilterBy.Label ...</label>
+		  <font>font12</font>
+		  <width>229</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>3</onup>
+		  <ondown>14</ondown>
+		  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        </control>		
+        <control>
+          <description>Sort</description>
+          <type>button</type>
+          <id>14</id>
+          <label>#MovingPictures.Translation.SortBy.Label: #MovingPictures.Sort.Field</label>
+		  <font>font12</font>
+		  <width>229</width>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>4</onup>
+		  <ondown>15</ondown>
+		  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        </control>
+		<control>
+          <description>Parental Lock</description>
+          <type>button</type>
+          <id>15</id>
+          <label>#MovingPictures.Translation.ToggleParentalLock.Label</label>
+		  <font>font12</font>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>14</onup>
+		  <ondown>66610</ondown>
+		  <textureFocus>-</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+		  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        </control>
+        <control>
+          <description>Video Settings</description>
+          <type>button</type>
+          <id>66610</id>
+          <label>Video Settings</label>
+          <hyperlink>703</hyperlink>
+		  <font>font12</font>
+		  <width>229</width>
+		  <textYOff>0</textYOff>		  
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>15</onup>
+		  <ondown>50</ondown>
+		  <visible>Control.IsVisible(50)+[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(14)|Control.HasFocus(15)|Control.HasFocus(66610)]</visible>
+        </control>
+			
+      </control>	 	  
+    </control>
+	
+
+	<import>common.window.xml</import>		
+    <import>common.time.xml</import>		
+		<control>
+			<description>Menu backgroung</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>960</posX>
+			<posY>-2</posY>
+			<width>944</width>
+			<height>35</height>
+			<texture>clock_menu_bg.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+		</control>	
+		<control>
+			<description>Menu backgroung</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1070</posX>
+			<posY>-2</posY>
+			<width>944</width>
+			<height>35</height>
+			<texture>clock_menu_bg.png</texture>			
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+<!--	<control>
+      <description>Total Movies</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>830</posX>
+      <posY>5</posY>
+      <font>fontLowerCase13</font>
+	  <width>650</width>
+	  <textcolor>ffFFFFFF</textcolor>
+	  <align>right</align>
+      <label>Total Movies: #MovingPictures.general.totalmoviecount, Filtered Movies: #MovingPictures.general.filteredmoviecount, Filter: #MovingPictures.Filter.Combined, Category:#MovingPictures.CurrentNode.name</label>
+	  <animation effect="fade" time="800" reversible="true">VisibleChange</animation>
+      <visible>Control.IsVisible(50)</visible>
+    </control>	-->
+	
+        <control>
+		<description>Working Animation</description>
+		<type>animation</type>
+		<id>13</id>
+		<posX>890</posX>
+		<posY>45</posY>
+		<width>157</width>
+		<height>24</height>
+		<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png;common.waiting.7.png;common.waiting.6.png;common.waiting.5.png;common.waiting.4.png;common.waiting.3.png;common.waiting.2.png</textures>
+		<Duration>0:0:03</Duration>
+		<keepaspectratio>yes</keepaspectratio>		
+    </control>
+	
+			<control>
+			<description>Playback Indicator</description>
+			<type>image</type>
+			<id>18</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>black.png</texture>
+			<colordiffuse>50fefaff</colordiffuse>
+	    </control>
+	
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+<!--  <animation effect="fade" start="20" end="100" time="450">WindowOpen</animation>
+  <animation effect="fade" start="100" end="15" time="350">WindowClose</animation>-->
+
+</window>

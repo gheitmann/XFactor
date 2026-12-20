@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>4755</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+	<define>#header.label</define>
+  <define>#header.image</define>
+  <define>#useSelectedFanart:Yes</define>
+	<controls>
+	
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919291</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919292</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+	
+	<control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919293</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	  <visible>no</visible>
+	</control>		
+	
+    <control><!-- *** This is only needed for compatibility with 1.02 *** -->
+      <description>BG</description>
+	  <id>1</id>
+      <type>image</type>
+      <width>1280</width>
+      <height>720</height>
+    </control>	
+	
+		<control>
+		<description>FANART BACKGROUND</description>
+		<id>897689</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>#fanarthandler.movie.backdrop1.selected</texture>
+		  	  <visible>control.isvisible(91919291)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>--> 
+	</control>
+	
+			<control>
+		<description>FANART BACKGROUND</description>
+		<id>897688</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<texture>#fanarthandler.movie.backdrop2.selected</texture>
+		  	  <visible>control.isvisible(91919292)+control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+	</control>
+	
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>trailers_bg.png</texture>
+			<visible>!control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>		
+		</control>
+		
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>online_bg.png</texture>
+			<visible>control.isvisible(91919293)</visible>
+  <animation effect="fade" start="10" end="100" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="300" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="450" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="300" reversible="false">Hidden</animation>
+		</control>		
+		
+	<control>
+      <description>tv background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>      
+	  <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>		
+
+
+
+    <control>
+      <description>Overlay Bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>		
+			    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>bottom_overlay.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>	
+	
+    <control>
+      <description>Default Cover Art</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>149</posX>
+      <posY>258</posY>
+      <width>265</width>
+      <height>385</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">defaultposter.png</texture>
+      <visible>string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>
+    
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>500</id>
+      <posX>149</posX>
+      <posY>258</posY>
+      <width>265</width>
+      <height>385</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#selectedthumb</texture>
+      <visible>string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>
+	
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>130</posX>
+      <posY>240</posY>
+      <width>301</width>
+      <height>420</height>
+	  <texture>poster_frame_rounder_corners.png</texture>	  
+      <visible>Control.HasThumb(500)+string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>	  
+    </control>			
+	
+	<control>
+      <description>Big Episode Thumb</description>
+      <type>image</type>
+      <id>50111</id>
+      <posX>48</posX>
+      <posY>253</posY>
+      <width>323</width>
+      <height>212</height>	        
+      <texture>#selectedthumb</texture>
+	  <visible>!string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>		
+
+	<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>235</posY>
+      <width>360</width>
+      <height>250</height>
+	  <texture>episode_frame_shadow_big.png</texture>	  
+	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>
+	  <visible>Control.HasThumb(50111)+!string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>
+	
+	<control>
+		<id>0</id>
+		<description>Selected Item</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>480</posY>
+		<width>600</width>
+		<label>#selecteditem</label>		
+		<font>font18</font>
+		<visible>!string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+	</control>		
+	
+	<control>
+		<id>0</id>
+		<description>Category</description>
+		<type>label</type>				
+		<posX>40</posX>
+		<posY>510</posY>
+		<width>600</width>
+		<label>#header.label</label>
+		<textcolor>ff99CCCC</textcolor>
+		<font>font16</font>
+		<visible>[Control.HasThumb(500)|Control.HasThumb(50111)]+!string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>	  
+	</control>	
+	
+	<control>
+		<id>0</id>		
+		<description>Current video length</description>
+		<type>label</type>
+		<posX>40</posX>
+		<posY>540</posY>
+		<width>600</width>
+		<label>#OnlineVideos.length</label>		
+		<font>font14</font>
+		<visible>!string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+	</control>
+	<control>
+		<type>textboxscrollup</type>
+		<description>Description</description>
+		<id>0</id>
+		<posX>40</posX>
+		<posY>570</posY>
+		<width>600</width>
+		<height>140</height>
+		<font>fontLowerCase13</font>		
+		<seperator>----------------------------------------------------------------------------------------</seperator>
+		<label>#OnlineVideos.desc</label>
+		<animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+		<visible>!string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)+![facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+	</control>
+	
+
+		
+		
+		  <!--  ************** HIDDEN MENU *****************  -->
+    
+		<control>
+	      <type>actiongroup</type>
+	      <description>action menu</description>
+	      <defaultcontrol>2</defaultcontrol>
+	      <onexit>50</onexit>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>	
+	      <control>
+        <id>7307101</id>
+	        <label>496</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>1000</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>50</onup>
+		  <ondown>2</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+	      </control>	    
+
+	  	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>360</height>
+      <texture>drop_down_menu_bg.png</texture>	
+  <animation effect="zoom" tween="back" easing="out" start="55,55" end="100,100" center="1110,37" time="550" reversible="false">visiblechange</animation>  
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+    </control>
+		  
+	      <control>
+	        <type>group</type>
+	        <description>group element</description>
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+        <posX>1000</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>
+		<animation effect="fade" start="0" end="100" time="290" delay="40" reversible="false">visiblechange</animation>
+			<control>
+				<type>button</type>
+				<description>View button</description>
+				<id>2</id>	               	
+				<label>#OnlineVideos.Translation.LayoutList.Label</label>		
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>50</onup>
+		  <ondown>9</ondown>		
+		<font>font11</font>	
+		<width>220</width>
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>	
+			<control>
+				<type>selectbutton</type>
+				<description>select category button</description>
+				<id>9</id>						              
+<!--          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>2</onup>
+		  <ondown>10</ondown>		-->
+		<font>font11</font>	
+		          <textureFocus>-</textureFocus>
+          <textureNoFocus>-</textureNoFocus>				
+				<label>#OnlineVideos.Translation.Category.Label</label>	
+<width>220</width>				
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>
+			<control>
+				<type>button</type>
+				<description>Update button</description>
+				<id>10</id>						              
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>9</onup>
+		  <ondown>11</ondown>		
+		<font>font11</font>					
+				<label>#OnlineVideos.Translation.Search.Label</label>			
+<width>220</width>				
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>	
+			<control>
+				<type>button</type>
+				<description>Favorites button</description>
+				<id>11</id>						              
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>10</onup>
+		  <ondown>5</ondown>		
+		<font>font11</font>				
+				<label>#OnlineVideos.Translation.Favourites.Label</label>		
+<width>220</width>				
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>	
+			<control>
+				<type>selectbutton</type>
+				<description>Max result button</description>
+				<id>5</id>						              
+<!--          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>11</onup>
+		  <ondown>6</ondown>		-->
+		<font>font11</font>						
+				<label>#OnlineVideos.Translation.MaxResults.Label</label>	
+<width>220</width>				
+	  					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>
+			<control>
+				<type>selectbutton</type>
+				<description>orderby button</description>
+				<id>6</id>						              
+<!--          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>5</onup>
+		  <ondown>7</ondown>		-->
+		<font>font11</font>						
+				<label>#OnlineVideos.Translation.SortOptions.Label</label>	
+				<width>220</width>
+					  					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>		
+			<control>
+				<type>selectbutton</type>
+				<description>TimeFrame button</description>
+				<id>7</id>						              
+<!--           <onleft>50</onleft>
+		  <onright>50</onright>
+         <onup>6</onup>
+		  <ondown>8</ondown>		-->
+		<font>font11</font>					
+				<label>#OnlineVideos.Translation.Timeframe.Label</label>	
+					  					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>
+			<control>
+				<type>button</type>
+				<description>Update button</description>
+				<id>8</id>						              
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>7</onup>
+		  <ondown>3</ondown>		
+		<font>font11</font>					
+				<label>#OnlineVideos.Translation.Refresh.Label</label>	
+<width>220</width>				
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+			</control>
+			       <control>
+          <type>button</type>
+          <description>Next Page</description>
+          <id>3</id>         
+<onleft>50</onleft>		  
+          <onright>50</onright>
+          <onup>8</onup>
+          <ondown>4</ondown>
+		  <font>font11</font>					
+          <label>#OnlineVideos.Translation.NextPage.Label</label>
+		  <width>220</width>
+					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+        </control>
+        <control>
+          <type>button</type>
+          <description>Previous Page</description>
+          <id>4</id>         
+<onleft>50</onleft>		  
+          <onright>50</onright>
+          <onup>3</onup>
+          <ondown>12</ondown>
+		  <font>font11</font>	
+<width>220</width>		  
+          <label>#OnlineVideos.Translation.PreviousPage.Label</label>
+          					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+        </control>
+        <control>
+          <type>button</type>
+          <description>Do Age Check</description>
+          <id>12</id>
+<onleft>50</onleft>          
+          <onright>50</onright>
+          <onup>4</onup>
+          <ondown>13</ondown>
+		  <font>font11</font>	
+<width>220</width>		  
+          <label>#OnlineVideos.Translation.EnterPin.Label</label>          
+          					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+        </control>
+		        <control>
+          <type>button</type>
+          <description>Update Sites</description>
+          <id>13</id>
+<onleft>50</onleft>          
+          <onright>50</onright>
+          <onup>12</onup>
+          <ondown>50</ondown>
+		  <font>font11</font>	
+<width>220</width>		  
+          <hyperlink>4757</hyperlink>
+          <label>#OnlineVideos.Translation.ManageSites.Label</label>          
+          					  <visible>[Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(9)|Control.HasFocus(10)|Control.HasFocus(11)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(8)|Control.HasFocus(3)|Control.HasFocus(4)|Control.HasFocus(12)|Control.HasFocus(13)]+!Control.hasfocus(50)</visible>
+        </control>
+	      </control>
+	    </control>
+		
+		
+		<!-- *************************** DETAILS ********************-->
+    
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>24</id>
+      <posX>51</posX>
+      <posY>228</posY>
+      <width>262</width>
+      <height>385</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#OnlineVideos.Details.Poster</texture>
+	        <visible>string.equals(#OnlineVideos.state, details)</visible>
+    </control>
+		<control>
+      <id>23</id>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>210</posY>
+      <width>301</width>
+      <height>420</height>
+	  <texture>poster_frame_rounder_corners_flip.png</texture>	  
+	  <!--<visible>Control.IsVisible(51)+Control.HasThumb(24)</visible>-->
+	        <visible>string.equals(#OnlineVideos.state, details)+Control.HasThumb(24)</visible>
+    </control>
+		
+
+    <control>
+      <type>listcontrol</type>
+      <description>videolist</description>      
+      <id>51</id>
+      <scrollOffset>1</scrollOffset>
+          <posX>870</posX>
+          <posY>225</posY>
+          <height>300</height>
+      <onright>7307101</onright>
+      <onleft>7307101</onleft>
+	  			<textXOff>8</textXOff>
+    <textYOff>5</textYOff>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <!--<visible>no</visible>-->
+	  <visible>string.equals(#OnlineVideos.state, details)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Cast txt</description>
+      <id>52</id>
+      <posX>350</posX>
+      <posY>218</posY>
+      <label>#OnlineVideos.Translation.Actors.Label</label>
+      <!--<visible>no</visible>-->
+      <font>font12</font>
+	  <textcolor>ff333333</textcolor>   
+<visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>	  
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>cast value</description>
+      <id>53</id>
+      <posX>350</posX>
+      <posY>238</posY>
+      <width>400</width>
+      <font>font12</font>
+      <label>#OnlineVideos.Details.Actors</label>
+    <!--  <visible>no</visible>      -->
+	  <textcolor>FFFFFFFF</textcolor>
+	  <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Year txt</description>
+      <id>56</id>
+      <posX>350</posX>
+      <posY>268</posY>
+      <label>#OnlineVideos.Translation.DateOfRelease.Label</label>
+<!--      <visible>no</visible>-->
+      <font>font12</font>
+	  <textcolor>ff333333</textcolor>    
+	  <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>year value</description>
+      <id>57</id>
+      <posX>350</posX>
+      <posY>288</posY>
+      <label>#OnlineVideos.Details.ReleaseDate</label>
+<!--      <visible>no</visible>-->
+      <textcolor>ffffffff</textcolor>
+	  <font>font12</font>
+	  <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+
+    </control>
+    <control>
+      <type>label</type>
+      <description>Genre txt</description>
+      <id>58</id>
+      <posX>350</posX>
+      <posY>318</posY>
+      <label>#OnlineVideos.Translation.Genre.Label</label>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+      <textcolor>ff333333</textcolor>    
+	  <font>font12</font>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>genre value</description>
+      <id>59</id>
+      <posX>350</posX>
+      <posY>338</posY>
+      <width>260</width>
+      <label>#OnlineVideos.Details.Genres</label>
+      <font>font12</font>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+	  <textcolor>FFFFFFFF</textcolor>
+    </control>    
+    <control>
+      <type>label</type>
+      <description>Plot txt</description>
+      <id>60</id>
+      <posX>350</posX>
+      <posY>460</posY>
+            <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+      <label>#OnlineVideos.Translation.PlotOutline.Label</label>
+      <textcolor>ff333333</textcolor>    
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <description>Plot value</description>
+      <id>61</id>
+      <posX>350</posX>
+      <posY>500</posY>
+      <width>800</width>
+      <height>210</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <visible>string.equals(#OnlineVideos.state, details) + string.equals(#OnlineVideos.selectedSiteUtil, ITMovieTrailers)</visible>
+      <font>fontLowerCase13</font>
+      <label>#OnlineVideos.Details.Synopsis</label>
+      <textcolor>FFFFFFFF</textcolor>
+	  <animation effect="zoom" end="1,1" center="550,420" time="10">WindowClose</animation>
+	  <!--<animation effect="zoom" end="1,1" center="190,470" time="10">WindowClose</animation>-->
+    </control>    
+		
+
+	<control>
+      <description>Title Label shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1</posX>
+      <posY>701</posY>
+	  <width>1280</width>	  
+	  <align>center</align>
+	  <textcolor>ff303030</textcolor>    
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+	  <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>	
+	    <control>
+      <description>Title Label</description>	  
+      <type>label</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>700</posY>
+      <width>1280</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+      <align>center</align>	  
+	  <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>	
+		
+		
+		<import>common.facade.onlinevids.xml</import>
+		<!--<import>common.overlays.xml</import>-->		
+		<import>common.time.xml</import>
+        <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>	
+	</controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+	<!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

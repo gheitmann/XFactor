@@ -1,0 +1,31 @@
+<window>
+  <controls>
+    <control>
+      <description>Movies BACKGROUND</description>
+      <id>0</id>
+      <type>multiimage</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <imagepath>movies</imagepath>
+      <timeperimage>30000</timeperimage>
+      <fadetime>800</fadetime>
+      <loop>yes</loop>
+      <randomize>True</randomize>
+      <animation effect="fade" start="200" end="0" time="500">WindowClose</animation>
+    </control>
+	    <control>
+      <description>movies background image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>mediaslayer_bg.png</texture>      
+    </control>
+
+  </controls>
+</window>
+

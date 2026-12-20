@@ -1,0 +1,435 @@
+<window>
+  <id>10099</id>
+  <defaultcontrol>7307101</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#header.hover:NetFlix.png</define>
+  <define>#selecteditem:-</define>
+	<controls>
+		<control>
+			<type>image</type>
+			<id>40</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>#detailBackground</texture>
+			<animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+			<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		</control>
+		<control>
+			<type>image</type>
+			<id>140</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>#detailBackground2</texture>
+			<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		</control>
+
+		<control>
+			<description>BackGround</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1280</width>
+			<height>720</height>
+			<texture>netflix_bg.png</texture>
+		</control>	
+<!--		<control>
+			<description>User Name</description>
+			<type>label</type>
+			<id>23</id>
+			<posX>380</posX> 
+			<posY>1</posY> 
+			<width>200</width>
+			<font>font12</font> 
+			<align>left</align> 
+			<textcolor>ffffffff</textcolor> 
+			<label>#username</label>
+		</control>-->
+		<control>
+			<description>Preference</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>380</posX>
+			<posY>1</posY>
+			<width>150</width>
+			<font>font12</font> 
+			<align>left</align> 
+			<textcolor>ffffffff</textcolor> 
+			<label>Preference: </label>
+		</control>
+		<control>
+			<description>Preference</description>
+			<type>label</type>
+			<id>24</id>
+			<posX>550</posX>
+			<posY>1</posY>
+			<width>240</width>
+			<font>font12</font> 
+			<align>left</align> 
+			<label>#preference</label>
+			<textcolor>ffFFFFFF</textcolor>
+			<animation effect="slide" end="280,0" time="200">WindowClose</animation>
+		</control>
+		<control>
+			<description>Movie Title</description>
+			<type>fadelabel</type>
+			<id>21</id>
+		    <posX>362</posX>
+		    <posY>388</posY>
+		    <font>xfactorTC14</font>
+			<width>460</width>
+			<visible>Control.IsVisible(63)</visible>
+			<label>#movietitle</label>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>		
+    <control>
+      <description>year</description>
+      <type>label</type>
+      <label>RELEASE DATE</label>
+      <id>0</id>
+      <posX>362</posX>
+      <posY>408</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>  
+      <visible>Control.IsVisible(63)</visible>
+    </control>		
+		<control>
+			<description>Year</description>
+			<type>label</type>
+			<id>22</id>
+			<posX>520</posX>
+			<posY>408</posY>
+			<width>100</width>
+			<font>font12</font>
+			<visible>Control.IsVisible(63)</visible>
+			<label>#movieyear</label>
+			<textcolor>ffFFFFFF</textcolor>  
+		</control>		
+<control>
+      <description>runtime</description>
+      <type>label</type>
+      <label>runtime</label>
+      <id>0</id>
+      <posX>362</posX>
+      <posY>428</posY>
+      <width>840</width>
+      <font>font12</font>
+      <textcolor>ff909090</textcolor>  
+      <visible>Control.IsVisible(63)</visible>
+    </control>		
+		<control>
+			<description>Runtime</description>
+			<type>label</type>
+			<id>15</id>
+			<posX>520</posX>
+			<posY>428</posY>
+			<width>150</width>
+			<font>font12</font>
+			<visible>Control.IsVisible(63)</visible>
+			<label>#movieruntime</label>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>
+		<control>
+			<description>Rated</description>
+			<type>label</type>
+			<label>Rated</label>
+			<id>17</id>
+			<posX>362</posX>
+			<posY>448</posY>
+			<width>120</width>
+			<font>font12</font>
+			<visible>Control.IsVisible(63)</visible>
+			<textcolor>ff909090</textcolor>
+		</control>
+		<control>
+			<description>Rated</description>
+			<type>label</type>
+			<label>Rated</label>
+			<id>16</id>
+			<posX>520</posX>
+			<posY>448</posY>
+			<width>120</width>
+			<font>font12</font>
+			<label>#movierated</label>
+			<visible>Control.IsVisible(63)</visible>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>
+		<control>
+			<description>Rating</description>
+			<type>label</type>
+			<label>Rating</label>
+			<id>18</id>
+			<posX>362</posX>
+			<posY>468</posY>
+			<width>180</width>
+			<font>font12</font>
+			<visible>Control.IsVisible(63)</visible>
+			<textcolor>ff909090</textcolor>
+		</control>
+		<control>
+			<description>Rating</description>
+			<type>label</type>
+			<id>19</id>
+			<posX>520</posX>
+			<posY>468</posY>
+			<width>120</width>
+			<font>font12</font>
+			<label>#movierating</label>
+			<visible>Control.IsVisible(63)</visible>
+			<textcolor>ffFFFFFF</textcolor>
+		</control>
+
+		<!--            :: MENU ::            -->
+   <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>50</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>		
+      <control>
+        <id>7307101</id>
+        <label>VIEW OPTIONS</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>1000</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307101</onleft>
+		  <onright>7307101</onright>
+          <onup>50</onup>
+		  <ondown>2</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1000</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>305</height>
+      <texture>drop_down_menu_bg.png</texture>	
+  <animation effect="fade" start="0" end ="100" time=" 250" acceleration=" -0.4" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(14)|Control.HasFocus(3)|Control.HasFocus(9)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(4)|Control.HasFocus(8)|Control.HasFocus(10)</visible>
+    </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(14)|Control.HasFocus(3)|Control.HasFocus(9)|Control.HasFocus(5)|Control.HasFocus(6)|Control.HasFocus(7)|Control.HasFocus(4)|Control.HasFocus(8)|Control.HasFocus(10)</visible>
+        <posX>1000</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>			
+			<control>
+				<description>View DVD Queue</description>
+				<type>button</type>
+				<id>2</id>
+				<label>DVD Queue</label>
+		  <textYOff>0</textYOff>
+          <onup>50</onup>
+		  <ondown>14</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>Sort Button</description>
+				<type>sortbutton</type>
+				<id>14</id>
+				<label></label>
+		  <textYOff>0</textYOff>
+          <onup>2</onup>
+		  <ondown>3</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>View Instant Queue</description>
+				<type>button</type>
+				<id>3</id>
+				<label>Instant Queue</label>
+		  <textYOff>0</textYOff>
+          <onup>14</onup>
+		  <ondown>9</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>Sort Button</description>
+				<type>sortbutton</type>
+				<id>9</id>
+				<label></label>
+		  <textYOff>0</textYOff>
+          <onup>3</onup>
+		  <ondown>5</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>View Movies At Home</description>
+				<type>button</type>
+				<id>5</id>
+				<label>DVD's At Home</label>
+		  <textYOff>0</textYOff>
+          <onup>9</onup>
+		  <ondown>6</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>View History</description>
+				<type>button</type>
+				<id>6</id>
+				<label>Rental History</label>
+		  <textYOff>0</textYOff>
+          <onup>5</onup>
+		  <ondown>7</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>7</id>
+				<label>Recommendations</label>
+		  <textYOff>0</textYOff>
+          <onup>6</onup>
+		  <ondown>4</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>Search</description>
+				<type>button</type>
+				<id>4</id>
+				<label>Search</label>
+		  <textYOff>0</textYOff>
+          <onup>7</onup>
+		  <ondown>8</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>New Releases</description>
+				<type>button</type>
+				<id>8</id>
+				<label>New Releases</label>
+		  <textYOff>0</textYOff>
+          <onup>4</onup>
+		  <ondown>10</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+			<control>
+				<description>Upcoming Releases</description>
+				<type>button</type>
+				<id>10</id>
+				<label>Upcoming Releases</label>
+		  <textYOff>0</textYOff>
+          <onup>8</onup>
+		  <ondown>50</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+			</control>
+	    </control>
+		</control>
+		
+    <control>
+      <description>Default Cover Art</description>
+      <type>image</type>
+      <id>0</id>
+      <id>60</id>
+      <posX>49</posX>
+      <posY>278</posY>
+      <width>265</width>
+      <height>385</height>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">defaultposter.png</texture>
+		<visible>Control.IsVisible(63)</visible>
+    </control>
+    
+    <control>
+      <description>Cover Art</description>
+      <type>image</type>
+      <id>63</id>
+      <posX>49</posX>
+      <posY>278</posY>
+      <width>265</width>
+      <height>385</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#detailcover</texture>
+    </control>
+		<control>
+      <id>0</id>
+      <type>image</type>
+      <posX>30</posX>
+      <posY>260</posY>
+      <width>301</width>
+      <height>420</height>
+<!--      <texture flipY="true" diffuse="Thumb_Mask.png">dvdframe.png</texture>-->
+	  <texture>poster_frame_rounder_corners_flip.png</texture>
+	<visible>Control.IsVisible(63)</visible>	  
+    </control>		
+		
+
+		<control>
+			<type>listcontrol</type>
+			<description>current playlist control</description>
+			<id>50</id>
+			<posX>840</posX>
+			<posY>388</posY>
+			<height>342</height>
+			<width>440</width>
+			<font>font11</font>
+			<font2>font11</font2>
+			<font3>font11</font3>
+			<textcolor2>ffFFFFFF</textcolor2>
+			<textXOff>5</textXOff>
+			<textXOff2>75</textXOff2>
+			<textXOff3>222</textXOff3>
+			<textYOff>2</textYOff>
+			<textYOff2>22</textYOff2>
+			<textYOff3>22</textYOff3>
+			<IconXOff>10</IconXOff>
+			<IconYOff>7</IconYOff>				
+			<keepaspectratio>true</keepaspectratio>
+			<textureHeight>35</textureHeight>
+			<itemHeight>22</itemHeight>
+			<itemWidth>45</itemWidth>
+			<spinPosX>-</spinPosX>
+			<spinPosY>-</spinPosY>
+			<spinCanFocus>no</spinCanFocus>
+			<spaceBetweenItems>0</spaceBetweenItems>
+			<unfocusedAlpha>200</unfocusedAlpha>
+			<PinIconYOff>28</PinIconYOff>
+			<PinIconXOff>60</PinIconXOff>			
+			<visibile>yes</visibile>
+    </control>
+	
+		<import>MyNetFlixDetails.xml</import>
+	<import>common.window.xml</import>
+   <!--<import>common.overlays.xml</import>-->	
+    <import>common.time.xml</import>	
+    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>980</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+	</controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+	<!--<animation effect="fade" start="100" end="0" time="600">WindowClose</animation>-->
+</window>

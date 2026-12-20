@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <defaultcontrol>4</defaultcontrol>
+  <id>3008</id>
+  <controls>
+     <control>
+      <description>play logo</description>
+      <type>image</type>
+      <id>3</id>
+      <posX>2000</posX>
+      <posY>647</posY>
+      <width>38</width>
+      <height>39</height>
+      <texture>logo_play.png</texture>
+	  <visible>no</visible>
+    </control>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>4</id>
+      <posX>2000</posX>
+      <posY>730</posY>
+      <texture>logo_pause.png</texture>
+	  <visible>no</visible>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>5</id>
+      <posX>2000</posX>
+      <posY>730</posY>
+      <texture>logo_fastforward.png</texture>
+	  <visible>no</visible>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>6</id>
+      <posX>2000</posX>
+      <posY>730</posY>
+      <texture>logo_rewind.png</texture>
+	  <visible>no</visible>
+    </control>	 
+    <control>
+      <description>play time label</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>2000</posX>
+      <posY>647</posY>
+      <label>#currentplaytime</label>
+      <align>left</align>
+      <font>font10</font>
+      <textcolor>70ffffff</textcolor>
+    </control>	
+	  
+	<!--*****************  BACKGROUNDS  ***************** -->
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>29</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay_transp1.png</texture>
+	  <visible>Player.HasVideo</visible>  
+    </control>	
+	
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>29</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay_glass.png</texture>
+	  <visible>Player.HasVideo</visible>
+    </control>	
+	
+	<control>
+      <description>BG all</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>12</posX>
+      <posY>29</posY>
+      <width>400</width>
+      <height>130</height>
+      <texture>now_playing_overlay.png</texture>
+	  <visible>Player.HasVideo</visible>
+    </control>		
+
+	  
+	<!--*****************  VIDEO INFO   ***************** -->
+	
+	<control>
+      <description>White line separator video</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>66</posY>
+      <width>200</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+      <visible>Player.HasVideo</visible>    
+    </control>	
+	
+	<control>
+      <description>Now Playing Music Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>50</posY>
+      <width>15</width>
+      <height>15</height>
+      <texture>now_playing_button.png</texture>
+      <visible>Player.HasVideo</visible>     
+    </control>	
+	
+    <control>
+      <description>artist info label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>45</posY>
+      <width>310</width>
+      <height>40</height>
+      <label>#Play.Current.Title</label>
+      <textcolor>60ffffff</textcolor>
+      <font>xfactorTC12</font>
+	  <align>left</align>
+	  <visible>Player.HasVideo</visible>   
+    </control>	
+  
+    <control>
+      <description>album info label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>67</posY>
+      <width>330</width>
+      <height>40</height>
+      <label>#Play.Current.Genre</label>
+      <textcolor>60ffffff</textcolor>
+      <font>font12</font>
+	  <align>left</align>
+      <visible>Player.HasVideo</visible>     
+    </control>	  
+  
+    <control>
+      <description>year info label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>87</posY>
+      <width>330</width>
+      <height>40</height>
+      <label>#Play.Current.Year</label>
+      <textcolor>60ffffff</textcolor>
+      <font>font12</font>	  
+	  <align>left</align>
+      <visible>Player.HasVideo</visible>      
+    </control>	
+   
+   
+    <control>
+      <description>play time / duration label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>107</posY>
+      <width>330</width>
+      <height>40</height>
+      <label>#currentplaytime / #duration</label>
+      <textcolor>60ffffff</textcolor>
+      <font>font12</font>
+	  <align>left</align>
+      <visible>Player.HasVideo</visible>    
+    </control>	
+	
+	
+  </controls>
+  <animation effect="fade" start="100" end="0" time="350" delay="10" reversible="false">WindowClose</animation>
+</window>

@@ -1,0 +1,458 @@
+{
+  "skin": "C:\\OpenCode\\XFactor\\tree\\skin\\XFactor",
+  "blocking": [],
+  "warnings": [
+    {
+      "kind": "duplicate-id",
+      "id": "1",
+      "files": [
+        "4tr_home.xml",
+        "mytvhome.xml",
+        "mytvhomeserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "30",
+      "files": [
+        "4tr_radiohome.xml",
+        "myradio.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "34",
+      "files": [
+        "myhomeplugins.xml",
+        "myplugins.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "35",
+      "files": [
+        "basichome.xml",
+        "basichomeaeonnorss.xml",
+        "basichomeaeonrss.xml",
+        "basichomehorizontalnorss.xml",
+        "basichomehorizontalrss.xml",
+        "basichomeimagesnorss.xml",
+        "basichomeimagesrss.xml",
+        "basichomestreamedmpnorss.xml",
+        "basichomestreamedmprss.xml",
+        "basichomeverticalnorss.xml",
+        "basichomeverticalrss.xml",
+        "basichomexfactor.xml",
+        "basichomexfactornorss.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "500",
+      "files": [
+        "mymusicplaylist.xml",
+        "mymusicplaylist1.xml",
+        "mymusicplaylist2.xml",
+        "mymusicplaylist3.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "510",
+      "files": [
+        "globalsearch.music.details.xml",
+        "mymusicplayingnow.xml",
+        "mymusicplayingnow1.xml",
+        "mymusicplayingnow2.xml",
+        "mymusicplayingnow3.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "600",
+      "files": [
+        "4tr_tvguide.xml",
+        "4tr_tvguide10.xml",
+        "4tr_tvguide6.xml",
+        "4tr_tvguide8.xml",
+        "mytvguide.xml",
+        "mytvguide10.xml",
+        "mytvguide6.xml",
+        "mytvguide8.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "601",
+      "files": [
+        "mytvscheduler.xml",
+        "mytvschedulerserver.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "603",
+      "files": [
+        "4tr_recordedtv.xml",
+        "mytvrecordedtv.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "748",
+      "files": [
+        "4tr_programinfo.xml",
+        "mytvprogram.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "759",
+      "files": [
+        "4tr_recordedtvinfo.xml",
+        "mytvrecordedinfo.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "762",
+      "files": [
+        "4tr_radioguide.xml",
+        "myradioguide.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "3009",
+      "files": [
+        "tvminiguide.xml",
+        "tvminiguide4.xml",
+        "tvminiguide7.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "5681",
+      "files": [
+        "mp-mytorrents_torrentlog.xml",
+        "mp-mytorrents_torrentrss.xml",
+        "mp-mytorrents_torrentsearch.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "6001",
+      "files": [
+        "anime2_main.xml",
+        "anime2_mainwithjapanese.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "10099",
+      "files": [
+        "mynetflix.xml",
+        "mynetflixdetails.xml"
+      ]
+    },
+    {
+      "kind": "duplicate-id",
+      "id": "23371",
+      "files": [
+        "mpmaxdome_co.xml",
+        "mpmaxdome_ov.xml"
+      ]
+    }
+  ],
+  "unresolved_textures": {
+    "Anime2_ArrowLeft_64.png": [
+      "Anime2_Relations.xml"
+    ],
+    "Anime2_ArrowRight_64.png": [
+      "Anime2_Relations.xml"
+    ],
+    "Anime2_DefaultBackground.png": [
+      "Anime2_Admin.xml",
+      "Anime2_Char.xml",
+      "Anime2_FanArt.xml",
+      "Anime2_Posters.xml",
+      "Anime2_WideBanners.xml"
+    ],
+    "Anime2_InfoPosterFrame.png": [
+      "anime2_AnimeInfo.xml"
+    ],
+    "Backgroundtop.moretrans.png": [
+      "Anime2_FanArt.xml",
+      "Anime2_Posters.xml",
+      "Anime2_WideBanners.xml"
+    ],
+    "Films_DD.png": [
+      "MesFilmsDetail.xml"
+    ],
+    "LastFMbutton_focus.png": [
+      "youtubevideosbase.xml"
+    ],
+    "LastFMbutton_nofocus.png": [
+      "youtubevideosbase.xml"
+    ],
+    "Logo_background.png": [
+      "MyHexxagon.xml"
+    ],
+    "Logos\\AudioCodecs\\wms.png": [
+      "mymusicgenres.xml",
+      "mymusicsongs.xml"
+    ],
+    "SpinnMovieSingel.png": [
+      "DRipper.xml"
+    ],
+    "WMprogressDummy.png": [
+      "MyWorldMap.xml"
+    ],
+    "\\Minesweeper\\Board\\topleftcorner.jpg": [
+      "MyMinesweeper.xml"
+    ],
+    "album_preview_thumb_background.png": [
+      "MyMusicCoverArtGrabberResults.xml"
+    ],
+    "anime2_Info_credit_frame.png": [
+      "anime2_AnimeInfo.xml"
+    ],
+    "anime2_bg_episode_type.png": [
+      "Anime2_MainWithJapanese.xml"
+    ],
+    "anime2_blankchar.png": [
+      "Anime2_Char.xml",
+      "Anime2_Relations.xml"
+    ],
+    "anime2_cross_48.png": [
+      "Anime2_Relations.xml"
+    ],
+    "anime2_heart1_48.png": [
+      "Anime2_Main.xml",
+      "Anime2_MainWithJapanese.xml"
+    ],
+    "anime2_info_info_guidelines.png": [
+      "anime2_AnimeInfo.xml"
+    ],
+    "anime2_info_stats_guidelines.png": [
+      "anime2_AnimeInfo.xml"
+    ],
+    "anime2_question_green_128.png": [
+      "Anime2_Relations.xml"
+    ],
+    "anime2_relations_background.png": [
+      "Anime2_Calendar.xml",
+      "Anime2_Relations.xml",
+      "anime2_AnimeInfo.xml"
+    ],
+    "anime2_season_background.png": [
+      "Anime2_Relations.xml"
+    ],
+    "anime2_status_overlay.png": [
+      "Anime2_Relations.xml"
+    ],
+    "anime2_tick_48.png": [
+      "Anime2_Relations.xml"
+    ],
+    "bg_button2_focus.png": [
+      "MyFrustration.xml",
+      "MyYahtzee.xml"
+    ],
+    "bg_button2_nofocus.png": [
+      "MyFrustration.xml",
+      "MyYahtzee.xml"
+    ],
+    "bg_button_nofocus.png": [
+      "MyYahtzee.xml"
+    ],
+    "bg_button_vertical.png": [
+      "MyYahtzee.xml"
+    ],
+    "bg_facade_line_nofocus.png": [
+      "MyYahtzee.xml"
+    ],
+    "black.bmp": [
+      "MyWorldmapSearchResults.xml",
+      "VideoEditorCompressSettings.xml"
+    ],
+    "button_green_nofocus_165x32.png": [
+      "Anime2_Admin.xml",
+      "Anime2_Char.xml"
+    ],
+    "button_long_bg.png": [
+      "wizard_general.xml",
+      "wizard_welcome.xml"
+    ],
+    "emtpy.png": [
+      "common.facade.onlinevids.xml",
+      "myonlinevideosUpdater.xml",
+      "tvgemist_facade.xml"
+    ],
+    "exiticon.png": [
+      "topbarhome.xml"
+    ],
+    "exiticon_nofocus.png": [
+      "topbarhome.xml"
+    ],
+    "folder_focus.png": [
+      "references.xml"
+    ],
+    "hexagon_logo.png": [
+      "MyHexxagon.xml"
+    ],
+    "hover_lastFM.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_my anime.png": [
+      "Anime2_Char.xml",
+      "Anime2_Relations.xml"
+    ],
+    "hover_my music_shares.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_my plugins.png": [
+      "myextensions.xml"
+    ],
+    "hover_my tv.png": [
+      "wizard_epg_select.xml",
+      "wizard_tvcard_ATSC_scan.xml",
+      "wizard_tvcard_analog_city.xml",
+      "wizard_tvcard_analog_country.xml",
+      "wizard_tvcard_analog_country2.xml",
+      "wizard_tvcard_analog_imported.xml",
+      "wizard_tvcard_analog_rename.xml",
+      "wizard_tvcard_analog_renameradio.xml",
+      "wizard_tvcard_analog_scan.xml",
+      "wizard_tvcard_analog_scanradio.xml",
+      "wizard_tvcard_dvbc_country.xml",
+      "wizard_tvcard_dvbc_scan.xml",
+      "wizard_tvcard_dvbs_LNB1.xml",
+      "wizard_tvcard_dvbs_LNB2.xml",
+      "wizard_tvcard_dvbs_LNB3.xml",
+      "wizard_tvcard_dvbs_scan.xml",
+      "wizard_tvcard_dvbt_country.xml",
+      "wizard_tvcard_dvbt_scan.xml",
+      "wizard_tvcards_detected.xml"
+    ],
+    "hover_playingNow.png": [
+      "MusicMenu.xml"
+    ],
+    "hover_remote.png": [
+      "wizard_remote_control.xml"
+    ],
+    "hover_settings.png": [
+      "wizard_finished.xml",
+      "wizard_general.xml",
+      "wizard_welcome.xml"
+    ],
+    "icon-folder.png": [
+      "references.xml"
+    ],
+    "jtvsearchBlock.PNG": [
+      "JustinTV.xml"
+    ],
+    "mainoverlay.png": [
+      "myextensions.xml"
+    ],
+    "menu_slide_background.png": [
+      "SysInfo.xml"
+    ],
+    "movie.png": [
+      "myalarmdetails.xml",
+      "myyoutube.xml"
+    ],
+    "movieinfo_logo.png": [
+      "DialogVideoArtistInfo.xml",
+      "myProgramsAltFileInfo.xml"
+    ],
+    "movieviewbg.png": [
+      "mypics.xml"
+    ],
+    "mplogo.png": [
+      "wizard_epg_select.xml",
+      "wizard_finished.xml",
+      "wizard_general.xml",
+      "wizard_remote_control.xml",
+      "wizard_tvcard_ATSC_scan.xml",
+      "wizard_tvcard_analog_city.xml",
+      "wizard_tvcard_analog_country.xml",
+      "wizard_tvcard_analog_country2.xml",
+      "wizard_tvcard_analog_imported.xml",
+      "wizard_tvcard_analog_rename.xml",
+      "wizard_tvcard_analog_renameradio.xml",
+      "wizard_tvcard_analog_scan.xml",
+      "wizard_tvcard_analog_scanradio.xml",
+      "wizard_tvcard_dvbc_country.xml",
+      "wizard_tvcard_dvbc_scan.xml",
+      "wizard_tvcard_dvbs_LNB1.xml",
+      "wizard_tvcard_dvbs_LNB2.xml",
+      "wizard_tvcard_dvbs_LNB3.xml",
+      "wizard_tvcard_dvbs_scan.xml",
+      "wizard_tvcard_dvbt_country.xml",
+      "wizard_tvcard_dvbt_scan.xml",
+      "wizard_tvcards_detected.xml",
+      "wizard_welcome.xml"
+    ],
+    "myhexagon_small.png": [
+      "MyHexxagon.xml"
+    ],
+    "nav24_back.png": [
+      "Anime2_Char.xml",
+      "Anime2_Relations.xml",
+      "anime2_AnimeInfo.xml"
+    ],
+    "nav24_next.png": [
+      "Anime2_Char.xml",
+      "Anime2_Relations.xml",
+      "anime2_AnimeInfo.xml"
+    ],
+    "no99.png": [
+      "mytetris.xml"
+    ],
+    "osd_dialog.png": [
+      "myonlinevideosOSD.xml",
+      "videoOSD.xml"
+    ],
+    "panel_focus.png": [
+      "myClickMania.xml"
+    ],
+    "playback_background.png": [
+      "JustinTV.details.xml",
+      "wizard_tvcard_analog_rename.xml",
+      "wizard_tvcard_analog_renameradio.xml",
+      "wizard_tvcard_analog_scan.xml",
+      "wizard_tvcard_analog_scanradio.xml"
+    ],
+    "streamed_overlay.png": [
+      "mytvhome.xml"
+    ],
+    "streamed_submenu_bg.png": [
+      "mytvhome.xml"
+    ],
+    "thumbs\\ars_article.png": [
+      "myrss.xml"
+    ],
+    "togglebuttonmini-on-focus.png": [
+      "MyYahtzee.xml"
+    ],
+    "togglebuttonmini-on-nofocus.png": [
+      "MyYahtzee.xml"
+    ],
+    "tvguidebg.png": [
+      "myradioguide.xml"
+    ],
+    "tvshows_bg.jpg": [
+      "mytvhome.xml"
+    ]
+  },
+  "unknown_fonts": {},
+  "counts": {
+    "xml": 384,
+    "window_ids": 250,
+    "fonts": 20,
+    "unresolved_textures": 69,
+    "unknown_fonts": 0,
+    "blocking": 0,
+    "warnings": 17
+  }
+}

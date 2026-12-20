@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9006</id>
+  <defaultcontrol>50</defaultcontrol>
+  	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:109006</define>
+  <define>#header.image:settings_logo.png</define>
+  <define>#header.hover:hover_settings.png</define>
+  <!-- cheat a little, we don't use two of the items in the imported file to blank their labels -->
+  <define>#itemcount:-</define>
+  <define>#defaultcontrol.onright:99910</define>
+  <define>#selecteditem:-</define>
+  <controls>
+     <import>common.settings.xml</import>	
+    <control>
+      <description>buttons</description>
+      <type>group</type>
+      <posX>350</posX>
+      <posY>145</posY>
+      <width>300</width>
+      <height>500</height>
+      <layout>StackLayout</layout>
+      <control>
+        <description>NO REMOTE OPTIONS</description>
+        <type>label</type>
+        <id>40</id>
+        <width>300</width>
+        <label>9144</label>
+        <onup>17</onup>
+      </control>
+	  <control>
+        <description>Disable Remote</description>
+        <type>togglebutton</type>
+        <id>50</id>
+        <width>300</width>
+        <label>9145</label>
+	    <onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+	  <control>
+        <description>Disable Repeat</description>
+        <type>togglebutton</type>
+        <id>51</id>
+        <width>300</width>
+        <label>9146</label>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control>
+        <description>Repeat Delay</description>
+        <type>selectbutton</type>
+        <id>52</id>
+        <width>300</width>
+        <label>9147</label>
+      </control>
+      <control Style="settingsmainbutton">
+			    <textXOff>10</textXOff>
+		        <textYOff>2</textYOff>			
+		        <onleft>#defaultcontrol.onright</onleft>
+			    <onright>#defaultcontrol.onright</onright>
+				<description>Keypad Options</description>
+        <description>Remote Mapping</description>
+        <type>button</type>
+        <id>53</id>
+        <width>300</width>
+        <label>9148</label>
+      </control>
+    </control>
+	<import>common.time.xml</import>
+  </controls>
+</window>

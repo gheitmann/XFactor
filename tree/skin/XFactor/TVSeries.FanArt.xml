@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9812</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#title.color:ffffffff</define>        <!-- Titles Color                       Default: ffdedede-->
+  <define>#text.color:ffffffff</define>         <!-- Text Color                         Default: ffffffff-->
+  <define>#default.color:ffffffff</define>      <!-- Normal List Color                  Default: ffffffff-->
+  <define>#watched.color:ff808080</define>      <!-- Watched List Color                 Default: ff666666 -->
+  <define>#notpresent.color:ffF87B72</define>   <!-- File Not Present in List Color     Default: ffef6d16 -->
+  <controls>
+    
+    <!-- :::::::::::::: BACKGROUNDS :::::::::::::: -->
+    
+    <control>
+      <description>preview</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>#TVSeries.FanArt.SelectedPreview</texture>
+    </control>
+    
+    <control>
+      <description>FanArt Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>tvseries_fanart.png</texture>
+	  <visible>!facadeview.filmstrip</visible>
+    </control>
+
+
+    <control>
+      <description>FanArt Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>black_bottom_overlay.png</texture>
+	  <visible>facadeview.filmstrip</visible>
+    </control>	
+	
+
+	
+    <import>common.time.xml</import>	
+    
+    <!-- :::::::::::::: INFO LABELS :::::::::::::: -->
+    
+	<control>
+      <description>Loading Status</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>328</posY>
+      <font>font11</font>
+      <label>#TVSeries.FanArt.LoadingStatus</label>
+    </control>
+	
+    <control>
+      <description>Download Status</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>350</posY>
+      <font>font11</font>
+      <label>#TVSeries.FanArt.DownloadingStatus</label>
+    </control>
+    
+	<control Style="smallTitleB">
+      <description>FanArt Resolution Label</description>
+      <type>label</type>
+      <id>11</id>
+      <posX>50</posX>
+      <posY>695</posY>
+      <label>Resolution:</label>
+	  <align>left</align>	  
+	  <textcolor>ff99CCCC</textcolor>
+	  <font>font14</font>
+	  <visible>no</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>FanArt Resolution Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>200</posX>
+       <posY>695</posY>    
+      <label>#TVSeries.FanArt.SelectedFanartResolution</label>
+	  <align>left</align>
+	  	  <textcolor>ffffffff</textcolor>
+	  <font>font14</font>
+	  <visible>no</visible>
+    </control>
+	
+	<control Style="smallTitleB">
+      <description>FanArt Disabled</description>
+      <type>label</type>
+      <id>14</id>
+      <posX>400</posX>
+      <posY>695</posY>
+      <label>Disabled:</label>
+	  <align>left</align>	 
+<textcolor>ff99CCCC</textcolor>
+	  <font>font14</font>	  
+	  <visible>no</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>FanArt Disabled</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>550</posX>
+      <posY>695</posY>   
+      <label>#TVSeries.FanArt.SelectedFanartIsDisabled</label>
+	  <align>left</align>
+	  	  	  <textcolor>ffffffff</textcolor>
+	  <font>font14</font>
+	  <visible>no</visible>
+    </control>
+	
+    <control Style="smallTitleB">
+      <description>FanArt Chosen</description>
+      <type>label</type>
+      <id>15</id>
+      <posX>800</posX>
+      <posY>695</posY>
+      <label>Chosen:</label>
+	  <align>left</align>	  
+	  <textcolor>ff99CCCC</textcolor>
+	  <font>font14</font>
+	  <visible>no</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>FanArt Chosen</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>950</posX>
+      <posY>695</posY>     
+      <label>#TVSeries.FanArt.SelectedFanartIsChosen</label>
+	  <align>left</align>
+	  	  	  <textcolor>ffffffff</textcolor>
+	  <font>font14</font>
+	  <visible>no</visible>
+    </control>
+	    
+    <control>
+      <description>FanArt Resolution Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>11</posX>
+       <posY>46</posY>    
+      <label>Resolution: #TVSeries.FanArt.SelectedFanartResolution</label>
+	  <align>left</align>
+	  	  <textcolor>50000000</textcolor>
+	  <font>font32</font>
+    </control>			
+		
+    <control>
+      <description>FanArt Resolution Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>10</posX>
+       <posY>45</posY>    
+      <label>Resolution: #TVSeries.FanArt.SelectedFanartResolution</label>
+	  <align>left</align>
+	  	  <textcolor>99ffffff</textcolor>
+	  <font>font32</font>
+    </control>		
+		
+		
+	<!--      :: HIDDEN MENU ::      -->
+    
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>50</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>			
+      <control>
+        <id>7307101</id>
+        <label>VIEW OPTIONS</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>980</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307101</onleft>
+		  <onright>7307101</onright>
+          <onup>50</onup>
+		  <ondown>2</ondown>		
+		  		  		        <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>
+      	  
+	  
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>970</posX>
+      <posY>37</posY>
+      <width>240</width>
+      <height>105</height>
+      <texture>drop_down_menu_bg.png</texture>	
+  <animation effect="fade" start="0" end ="100" time=" 250" acceleration=" -0.4" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(12)|Control.HasFocus(13)</visible>
+    </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+		<visible>Control.HasFocus(7307101)|Control.HasFocus(2)|Control.HasFocus(12)|Control.HasFocus(13)</visible>
+        <posX>980</posX>
+        <posY>40</posY>
+        <layout>StackLayout</layout>		
+        <control>
+          <description>View-As</description>
+          <type>button</type>
+          <id>2</id>
+          <label>Change Layout</label>		
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>13</onup>
+		  <ondown>12</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+        </control>
+		<control>
+          <description>Resolution Filter</description>
+          <type>button</type>
+          <id>12</id>
+          <label>Filter</label>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>2</onup>
+		  <ondown>13</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+        </control>		
+        <control>
+          <description>Random Fanart</description>
+          <type>togglebutton</type>
+          <id>13</id>
+          <label>Random Fanart</label>
+		  <textYOff>0</textYOff>
+          <onleft>50</onleft>
+		  <onright>50</onright>
+          <onup>12</onup>
+		  <ondown>2</ondown>
+		  <font>font11</font>		
+			<width>220</width>
+        </control>		  
+      </control>
+    </control>
+	
+	
+    <!-- :::::::::::::: FACADE :::::::::::::: -->
+    
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <id>28</id>
+      <layout>StackLayout</layout>
+      <posX>60</posX>
+      <posY>97</posY>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>Graphical Thumbpanel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+		  <onleft>7307101</onleft>
+		  <onright>7307101</onright>
+	      <posX>40</posX>
+        <posY>385</posY>
+        <width>1200</width>
+        <height>400</height>
+        <spinPosX>1300</spinPosX>
+        <spinPosY>720</spinPosY>
+<!--        <spinColor>ffcccccc</spinColor>-->
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>		
+		<imageFolder>episode_frame_shadow_big.png</imageFolder> 		
+		<imageFolderFocus>episode_frame_shadow_big_focus.png</imageFolderFocus> 	
+		<showFrame>true</showFrame>
+		<frameNoFocus>episode_frame_shadow_big.png</frameNoFocus> 
+		<frameFocus>episode_frame_shadow_big_focus.png</frameFocus>		
+        <textureWidth>200</textureWidth>
+        <textureHeight>139</textureHeight>
+		<itemWidth>200</itemWidth>
+        <itemHeight>139</itemHeight>
+        <thumbWidth>180</thumbWidth>
+        <thumbHeight>119</thumbHeight>
+        <thumbPosX>10</thumbPosX>
+        <thumbPosY>10</thumbPosY>
+        <font>fontLowerCase14</font>
+        <suffix>|</suffix>
+		<textureWidthBig>230</textureWidthBig>
+        <textureHeightBig>160</textureHeightBig>
+        <itemWidthBig>230</itemWidthBig>
+        <itemHeightBig>160</itemHeightBig>
+        <thumbWidthBig>210</thumbWidthBig>
+        <thumbHeightBig>136</thumbHeightBig>
+        <thumbPosXBig>10</thumbPosXBig>
+        <thumbPosYBig>10</thumbPosYBig>
+                <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>no</enableFocusZoom>
+		<keepaspectratio>no</keepaspectratio>
+        <unfocusedAlpha>200</unfocusedAlpha>
+		<spinColor>ffffffff</spinColor>
+        </control>
+		<control>
+	        <description>Filmstrip view</description>
+	        <type>filmstrip</type>
+	        <id>50</id>
+	        <onup>7307101</onup>
+	        <ondown>7307101</ondown>
+	        <posX>0</posX>
+	        <posY>510</posY>
+	        <width>1280</width>
+	        <scrollOffset>4</scrollOffset>
+	        <spinPosX>1300</spinPosX>
+	        <spinPosY>720</spinPosY>
+	        <spinWidth>24</spinWidth>
+	        <spinHeight>24</spinHeight>
+	        <spinColor>ffcccccc</spinColor>
+	        <itemWidth>256</itemWidth>
+            <itemHeight>143</itemHeight>
+            <textureWidth>256</textureWidth>
+            <textureHeight>143</textureHeight>
+            <thumbWidth>256</thumbWidth>
+            <thumbHeight>143</thumbHeight>
+            <thumbPosX>10</thumbPosX>
+            <thumbPosY>5</thumbPosY>
+	        <thumbs flipY="true" diffuse="diffusemirrorwide.png" />
+	        <InfoImage></InfoImage>
+	        <imageFolder>-</imageFolder>
+	        <imageFolderFocus>-</imageFolderFocus>
+	        <frame>-</frame>
+	        <frameFocus>-</frameFocus>
+	        <showFrame>no</showFrame>
+	        <showFolder>yes</showFolder>
+	        <showBackGround>no</showBackGround>
+	        <showInfoImage>no</showInfoImage>
+	        <thumbAnimation effect="zoom" tween="back" easing="out" start="100,100" reversible="false" end="138,138" center="0,570" time="400">focus</thumbAnimation>
+		  <thumbAnimation effect="zoom" start="138,138" reversible="false" end="100,100" center="0,570" time="100">unfocus</thumbAnimation>
+        </control>
+      </control>
+    </control>
+	
+
+		
+	<control>
+      <description>Media Count Value</description>
+      <type>label</type>      
+      <id>0</id>
+      <posX>300</posX>
+      <posY>1</posY>
+      <font>font12</font>
+      <align>left</align>
+	  <textcolor>ff99CCCC</textcolor>
+	  <label>Total Fanarts: #TVSeries.FanArt.Count</label>
+    </control>
+	
+		<control>
+      <description>CURRENT FILTER Label</description>
+      <type>label</type>      
+      <id>0</id>
+      <posX>600</posX>
+      <posY>1</posY>
+      <font>font12</font>
+      <align>left</align>
+	  <textcolor>ff99CCCC</textcolor>
+	  <label>Filter: #TVSeries.FanArt.FilterResolution</label>
+    </control>
+	
+	    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>950</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+    </control>
+	
+  </controls>
+</window>

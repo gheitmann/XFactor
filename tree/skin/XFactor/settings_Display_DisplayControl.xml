@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9002</id>
+  <defaultcontrol>40</defaultcontrol>
+  	<allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <define>#header.label:109002</define>
+  <define>#defaultcontrol.onright:99910</define>
+  <define>#header.image:settings_logo.png</define>
+  <define>#header.hover:hover_settings.png</define>
+  <!-- cheat a little, we don't use two of the items in the imported file to blank their labels -->
+  <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <controls>
+     <import>common.settings.xml</import>	
+    <control>
+      <description>buttons</description>
+      <type>group</type>
+      <posX>350</posX>
+      <posY>145</posY>
+      <width>360</width>
+      <height>500</height>
+      <layout>StackLayout</layout>
+      <control>
+        <description>Blank Display with Video</description>
+        <type>togglebutton</type>
+        <id>40</id>
+        <width>300</width>
+        <label>9116</label>
+        <onup>17</onup>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control>
+        <description>Enable Display Actions</description>
+        <type>togglebutton</type>
+        <id>41</id>
+        <width>300</width>
+        <label>9117</label>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control>
+        <description>Action Display Time</description>
+        <type>selectbutton</type>
+        <id>42</id>
+        <width>300</width>
+        <label>9118</label>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control>
+        <description>Blank Display on Idle</description>
+        <type>togglebutton</type>
+        <id>43</id>
+        <width>300</width>
+        <label>9119</label>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control>
+        <description>Idle Delay</description>
+        <type>selectbutton</type>
+        <id>44</id>
+        <width>300</width>
+        <label>9120</label>
+        <ondown>99</ondown>
+		<onleft>#defaultcontrol.onright</onleft>
+	    <onright>#defaultcontrol.onright</onright>
+      </control>
+    </control>
+	<import>common.time.xml</import>
+  </controls>
+</window>

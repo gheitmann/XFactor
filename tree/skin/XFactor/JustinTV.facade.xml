@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="slide" time="250" end="800,0">WindowClose</animation>
+      <animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>80</posX>
+          <width>1120</width>
+          <posY>105</posY>
+          <height>520</height>
+          <spinPosX>1180</spinPosX>
+          <spinPoxY>670</spinPoxY>
+          <scrollOffset>2</scrollOffset>
+          <onup>1111</onup>
+        </control>
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+ 		<onleft>7307101</onleft>
+        <onright>7307101</onright>
+        <posX>-31</posX>
+        <posY>27</posY>
+        <width>1360</width>
+        <height>760</height>
+        <spinPosX>1300</spinPosX>
+        <spinPosY>720</spinPosY>
+        <textureUp>-</textureUp>
+        <textureDown>-</textureDown>
+        <textureUpFocus>-</textureUpFocus>
+        <textureDownFocus>-</textureDownFocus>		
+		<imageFolder>-</imageFolder> 		
+		<imageFolderFocus>cd_glass_frame.png</imageFolderFocus> 		
+          <!-- smallicons -->
+          <itemWidth>159</itemWidth>
+          <itemHeight>117</itemHeight>
+          <textureWidth>179</textureWidth>
+          <textureHeight>137</textureHeight>
+          <thumbWidth>159</thumbWidth>
+          <thumbHeight>117</thumbHeight>
+          <thumbPosX>10</thumbPosX>
+          <thumbPosY>11</thumbPosY>
+          <!-- largeicons -->
+          <itemWidthBig>224</itemWidthBig>
+          <itemHeightBig>156</itemHeightBig>
+          <textureWidthBig>244</textureWidthBig>
+          <textureHeightBig>176</textureHeightBig>
+          <thumbWidthBig>224</thumbWidthBig>
+          <thumbHeightBig>156</thumbHeightBig>
+          <thumbPosXBig>10</thumbPosXBig>
+          <thumbPosYBig>11</thumbPosYBig>
+          <spinCanFocus>yes</spinCanFocus>
+          <spinPosX>1180</spinPosX>
+          <spinPoxY>680</spinPoxY>
+          
+        <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>no</enableFocusZoom>
+        <unfocusedAlpha>200</unfocusedAlpha>
+		<scrollOffset>1</scrollOffset>	
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

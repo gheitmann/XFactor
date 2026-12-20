@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>6912</id>
+  <defaultcontrol>1111</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar>
+  <define>#header.label</define>
+  <define>#header.image</define>
+  <controls>
+    <!-- *** WINDOW DEFAULTS *** -->
+      <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>	  
+      <width>1280</width>
+      <height>720</height>
+      <texture>background_default.png</texture>      
+    </control>
+
+
+	
+	 <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>7307101</defaultcontrol>
+      <onexit>50</onexit>
+	  <height>10</height>
+	  <textcolorNoFocus>fcfcfcfc</textcolorNoFocus>
+	  	  	<unfocusedAlpha>200</unfocusedAlpha>
+		<dimColor>0x99ffffff</dimColor>				
+      <control>
+        <id>7307101</id>
+        <label>924</label>
+        <type>button</type>
+        <font>font12</font>
+        <posX>870</posX>
+        <posY>1</posY>     
+		<height>10</height>
+		  <textYOff>0</textYOff>		
+          <onleft>7307101</onleft>
+		  <onright>7307101</onright>
+          <onup>50</onup>
+		  <ondown>1111</ondown>		
+		  <textureFocus>-</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+      </control>	
+	  
+	  <control>
+      <description>menu 1 bg</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>870</posX>
+      <posY>37</posY>
+      <width>360</width>
+      <height>155</height>
+      <texture>drop_down_menu_bg.png</texture>	
+	  <animation effect="fade" start="0" end ="100" time=" 250" acceleration=" -0.4" reversible="false">visiblechange</animation>	  
+	  <visible>Control.HasFocus(7307101)|Control.HasFocus(1111)|Control.HasFocus(1112)|Control.HasFocus(66)</visible>
+    </control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+		<visible>Control.HasFocus(7307101)|Control.HasFocus(1111)|Control.HasFocus(1112)|Control.HasFocus(66)</visible>
+        <posX>880</posX>
+        <posY>40</posY>
+		<layout>StackLayout</layout>
+    <control>
+      <description>Categories 1 Button</description>
+      <type>button</type>
+      <id>1111</id>
+      <label>Producers</label>
+	       <font>font12</font>
+	 <textYOff>0</textYOff>
+	 <width>338</width>
+    </control>
+    <control>
+      <description>Search Button</description>
+      <type>button</type>
+      <id>66</id>
+      <label>Search  </label>
+     <font>font12</font>
+	 <textYOff>0</textYOff>
+	 <width>338</width>
+    </control>
+		    <control>
+      <description>Categories 2 Button</description>
+      <type>button</type>
+      <id>1112</id>
+     <label>Live</label>
+     <font>font12</font>
+	 <textYOff>0</textYOff>
+	 <width>338</width>
+	 <visible>false</visible>
+    </control>
+	</control>
+	</control>
+    
+    
+    <import>JustinTV.details.xml</import>
+    <import>JustinTV.facade.xml</import>
+    <!-- *** Bottom part *** -->
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1002</id>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>675</posY>
+      <width>1280</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>xfactorTC14</font>
+      <label>#selecteditem</label>
+      <align>center</align>	  
+      <visible>!Control.IsVisible(51)</visible>
+    </control>
+    <control>    
+      <description>Selected item channel Label</description>
+      <type>fadelabel</type>
+      <id>1001</id>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>700</posY>
+      <width>1280</width>
+      <textcolor>80ffffff</textcolor>
+      <font>font12</font>      
+      <align>center</align>	  
+      <label>#JustinTV.desc</label>
+      <visible>!Control.IsVisible(51)</visible>
+    </control>
+    
+    <control>
+      <description>status</description>
+      <type>fadelabel</type>
+      <id>1002</id>
+      <posX>380</posX>
+      <posY>85</posY>
+      <width>280</width>
+      <label></label>
+      <font>font12</font>
+      <textcolor>Black</textcolor>
+      <align>left</align>
+	  <visible>no</visible>
+    </control>
+    <control>
+      <description>an Image</description>
+      <type>image</type>
+      <id>55</id>
+      <posX>375</posX>
+      <posY>85</posY>
+      <width>440</width>
+      <height>28</height>
+      <texture>jtvsearchBlock.PNG</texture>
+	  <visible>no</visible>
+    </control>
+	
+					    <control>
+      <description>music overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>bottom_overlay.png</texture>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+!Control.IsVisible(51)</visible>
+    </control>	
+	
+	
+		    <import>common.time.xml</import>
+					    <control>
+      <description>Menu backgroung</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>850</posX>
+      <posY>-2</posY>
+	  <width>944</width>
+      <height>35</height>
+      <texture>clock_menu_bg.png</texture>
+	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>  	  
+    </control>	
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

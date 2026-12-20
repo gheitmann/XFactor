@@ -1,0 +1,1011 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>510</id>
+  <defaultcontrol>987653</defaultcontrol>  
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>yes</disabletopbar> 
+  <vumeter>no</vumeter>
+  <define>#usePlayFanart:Yes</define>
+  <controls>
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919295</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+  
+    <control>
+      <description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+      <type>label</type>
+      <id>91919296</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>
+	
+    <control>
+      <description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+      <type>label</type>
+      <id>91919294</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1</width>
+	</control>		
+
+	  <control>
+		<description>music background image</description>
+		<id>0</id>
+		<type>multiimage</type>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>
+		<imagepath>music</imagepath>
+		<timeperimage>30000</timeperimage>
+		<fadetime>800</fadetime>
+		<loop>yes</loop>
+		<randomize>True</randomize>		
+		  <visible>!control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+	</control>	
+	
+
+    <control>
+      <type>image</type>
+      <description>album art image</description>
+      <id>112</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>10</width>
+      <height>10</height>
+      <texture>-</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+	  <visible>no</visible>
+    </control>
+	
+	<control>
+  <description>FANART BACKGROUND 1</description>
+  <id>897687</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <keepaspectratio>no</keepaspectratio>
+  <centered>yes</centered>
+  <zoom>yes</zoom>
+  <texture>#fanarthandler.music.backdrop1.play</texture>  
+  	  <visible>control.isvisible(91919295)+control.isvisible(91919294)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+</control>
+
+	<control>
+  <description>FANART BACKGROUND 2</description>
+  <id>897682</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <keepaspectratio>no</keepaspectratio>
+  <centered>yes</centered>
+  <zoom>yes</zoom>
+  <texture>#fanarthandler.music.backdrop2.play</texture>  
+  	  <visible>control.isvisible(91919296)+control.isvisible(91919296)</visible>
+  <animation effect="fade" start="10" end="100" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="fade" start="100" end="0" time="700" reversible="false">Hidden</animation>
+  <animation effect="zoom" tween="back" easing="out" start="100,100" end="103,103" center="640,360" time="850" delay="80" reversible="false">Visible</animation>
+  <animation effect="zoom" start="103,103" end="100,100" center="640,360" time="700" reversible="false">Hidden</animation>
+  <!--<animation effect="zoom" start="110,110" end="160,160" time="23000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="slide" start="-60,-35" end="70,45" time="14000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+  <!--<animation effect="rotate" center="360,640" start="-1" end="1" time="17000" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>-->
+</control>
+
+<!--BACKGROUND OVERLAY START 
+<control>
+  <description>Background Overlay</description>
+  <id>0</id>
+  <type>image</type>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1280</width>
+  <height>720</height>
+  <texture>background_overlay.png</texture>
+</control>
+BACKGROUND OVERLAY END-->	
+	
+		<control>
+		<description>Overlay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1280</width>
+		<height>720</height>			
+		<texture>movie_detail_bg1.png</texture>		
+	</control>  	
+		
+<import>common.time.xml</import>		
+		
+<!--			<control>
+	  <description>Bg Video</description>
+	  <type>image</type>
+	  <id>0</id>
+	  <posX>1025</posX>
+	  <posY>45</posY>
+	  <width>250</width>
+	  <height>157</height>
+	  <texture>lcd_flat.png</texture>	
+	  <visible>no</visible>
+	</control>		
+    <control>
+      <description>video window</description>
+      <type>videowindow</type>
+      <id>99</id>
+	  <posX>1042</posX>
+	  <posY>58</posY>
+	  <width>215</width>
+	  <height>128</height>
+      <onup>2</onup>
+      <ondown>2</ondown>
+        <onright>2</onright>
+		<onleft>2</onleft>	
+		<action>18</action>
+      <textureFocus>tv_green_border.png</textureFocus>
+	  <visible>no</visible>
+    </control>-->
+	
+			<control>
+			<description>back button</description>
+			<type>button</type>
+			<id>987651</id>
+			<posX>20</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_back_enabled.png</textureFocus>
+			<textureNoFocus>top_back_disabled.png</textureNoFocus>
+			<action>15</action>
+			<label>Skip Back</label>
+			<onleft>166</onleft>
+			<onright>987652</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>
+		<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Previous</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987651)</visible>
+		</control>	
+		<control>
+			<description>play button</description>
+			<type>button</type>
+			<id>987652</id>
+			<posX>50</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_play_enabled.png</textureFocus>
+			<textureNoFocus>top_play_disabled.png</textureNoFocus>
+			<action>79</action>
+			<label>Play</label>
+			<onleft>987651</onleft>
+			<onright>987653</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>
+		<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Play</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987652)</visible>
+		</control>		
+		<control>
+			<description>pause button</description>
+			<type>button</type>
+			<id>987653</id>
+			<posX>80</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_pause_enabled.png</textureFocus>
+			<textureNoFocus>top_pause_disabled.png</textureNoFocus>
+			<action>12</action>
+			<label>Pause</label>
+			<onleft>987652</onleft>
+			<onright>987654</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>
+		<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Pause</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987653)</visible>
+		</control>		
+		<control>
+			<description>stop button</description>
+			<type>button</type>
+			<id>987654</id>
+			<posX>110</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_stop_enabled.png</textureFocus>
+			<textureNoFocus>top_stop_disabled.png</textureNoFocus>
+			<action>13</action>
+			<label>Stop</label>
+			<onleft>987653</onleft>
+			<onright>987655</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>
+		<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Stop</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987654)</visible>
+		</control>		
+		<control>
+			<description>next button</description>
+			<type>button</type>
+			<id>987655</id>
+			<posX>140</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_skipforward_enabled.png</textureFocus>
+			<textureNoFocus>top_skipforward_disabled.png</textureNoFocus>
+			<action>14</action>
+			<label>Skip Forward</label>
+			<onleft>987654</onleft>
+			<onright>987656</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>
+				<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Next</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987655)</visible>
+		</control>
+		<control>
+			<description>playlist button</description>
+			<type>button</type>
+			<id>987656</id>
+			<posX>170</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_playlist_enabled.png</textureFocus>
+			<textureNoFocus>top_playlist_disabled.png</textureNoFocus>
+			<hyperlink>500</hyperlink>
+			<label>136</label>
+			<onleft>987655</onleft>
+			<onright>987657</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>
+				<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>136</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987656)</visible>
+		</control>
+		<control>
+			<description>lyrics button</description>
+			<type>button</type>
+			<id>987657</id>
+			<posX>200</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_lyrics_enabled.png</textureFocus>
+			<textureNoFocus>top_lyrics_disabled.png</textureNoFocus>
+			<hyperlink>90478</hyperlink>
+			<label>Lyrics</label>
+			<onleft>987656</onleft>
+			<onright>987658</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>	
+				<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Lyrics</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987657)</visible>
+		</control>
+		<control>
+			<description>Search button</description>
+			<type>button</type>
+			<id>987658</id>
+			<posX>230</posX>
+			<posY>650</posY>
+			<width>27</width>
+			<height>28</height>
+			<textureFocus>top_search_enabled.png</textureFocus>
+			<textureNoFocus>top_search_disabled.png</textureNoFocus>
+			<hyperlink>30885</hyperlink>
+			<label>Search</label>
+			<onleft>987657</onleft>
+			<onright>166</onright>
+			<onup>166</onup>
+			<ondown>166</ondown>
+		</control>			
+				<control>
+			<description>button label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>300</width>
+			<height>40</height>
+			<posX>110</posX>
+			<posY>685</posY>
+			<align>left</align>
+			<label>Search</label>
+			<textcolor>80FFFFFF</textcolor>
+			<font>font10</font>      
+			<visible>control.hasfocus(987658)</visible>
+		</control>
+				
+		<control>
+			<type>image</type>
+			<id>117</id>
+			<posX>23</posX>
+			<posY>679</posY>
+			<width>231</width>
+			<height>12</height>
+			<texture>osdprogressback.png</texture>
+		</control>
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>118</id>
+			<posX>13</posX>
+			<posY>675</posY>
+			<width>260</width>
+			<label>#percentage</label>
+			<texturebg>-</texturebg>
+			<lefttexture>osdprogressleft.png</lefttexture>
+			<midtexture>osdprogressmid.png</midtexture>
+			<righttexture>osdprogressright.png</righttexture>
+			          <visible>player.hasmedia</visible>
+		</control>
+
+		    <control>
+      <description>play time</description>
+      <type>label</type>
+      <id>0</id>
+      <width>300</width>
+      <height>40</height>
+      <posX>26</posX>
+      <posY>685</posY>
+      <align>left</align>
+      <label>#currentplaytime</label>
+      <textcolor>FFFFFFFF</textcolor>
+      <font>font10</font>      
+    </control>	
+		    <control>
+      <description>duration label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>300</width>
+      <height>40</height>
+      <posX>221</posX>
+      <posY>685</posY>
+      <align>left</align>
+      <label>#duration</label>
+      <textcolor>FFFFFFFF</textcolor>
+      <font>font10</font>      
+    </control>		
+		
+		
+    <control>
+	  <description>Music Thumb Default</description>
+      <id>600</id>
+      <type>image</type>
+      <posX>65</posX>
+      <posY>493</posY>
+      <width>148</width>
+      <height>150</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>      
+	  <visible>!Control.hasthumb(987896)</visible>
+    </control>	
+    <control>
+	  <description>Music Thumb</description>
+      <id>987896</id>
+      <type>image</type>
+      <posX>65</posX>
+      <posY>493</posY>
+      <width>148</width>
+      <height>150</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#Play.Current.Thumb</texture>      
+    </control>	
+    	    <control>
+      <description>Frame Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>53</posX>
+      <posY>486</posY>
+      <width>170</width>
+      <height>163</height>
+      <texture>poster_frame_rounder_corners.png</texture>	    
+    </control>
+	
+  
+	   
+    <control>
+      <type>fadelabel</type>
+      <description>artist label</description>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>480</posY>
+      <width>470</width>
+      <height>26</height>
+      <label>#Play.Current.Artist</label>
+      <font>fontLowerCase18</font>	  
+    </control>
+			<control>
+      <description>White line separator music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>512</posY>
+      <width>470</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+    </control>	
+    
+    <control>
+      <type>fadelabel</type>
+      <description>album label</description>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>517</posY>
+      <width>470</width>
+      <height>26</height>
+      <label>#Play.Current.Album (#Play.Current.Year)</label>
+      <font>fontLowerCase16</font>
+    </control>	
+	
+	<control>
+      <type>label</type>
+      <description>now playing label</description>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>554</posY>
+      <width>470</width>
+      <height>26</height>
+      <label>4540</label>
+      <font>fontLowerCase14</font>
+	  <textcolor>ff99CCCC</textcolor>
+    </control>    	
+	
+	<control>
+      <type>fadelabel</type>
+      <description>track label</description>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>575</posY>
+      <width>470</width>
+      <height>26</height>
+      <label>#Play.Current.Title</label>
+      <font>fontLowerCase14</font>
+    </control> 	
+    
+			<control>
+      <type>imagelist</type>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>597</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>star_empty.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Play.Current.Rating</percentage>      
+    </control>
+	
+	<control>
+	  <description>Star Rating Value</description>
+	  <id>0</id>
+	  <type>label</type>
+	  <label>#Play.Current.Rating / 10</label>
+	  <posX>430</posX>
+	  <posY>595</posY>
+	  <width>200</width>
+	  <align>left</align>
+	  <font>fontLowerCase14</font>
+	  <shadowAngle>45</shadowAngle>
+	  <shadowDistance>2</shadowDistance>
+	  <shadowColor>ff222222</shadowColor>
+	</control>	
+	
+    <control>
+      <type>label</type>
+      <description>up next label</description>
+      <id>20</id>
+      <posX>300</posX>
+      <posY>623</posY>
+      <label>4541</label>
+      <font>fontLowerCase14</font>   
+	<textcolor>ff99CCCC</textcolor> 
+    </control>	
+    
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>123</id>
+      <posX>350</posX>
+      <posY>647</posY>
+      <width>420</width>
+      <label>#Play.Next.Artist</label>
+      <font>fontLowerCase14</font>      
+    </control>	
+    
+	<control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>121</id>
+      <posX>350</posX>
+      <posY>669</posY>
+      <width>420</width>
+      <label>#Play.Next.Title</label>
+      <font>fontLowerCase14</font>      
+    </control>				  
+    
+	<control>
+      <type>label</type>
+      <description>dummy label</description>
+      <id>9867891</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <label></label>
+	  <visible>Control.HasText(123)</visible>	
+    </control>
+	
+	    <control>
+	  <description>Music Next Thumb Default</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>301</posX>
+      <posY>650</posY>
+      <width>45</width>
+      <height>45</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>nothumb.png</texture>      
+	  <visible>Control.IsVisible(9867891)+!Control.hasthumb(987893)</visible>
+    </control>	
+    <control>
+	  <description>Music Next Thumb</description>
+      <id>987893</id>
+      <type>image</type>
+      <posX>301</posX>
+      <posY>650</posY>
+      <width>45</width>
+      <height>45</height>
+      <keepaspectratio>no</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture>#Play.Next.Thumb</texture>      
+    </control>	
+    	    <control>
+      <description>Frame Next Music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>298</posX>
+      <posY>648</posY>
+      <width>50</width>
+      <height>49</height>
+      <texture>poster_frame_rounder_corners.png</texture>
+	  <visible>Control.IsVisible(9867891)</visible>	
+    </control>		
+	
+    <!-- BOTTOM PART -->
+			<control>
+      <description>White line separator music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>800</posX>
+      <posY>512</posY>
+      <width>450</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>	  
+    </control>    
+    
+	<control>
+      <type>fadelabel</type>
+      <description>best album tracks label</description>
+      <id>29</id>
+      <posX>800</posX>
+      <posY>480</posY>
+      <width>512</width>
+      <label>33030</label>
+      <font>fontLowerCase18</font> 
+    </control>	
+    <control>
+      <type>listcontrol</type>
+      <description>list of best album tracks</description>
+      <id>166</id>
+	  <onleft>987658</onleft>
+      <onright>987651</onright>      
+      <posX>800</posX>
+      <posY>520</posY>
+      <width>280</width>
+      <height>210</height>
+      <textXOff>8</textXOff>
+      <IconXOff>10</IconXOff>
+<!--      <spinColor>-</spinColor>	  
+      <image>-</image>-->
+          <spinColor>ffffffff</spinColor>
+		  <shadedColor>ffffffff</shadedColor> 
+		  <selectedColor>ffffffff</selectedColor>  
+		  <textcolor>ffffffff</textcolor>		  
+	  <font>fontLowerCase14</font>
+    </control>
+    
+			<control>
+      <description>White line separator music</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>2222</posX>
+      <posY>490</posY>
+      <width>512</width>
+      <height>5</height>
+      <texture>white_separator_line.png</texture>
+    </control>  	
+    <control>
+      <type>fadelabel</type>
+      <description>best tag tracks label</description>
+      <id>28</id>
+      <posX>2222</posX>
+      <posY>466</posY>
+      <width>612</width>
+      <label>Best Tracks For Tag</label>
+      <font>fontLowerCase18</font>
+	  <textcolor>ff333333</textcolor>	  
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>best tag tracks label</description>
+      <id>28</id>
+      <posX>2222</posX>
+      <posY>465</posY>
+      <width>612</width>
+      <label>Best Tracks For Tag</label>
+      <font>fontLowerCase18</font> 
+    </control>	
+    <control>
+      <type>listcontrol</type>
+      <description>list of best tag tracks</description>
+      <id>155</id>
+      <onup>987653</onup>
+	  <onleft>1141</onleft>
+      <onright>166</onright>
+      <ondown>1141</ondown>
+      <posX>2222</posX>
+      <posY>495</posY>
+      <width>450</width>
+      <height>210</height>
+      <textXOff>8</textXOff>
+      <IconXOff>10</IconXOff>
+<!--      <spinColor>-</spinColor>
+	  <image>-</image>-->
+	  <font>fontLowerCase14</font>      
+	            <spinColor>ffffffff</spinColor>
+		  <shadedColor>ffffffff</shadedColor> 
+		  <selectedColor>ffffffff</selectedColor>  
+		  <textcolor>ffffffff</textcolor>	
+    </control>
+    
+    <control>
+      <description>unknown rating1</description>
+      <type>imagelist</type>
+      <id>77</id>
+      <posX>1100</posX>
+      <posY>530</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+    </control>
+    <control>
+      <description>unknown rating2</description>
+      <type>imagelist</type>
+      <id>78</id>
+      <posX>1100</posX>
+      <posY>572</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+    </control>
+    <control>
+      <description>unknown rating3</description>
+      <type>imagelist</type>
+      <id>79</id>
+      <posX>1100</posX>
+      <posY>614</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+    </control>
+    <control>
+      <description>existent rating1</description>
+      <type>imagelist</type>
+      <id>80</id>
+      <posX>1100</posX>
+      <posY>530</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+    </control>
+    <control>
+      <description>existent rating2</description>
+      <type>imagelist</type>
+      <id>81</id>
+      <posX>1100</posX>
+      <posY>572</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+    </control>
+    <control>
+      <description>existent rating3</description>
+      <type>imagelist</type>
+      <id>82</id>
+      <posX>1100</posX>
+      <posY>614</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+    </control>
+    <control>
+      <description>known rating1</description>
+      <type>imagelist</type>
+      <id>83</id>
+      <posX>1100</posX>
+      <posY>530</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+    </control>
+    <control>
+      <description>known rating2</description>
+      <type>imagelist</type>
+      <id>84</id>
+      <posX>1100</posX>
+      <posY>572</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+    </control>
+    <control>
+      <description>known rating3</description>
+      <type>imagelist</type>
+      <id>85</id>
+      <posX>1100</posX>
+      <posY>614</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+    </control>
+    <control>
+      <description>famous rating1</description>
+      <type>imagelist</type>
+      <id>87</id>
+      <posX>1100</posX>
+      <posY>530</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+    </control>
+    <control>
+      <description>famous rating2</description>
+      <type>imagelist</type>
+      <id>88</id>
+      <posX>1100</posX>
+      <posY>572</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+    </control>
+    <control>
+      <description>famous rating3</description>
+      <type>imagelist</type>
+      <id>89</id>
+      <posX>1100</posX>
+      <posY>614</posY>
+	  <textureWidth>25</textureWidth>
+      <textureHeight>25</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>star_yellow.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+    </control>
+    	
+    <control>
+      <type>imagelist</type>
+      <id>1337</id>
+      <posX>2222</posX>
+      <posY>268</posY>
+	  <textureWidth>32</textureWidth>
+      <textureHeight>32</textureHeight>
+      <subitems>
+        <subitem>greystar.png</subitem>
+        <subitem>star.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Play.Current.Rating</percentage>
+    </control>		
+		
+ 	<import>common.overlay.fanart.xml</import>
+	
+
+    <import>common.window.xml</import>
+    
+    
+  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+</window>

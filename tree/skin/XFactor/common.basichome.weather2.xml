@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<window>
+<controls>
+
+
+<control>
+  <description>Weather focus button</description>
+  <type>button</type>
+  <id>73071092</id>
+  <posX>0</posX>
+  <posY>0</posY>
+  <width>1</width>
+  <height>1</height>
+  <textureFocus>-</textureFocus>
+  <textureNoFocus>-</textureNoFocus>
+</control>
+
+  <control>
+  <description>Weather bg</description>
+  <type>image</type>
+  <id>0</id>
+  <posX>0</posX> 
+  <posY>670</posY>
+  <height>50</height>
+  <width>1280</width>
+  <texture>weather_bottom_bg.png</texture>		
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>		
+ 
+<control>
+  <description>Weather image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>20</posX>
+  <posY>664</posY>
+  <height>58</height>
+  <width>58</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.today.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+ 
+<control>
+  <description>Weather Location</description>
+  <type>label</type>
+  <id>1</id>
+  <width>380</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>88</posX>
+  <posY>669</posY>
+  <font>font11</font>
+  <label>#infoservice.weather.location</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+ 
+<control>
+  <description>Weather line image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>88</posX>
+  <posY>687</posY>
+  <height>5</height>
+  <width>1170</width>
+  <centered>yes</centered>
+  <texture>white_separator_line.png</texture>			
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+ 
+<control>
+  <description>Thermometer image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>88</posX>
+  <posY>692</posY>
+  <height>30</height>
+  <width>9</width>
+  <centered>yes</centered>
+  <texture>thermometer.png</texture>			
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	 
+ 
+<control>
+  <description>Weather Temperature</description>
+  <type>label</type>
+  <id>1</id>
+  <width>400</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>105</posX>
+  <posY>688</posY>
+  <font>font18</font>
+  <label>#infoservice.weather.today.temp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+ 
+<control>
+  <description>Weather Condition</description>
+  <type>label</type>
+  <id>1</id>
+  <width>260</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>210</posX>
+  <posY>689</posY>
+  <font>font11</font>
+  <scrollStartDelaySec>7200</scrollStartDelaySec>
+  <label>#infoservice.weather.today.condition</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Separator image 1</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>480</posX>
+  <posY>669</posY>
+  <height>50</height>
+  <width>10</width>
+  <centered>yes</centered>
+  <texture>white_line_vertical.png</texture>			
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Day 2</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>500</posX>
+  <posY>669</posY>
+  <font>font11</font>
+  <label>#infoservice.weather.forecast2.weekday</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+ 
+
+
+<control>
+  <description>Day 2 Min</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>500</posX>
+  <posY>688</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast2.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 2 Max</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>500</posX>
+  <posY>702</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast2.maxtemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 2 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>580</posX>
+  <posY>690</posY>
+  <height>28</height>
+  <width>28</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast2.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Separator image 2</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>680</posX>
+  <posY>669</posY>
+  <height>50</height>
+  <width>10</width>
+  <centered>yes</centered>
+  <texture>white_line_vertical.png</texture>			
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Day 3</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>700</posX>
+  <posY>669</posY>
+  <font>font11</font>
+  <label>#infoservice.weather.forecast3.weekday</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 3 Min</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>700</posX>
+  <posY>688</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast3.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 3 Max</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>700</posX>
+  <posY>702</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast3.maxtemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 3 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>780</posX>
+  <posY>690</posY>
+  <height>28</height>
+  <width>28</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast3.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Separator image 3</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>880</posX>
+  <posY>669</posY>
+  <height>50</height>
+  <width>10</width>
+  <centered>yes</centered>
+  <texture>white_line_vertical.png</texture>			
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Day 4</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>900</posX>
+  <posY>669</posY>
+  <font>font11</font>
+  <label>#infoservice.weather.forecast4.weekday</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 4 Min</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>900</posX>
+  <posY>688</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast4.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 4 Max</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>900</posX>
+  <posY>702</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast4.maxtemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 4 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>980</posX>
+  <posY>690</posY>
+  <height>28</height>
+  <width>28</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast4.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Separator image 4</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>1080</posX>
+  <posY>669</posY>
+  <height>50</height>
+  <width>10</width>
+  <centered>yes</centered>
+  <texture>white_line_vertical.png</texture>			
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+<control>
+  <description>Day 5</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>1100</posX>
+  <posY>669</posY>
+  <font>font11</font>
+  <label>#infoservice.weather.forecast5.weekday</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+ 
+<control>
+  <description>Day 5 Min</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>1100</posX>
+  <posY>688</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast5.mintemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 5 Max</description>
+  <type>label</type>
+  <id>1</id>
+  <width>215</width>
+  <height>50</height>
+  <align>left</align>
+  <posX>1100</posX>
+  <posY>702</posY>
+  <font>font10</font>
+  <label>#infoservice.weather.forecast5.maxtemp</label>
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>	
+
+<control>
+  <description>Day 5 image</description>
+  <type>image</type>
+  <id>1</id>
+  <posX>1180</posX>
+  <posY>690</posY>
+  <height>28</height>
+  <width>28</width>
+  <centered>yes</centered>   
+  <texture>#infoservice.weather.forecast5.day.img.small.fullpath</texture>		
+  <visible>plugin.isenabled(InfoService)+!Control.isvisible(98761234)</visible>
+    <animation effect="fade" start="0" end ="100" time="300" TWEEN="bounce">Visible</animation>
+  <animation effect="fade" start="100" end ="0" time="250" TWEEN="bounce">Hidden</animation>
+</control>
+
+</controls>
+</window>

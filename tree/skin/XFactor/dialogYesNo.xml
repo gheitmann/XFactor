@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>100</id>
+  <defaultcontrol>10</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+	<disabletopbar>yes</disabletopbar>
+  <controls>
+    <import>common.dialog.xml</import>
+    <control>
+      <description>Yes button</description>
+      <type>button</type>
+      <id>11</id>
+      <label>107</label>
+      <font>xfactorTC11</font>
+      <textureFocus>dialogbigbuttonfo.png</textureFocus>
+      <textureNoFocus>dialogbigbuttonnf.png</textureNoFocus>
+      <width>128</width>
+      <posX>510</posX>
+      <posY>390</posY>
+      <textXOff>1</textXOff>
+      <textYOff>1</textYOff>
+      <textalign>center</textalign>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>11</onup>
+      <ondown>11</ondown>
+    </control>
+    <control>
+      <description>No button</description>
+      <type>button</type>
+      <id>10</id>
+      <label>106</label>
+      <font>xfactorTC11</font>
+      <textureFocus>dialogbigbuttonfo.png</textureFocus>
+      <textureNoFocus>dialogbigbuttonnf.png</textureNoFocus>
+      <width>128</width>
+      <posX>638</posX>
+      <posY>390</posY>
+      <textXOff>1</textXOff>
+      <textYOff>1</textYOff>
+      <textalign>center</textalign>
+      <onleft>11</onleft>
+      <onright>11</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+    </control>
+  </controls>
+  <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,400" time="550">WindowOpen</animation>  
+</window>
