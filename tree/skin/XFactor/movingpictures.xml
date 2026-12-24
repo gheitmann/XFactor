@@ -445,7 +445,87 @@ BACKGROUND OVERLAY END-->
 			<colordiffuse>50fefaff</colordiffuse>
 	    </control>
 	
-  </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
+  
+    <control>
+      <description>compatibility stub: settingsButton</description>
+      <type>button</type>
+      <id>5</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: textToggleButton</description>
+      <type>button</type>
+      <id>7</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: loadingImage</description>
+      <type>image</type>
+      <id>12</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>compatibility stub: searchButton</description>
+      <type>button</type>
+      <id>19</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>compatibility stub: scanNewMoviesButton</description>
+      <type>button</type>
+      <id>20</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <label></label>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    
+    <control>
+      <description>compatibility stub: parentalControlsIndicator</description>
+      <type>image</type>
+      <id>16</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <texture>-</texture>
+    </control>
+    </controls><animation effect="fade" start="0" end="100" time="350">WindowOpen</animation><animation effect="fade" start="100" end="0" time="350">WindowClose</animation>
 <!--  <animation effect="fade" start="20" end="100" time="450">WindowOpen</animation>
   <animation effect="fade" start="100" end="15" time="350">WindowClose</animation>-->
 

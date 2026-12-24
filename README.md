@@ -8,13 +8,24 @@ clock bar, fanart home backgrounds and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `XFactor-1.0.1.0-MP139.mpe1`, 43,519,722 bytes, 1,778 files |
+| Package | `XFactor-1.0.1.1-MP139.mpe1`, 58,611,106 bytes, 2,306 files |
 | Extension GUID | `040bdfd2-651b-4f29-946f-04d73ac46d8e` |
-| SHA-256 | `899bbfcf2cdd7aedd4cf351f88cdcdbecd335da3053281e149fd4f279bad16f0` |
-| Version | 1.0.0.999 |
+| SHA-256 | `3bf2eba4f8e8ddb15f3ffa6b230858a10c0a14fbabece3fff4b28fa8fafa7bdb` |
+| Version | 1.0.1.1 |
 | Source | Original X-Factor package (link_id=22, R683) |
-| Static audit | 384 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts |
-| Client test | x64 and x86: `Main: Skin is XFactor using theme Skin default`; Basic Home renders top clock bar and bottom menu tiles (Photos, Music & Radio, Movies, TV, Games & Sports, Plugins), Movies selected |
+| Static audit | 196 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by XFactor, no runtime skin error) |
+| Client test | x64 and x86: `Main: Skin is XFactor using theme Skin default`; Basic Home renders top clock bar and bottom menu tiles (Photos, Music & Radio, Movies, TV, Games & Sports, Plugins), Movies selected; P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
+
+## Plugin layout ownership (1.0.1.1)
+
+The plugin layouts and media that plugin packages used to install under
+`%Skin%\XFactor` are now part of the skin package: 528 missing payload files
+were taken from the plugin packages (no files invented), and
+`movingpictures.xml` and `TVSeries.xml` received the plugins' invisible
+compatibility stub controls. Six plugin packages still log missing control ids
+against XFactor's own older layouts (MovingPictures, MP-TVSeries, MPEIPlugin,
+MyEmulators, MyPrograms, ShowTimes) and keep their own layouts until the
+XFactor layouts define those controls.
 
 ## Port changes
 
@@ -38,6 +49,6 @@ clock bar, fanart home backgrounds and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`XFactor-1.0.1.0-MP139.mpe1`, then select **XFactor** in the skin settings.
+`XFactor-1.0.1.1-MP139.mpe1`, then select **XFactor** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
