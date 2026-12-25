@@ -8,10 +8,10 @@ clock bar, fanart home backgrounds and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `XFactor-1.0.1.1-MP139.mpe1`, 58,611,106 bytes, 2,306 files |
+| Package | `XFactor-1.0.1.2-MP139.mpe1`, 58,611,218 bytes, 2,306 files |
 | Extension GUID | `040bdfd2-651b-4f29-946f-04d73ac46d8e` |
-| SHA-256 | `3bf2eba4f8e8ddb15f3ffa6b230858a10c0a14fbabece3fff4b28fa8fafa7bdb` |
-| Version | 1.0.1.1 |
+| SHA-256 | `5eaa67078269271fa530702afcd00f7e310860ee9eac8a870c9009ac6f2e40aa` |
+| Version | 1.0.1.2 |
 | Source | Original X-Factor package (link_id=22, R683) |
 | Static audit | 196 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by XFactor, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is XFactor using theme Skin default`; Basic Home renders top clock bar and bottom menu tiles (Photos, Music & Radio, Movies, TV, Games & Sports, Plugins), Movies selected; P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
@@ -26,6 +26,13 @@ compatibility stub controls. Six plugin packages still log missing control ids
 against XFactor's own older layouts (MovingPictures, MP-TVSeries, MPEIPlugin,
 MyEmulators, MyPrograms, ShowTimes) and keep their own layouts until the
 XFactor layouts define those controls.
+
+1.0.1.2 installs the adopted compatibility stub layouts for `movingpictures.xml`
+and `TVSeries.xml` (1.0.1.1 still carried the pre-stub members); MovingPictures
+and MP-TVSeries no longer log missing control ids. P4 x64: 53/56 plugin windows
+open (same three pre-existing sweep failures MultiShortcut, MyMenu, Xtreme),
+0 skin errors. Open conflicts now 4: MPEIPlugin, MyEmulators, MyPrograms,
+ShowTimes.
 
 ## Port changes
 
@@ -49,6 +56,6 @@ XFactor layouts define those controls.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`XFactor-1.0.1.1-MP139.mpe1`, then select **XFactor** in the skin settings.
+`XFactor-1.0.1.2-MP139.mpe1`, then select **XFactor** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
