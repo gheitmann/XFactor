@@ -736,5 +736,16 @@
 	  <animation effect="fade" time="400" reversible="true">VisibleChange</animation>
       <texture>clock_menu_bg.png</texture>
     </control>
+    <control>
+      <description>compatibility stub: headerText</description>
+      <type>label</type>
+      <id>9</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
   </controls>
 </window>

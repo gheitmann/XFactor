@@ -8,10 +8,10 @@ clock bar, fanart home backgrounds and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `XFactor-1.0.1.2-MP139.mpe1`, 58,611,218 bytes, 2,306 files |
+| Package | `XFactor-1.0.1.3-MP139.mpe1`, 58,611,275 bytes, 2,306 files |
 | Extension GUID | `040bdfd2-651b-4f29-946f-04d73ac46d8e` |
-| SHA-256 | `5eaa67078269271fa530702afcd00f7e310860ee9eac8a870c9009ac6f2e40aa` |
-| Version | 1.0.1.2 |
+| SHA-256 | `78a9fa2bf4d1bcce1b2b290b137d1849a48fbe2a458c35fa44a59115334f9028` |
+| Version | 1.0.1.3 |
 | Source | Original X-Factor package (link_id=22, R683) |
 | Static audit | 196 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by XFactor, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is XFactor using theme Skin default`; Basic Home renders top clock bar and bottom menu tiles (Photos, Music & Radio, Movies, TV, Games & Sports, Plugins), Movies selected; P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
@@ -33,6 +33,10 @@ and MP-TVSeries no longer log missing control ids. P4 x64: 53/56 plugin windows
 open (same three pre-existing sweep failures MultiShortcut, MyMenu, Xtreme),
 0 skin errors. Open conflicts now 4: MPEIPlugin, MyEmulators, MyPrograms,
 ShowTimes.
+
+1.0.1.3 adds the invisible MyEmulators compatibility stub control 9 (`headerText`)
+to `myEmulators.xml` from the plugin layout; MyEmulators no longer logs missing
+control ids. Open conflicts now 3: MPEIPlugin, MyPrograms, ShowTimes.
 
 ## Port changes
 
@@ -56,6 +60,6 @@ ShowTimes.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`XFactor-1.0.1.2-MP139.mpe1`, then select **XFactor** in the skin settings.
+`XFactor-1.0.1.3-MP139.mpe1`, then select **XFactor** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
