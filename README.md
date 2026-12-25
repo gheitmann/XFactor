@@ -8,10 +8,10 @@ clock bar, fanart home backgrounds and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `XFactor-1.0.1.4-MP139.mpe1`, 58,611,380 bytes, 2,306 files |
+| Package | `XFactor-1.0.1.5-MP139.mpe1`, 58,611,380 bytes, 2,306 files |
 | Extension GUID | `040bdfd2-651b-4f29-946f-04d73ac46d8e` |
 | SHA-256 | `9409767a9a48a1a1eec864443f578cb5da53185a8c684572aede2cf9fe85eaa3` |
-| Version | 1.0.1.4 |
+| Version | 1.0.1.5 |
 | Source | Original X-Factor package (link_id=22, R683) |
 | Static audit | 196 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by XFactor, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is XFactor using theme Skin default`; Basic Home renders top clock bar and bottom menu tiles (Photos, Music & Radio, Movies, TV, Games & Sports, Plugins), Movies selected; P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
@@ -34,6 +34,7 @@ open (same three pre-existing sweep failures MultiShortcut, MyMenu, Xtreme),
 0 skin errors. Open conflicts now 4: MPEIPlugin, MyEmulators, MyPrograms,
 ShowTimes.
 
+- 1.0.1.5: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 1.0.1.4: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for XFactor. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 
 1.0.1.3 adds the invisible MyEmulators compatibility stub control 9 (`headerText`)
@@ -62,6 +63,6 @@ control ids. Open conflicts now 3: MPEIPlugin, MyPrograms, ShowTimes.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`XFactor-1.0.1.4-MP139.mpe1`, then select **XFactor** in the skin settings.
+`XFactor-1.0.1.5-MP139.mpe1`, then select **XFactor** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
