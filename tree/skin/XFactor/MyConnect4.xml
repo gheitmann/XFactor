@@ -628,7 +628,7 @@
 			</control>
 			<control>
 				<description>Sounds</description>
-				<type>button</type>
+				<type>checkbutton</type>
 				<id>5</id>
 				<onleft>5</onleft>
 				<onright>301</onright>

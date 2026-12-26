@@ -72,7 +72,7 @@
       </control>
       <control>
         <description>Sounds</description>
-        <type>button</type>
+        <type>checkbutton</type>
         <id>5</id>
         <onleft>5</onleft>
         <onright>5</onright>

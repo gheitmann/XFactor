@@ -142,7 +142,7 @@
 
     <control>
       <description>Paused</description>
-      <type>label</type>
+      <type>checkbutton</type>
       <id>6</id>
       <posX>130</posX>
       <posY>470</posY>
@@ -154,7 +154,7 @@
 
     <control>
       <description>Paused</description>
-      <type>label</type>
+      <type>button</type>
       <id>7</id>
       <posX>137</posX>
       <posY>470</posY>
