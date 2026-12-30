@@ -342,7 +342,7 @@
     <control>
       <description>Current program title</description>
       <type>label</type>
-      <id>13</id>
+      <id>0</id>
       <label>#Radio.View.title</label>
       <posX>255</posX>
       <posY>516</posY>

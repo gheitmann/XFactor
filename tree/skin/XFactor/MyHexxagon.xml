@@ -181,7 +181,7 @@
       <posY>0</posY>
       <width>651</width>
       <height>157</height>
-      <texture>Logo_background.png</texture>
+      texturelogo.background.pngLogo_background.png
     </control>
 	
 	<control>
@@ -191,7 +191,7 @@
       <posY>22</posY>
 	  <width>600</width>
 	  <height>110</height>
-      <texture>hexagon_logo.png</texture>
+      
     </control>
 	
 	  <control>
@@ -201,7 +201,7 @@
       <posY>25</posY>
 	  <width>74</width>
 	  <height>86</height>
-      <texture>myhexagon_small.png</texture>
+      
     </control>
 	
 	   

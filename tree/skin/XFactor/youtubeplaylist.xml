@@ -369,7 +369,7 @@
     <control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>30</posX>
       <posY>640</posY>
       <width>600</width>

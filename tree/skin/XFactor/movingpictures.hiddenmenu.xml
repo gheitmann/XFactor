@@ -21,7 +21,7 @@
 			<posY>78</posY>
 			<width>367</width>
 			<height>591</height>
-			<texture>Backslide.png</texture>
+			textureBackslide.pngBackslide.png
 			<colorDiffuse>fffffffff</colorDiffuse>
 			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
 			<animation effect="slide" time="250" start="-300,0" reversible="false">visible</animation>

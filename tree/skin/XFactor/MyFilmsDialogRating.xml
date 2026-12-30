@@ -21,7 +21,7 @@
 			<posY>98</posY>
 			<width>493</width>
 			<height>283</height>
-			<texture>bg_dialog_new.png</texture>
+			texturebg_dialog_new.pngbg_dialog_new.png
 		</control>
 		<control>
 			<description>dialog Heading</description>
@@ -42,7 +42,7 @@
 			<posY>143</posY>
 			<width>457</width>
 			<height>35</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 		</control>
 		<!-- 		<control> 
@@ -124,7 +124,7 @@
 			<posY>280</posY>
 			<width>457</width>
 			<height>35</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 		</control>
 		<control>

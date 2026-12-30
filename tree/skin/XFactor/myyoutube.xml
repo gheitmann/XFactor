@@ -14,7 +14,7 @@
       <posY>0</posY>
 	        <width>1280</width>
       <height>720</height>
-      <texture>movie.png</texture>
+      texturemovie.pngmovie.png
 	  <visible>!facadeview.list</visible>
     </control>
   		<control>

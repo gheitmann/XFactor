@@ -15,7 +15,7 @@
       <posY>0</posY>
       <width>1280</width>
       <height>720</height>
-      <texture>movie.png</texture>
+      texturemovie.pngmovie.png
     </control>
 <!--		<control>
 		<description>Vignette</description>
@@ -227,7 +227,7 @@
     <control>
       <description>Time</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>50</posX>
       <posY>318</posY>
       <label>142</label>

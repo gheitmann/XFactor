@@ -254,7 +254,7 @@
 				                <control>
                         <description>Progress Bar Background</description>
                         <type>image</type>
-                        <id>1</id>
+                        <id>0</id>
 						<posX>99</posX>
 						<posY>652</posY>
 						<width>1080</width>
@@ -296,7 +296,7 @@
                 <control>
                         <description>Start Time Info</description>
                         <type>label</type>
-                        <id>101</id>
+                        <id>0</id>
 						<posX>110</posX>
 						<posY>671</posY>
                         <label>#currentplaytime</label>

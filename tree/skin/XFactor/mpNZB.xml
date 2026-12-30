@@ -299,7 +299,7 @@
     <control>
       <description>Time Left</description>
       <type>label</type>
-      <id>19</id>
+      <id>0</id>
       <posX>137</posX>
       <posY>590</posY>
       <label>#TimeLeft</label>

@@ -33,7 +33,7 @@
 	    <control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>550</posX>
       <posY>60</posY>
       <width>645</width>
@@ -321,7 +321,7 @@
     <control>
       <description>Current Channel Thumb</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>550</posX>
       <posY>98</posY>
       <width>50</width>
@@ -391,7 +391,7 @@
 	    <control>
       <description>Recordings</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>550</posX>
       <posY>345</posY>
       <width>645</width>

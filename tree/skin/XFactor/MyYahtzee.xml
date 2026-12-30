@@ -29,7 +29,7 @@
 		<control>
 			<description>Try x of 3</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>30</posX>
 			<posY>602</posY>
 			<label>#Yahtzee_Try</label>
@@ -503,7 +503,7 @@
 			<posY>112</posY>
 			<width>790</width>
 			<height>53</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 		</control>
 		<control>
@@ -1260,7 +1260,7 @@
 	    <control>
       <description>Header</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>415</posX>
       <posY>100</posY>
       <width>300</width>

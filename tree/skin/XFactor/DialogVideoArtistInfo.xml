@@ -14,15 +14,15 @@
     </control>
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>106</posX>
       <posY>25</posY>
-      <texture>movieinfo_logo.png</texture>
+      texturemovieinfo_logo.pngmovieinfo_logo.png
     </control>
     <control>
       <description>Actor Name Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>177</posX>
       <posY>125</posY>
       <label>493</label>
@@ -32,7 +32,7 @@
     <control>
       <description>Actor Name value</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>391</posX>
       <posY>125</posY>
       <width>711</width>
@@ -43,7 +43,7 @@
     <control>
       <description>Born</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>177</posX>
       <posY>150</posY>
       <label>686</label>
@@ -53,7 +53,7 @@
     <control>
       <description>Date of Birth</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>391</posX>
       <posY>150</posY>
       <width>711</width>

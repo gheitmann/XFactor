@@ -294,7 +294,7 @@ BACKGROUND OVERLAY END-->
     	    <control>
       <description>Frame Music</description>
       <type>image</type>
-      <id>78</id>
+      <id>0</id>
       <posX>2</posX>
       <posY>470</posY>
       <width>235</width>
@@ -386,7 +386,7 @@ BACKGROUND OVERLAY END-->
 		<control>
       <type>fadelabel</type>
       <description>track label</description>
-      <id>30</id>
+      <id>0</id>
       <posX>270</posX>
       <posY>561</posY>
       <width>1000</width>
@@ -604,7 +604,7 @@ BACKGROUND OVERLAY END-->
     <control>
       <description>titel info label</description>
       <type>fadelabel</type>
-      <id>30</id>
+      <id>0</id>
       <posX>2450</posX>
       <posY>140</posY>
       <width>580</width>

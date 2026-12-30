@@ -140,7 +140,7 @@
     </control>
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>340</posX>
       <posY>285</posY>
       <width>470</width>
@@ -265,7 +265,7 @@
 	    <control>
       <description>Bg Music</description>
       <type>image</type>
-      <id>21</id>
+      <id>0</id>
       <posX>25</posX>
       <posY>240</posY>
       <width>290</width>

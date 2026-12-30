@@ -138,7 +138,7 @@ BACKGROUND OVERLAY END-->
 			    <control>
       <description>Header</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>545</posX>
       <posY>52</posY>
       <width>730</width>
@@ -149,7 +149,7 @@ BACKGROUND OVERLAY END-->
 			    <control>
       <description>Header</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>545</posX>
       <posY>110</posY>
       <width>730</width>
@@ -162,7 +162,7 @@ BACKGROUND OVERLAY END-->
 			    <control>
       <description>Header</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>395</posX>
       <posY>190</posY>
       <width>280</width>

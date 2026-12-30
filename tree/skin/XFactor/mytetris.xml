@@ -239,7 +239,7 @@
         <onright>10</onright>
         <onup>10</onup>
         <ondown>10</ondown>
-        <texture>no99.png</texture>
+        
         <texturefocus>no99.png</texturefocus>
         <textureLeft>tetris\guide.png</textureLeft>
         <textureRight>tetris\guide.png</textureRight>

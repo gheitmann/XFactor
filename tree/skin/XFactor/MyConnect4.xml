@@ -29,7 +29,7 @@
 		<control>
 			<description>Player: / GameOver</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<label>#Player</label>
 			<posX>30</posX>
 			<posY>602</posY>
@@ -554,7 +554,7 @@
 		<control>
 		  <description>Header</description>
 		  <type>label</type>
-		  <id>1</id>
+		  <id>0</id>
 		  <posX>415</posX>
 		  <posY>100</posY>
 		  <width>300</width>

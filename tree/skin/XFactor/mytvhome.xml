@@ -19,7 +19,7 @@
       <posY>0</posY>
       <width>1280</width>
       <height>720</height>
-      <texture>tvshows_bg.jpg</texture>
+      
     </control>
     <control>
       <description>music overlay image</description>
@@ -30,7 +30,7 @@
       <posY>0</posY>
       <width>1280</width>
       <height>720</height>
-      <texture>streamed_overlay.png</texture>
+      texturestreamed_overlay.pngstreamed_overlay.png
     </control>
     <import>common.window.xml</import>
     <control>
@@ -38,7 +38,7 @@
       <posY>0</posY>
       <width>220</width>
       <height>720</height>
-      <texture>streamed_submenu_bg.png</texture>
+      texturestreamed_submenu_bg.pngstreamed_submenu_bg.png
       <colorDiffuse>fffffffff</colorDiffuse>
       <visible>!Control.HasFocus(50)</visible>
       <animation effect="slide" time="100" start="-220,0">visible</animation>
@@ -183,7 +183,7 @@
     <control>
       <description>Progress background</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>385</posX>
       <posY>501</posY>
       <width>502</width>

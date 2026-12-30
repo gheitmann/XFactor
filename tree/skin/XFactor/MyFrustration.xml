@@ -30,7 +30,7 @@
 		<control>
 			<description>Try</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>30</posX>
 			<posY>602</posY>
 			<label>#frust_Try</label>
@@ -867,7 +867,7 @@
 	    <control>
       <description>Header</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>415</posX>
       <posY>100</posY>
       <width>300</width>

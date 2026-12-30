@@ -80,7 +80,7 @@
 			<width>1208</width>
 			<height>720</height>
 			<dimColor>50ffffff</dimColor>
-			<texture>Backgroundtop.moretrans.png</texture>
+			textureBackgroundtop.moretrans.pngBackgroundtop.moretrans.png
 			<visible>Control.IsVisible(1300)</visible>
 		</control>
 
@@ -104,7 +104,7 @@
 			<posY>2</posY>
 			<width>80</width>
 			<height>70</height>
-			<texture>hover_my anime.png</texture>
+			texturehover_my anime.pnghover_my anime.png
 			<visible>Control.IsVisible(1300)</visible>
 		</control>-->
 
