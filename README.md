@@ -16,10 +16,10 @@ clock bar, fanart home backgrounds and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `XFactor-1.0.1.5-MP139.mpe1`, 58,611,380 bytes, 2,306 files |
+| Package | `XFactor-1.0.3.2-MP139.mpe1`, 58,615,995 bytes, 2,310 files |
 | Extension GUID | `040bdfd2-651b-4f29-946f-04d73ac46d8e` |
-| SHA-256 | `9409767a9a48a1a1eec864443f578cb5da53185a8c684572aede2cf9fe85eaa3` |
-| Version | 1.0.1.5 |
+| SHA-256 | `3c8c614a9e2ea2fb2a9660f5ff4963a98703d5b01ec66e023daa044859b1a303` |
+| Version | 1.0.3.2 |
 | Source | Original X-Factor package (link_id=22, R683) |
 | Static audit | 196 ingested XML parse, 0 parse errors; one unresolved import `common.overlay.xml` (not shipped by XFactor, no runtime skin error) |
 | Client test | x64 and x86: `Main: Skin is XFactor using theme Skin default`; Basic Home renders top clock bar and bottom menu tiles (Photos, Music & Radio, Movies, TV, Games & Sports, Plugins), Movies selected; P4 plugin sweep 56/56 windows open on both architectures, 0 skin errors |
