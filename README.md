@@ -1,5 +1,13 @@
 # X-Factor for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/x-factor
+- Original author(s): cul8er
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **X-Factor** skin (R683 by cul8er) to MediaPortal 1.39,
 x86 and x64. X-Factor is a 1280x720 skin with a bottom tile main menu, top
 clock bar, fanart home backgrounds and plugin window skins.
